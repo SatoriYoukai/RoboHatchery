@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "rounds": [
+    {
+      "round": 1,
+      "choice": {
+        "skill": "A",
+        "level": 2,
+        "count": 2,
+        "note": "Measure first-lift transfer from two controller layouts",
+        "parent": null
+      },
+      "train": {
+        "seed": 100,
+        "count": 2,
+        "successes": 2,
+        "failures": {},
+        "failed_seeds": [],
+        "training_rows": 256,
+        "rows_by_phase": {
+          "0": 72,
+          "1": 72,
+          "2": 40,
+          "3": 72
+        }
+      },
+      "dev": {
+        "A": {
+          "seed": 500,
+          "count": 16,
+          "successes": 2,
+          "failures": {
+            "pick_controller": 14
+          },
+          "failed_seeds": [
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            509,
+            510,
+            512,
+            513,
+            514,
+            515
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "choice": {
+        "skill": "A",
+        "level": 2,
+        "count": 24,
+        "note": "Expand layout coverage after 14 of 16 controller picks failed in round 1",
+        "parent": null
+      },
+      "train": {
+        "seed": 100,
+        "count": 24,
+        "successes": 24,
+        "failures": {},
+        "failed_seeds": [],
+        "training_rows": 3072,
+        "rows_by_phase": {
+          "0": 864,
+          "1": 864,
+          "2": 480,
+          "3": 864
+        }
+      },
+      "dev": {
+        "A": {
+          "seed": 500,
+          "count": 16,
+          "successes": 16,
+          "failures": {},
+          "failed_seeds": []
+        }
+      }
+    },
+    {
+      "round": 3,
+      "choice": {
+        "skill": "B",
+        "level": 2,
+        "count": 24,
+        "note": "Extend the 16/16 pick policy to fresh controller and battery assembly episodes. Fit placement only.",
+        "parent": 2
+      },
+      "train": {
+        "seed": 124,
+        "count": 24,
+        "successes": 24,
+        "failures": {},
+        "failed_seeds": [],
+        "training_rows": 6432,
+        "rows_by_phase": {
+          "4": 2592,
+          "5": 1536,
+          "6": 864,
+          "7": 1440
+        }
+      },
+      "dev": {
+        "AB": {
+          "seed": 500,
+          "count": 16,
+          "successes": 16,
+          "failures": {},
+          "failed_seeds": []
+        }
+      }
+    },
+    {
+      "round": 4,
+      "choice": {
+        "skill": "AB",
+        "level": 2,
+        "count": 48,
+        "note": "Compare the 16/16 composed controller against direct joint and mean fits over the same 48 layouts. Break ties by fitted label rows.",
+        "parent": null
+      },
+      "train": {
+        "seed": 100,
+        "count": 48,
+        "successes": 48,
+        "failures": {},
+        "failed_seeds": [],
+        "training_rows": 25152,
+        "rows_by_phase": {
+          "0": 3456,
+          "1": 3456,
+          "2": 1920,
+          "3": 3456,
+          "4": 5184,
+          "5": 3072,
+          "6": 1728,
+          "7": 2880
+        }
+      },
+      "dev": {
+        "joint": {
+          "seed": 500,
+          "count": 16,
+          "successes": 16,
+          "failures": {},
+          "failed_seeds": []
+        },
+        "mean": {
+          "seed": 500,
+          "count": 16,
+          "successes": 0,
+          "failures": {
+            "pick_controller": 16
+          },
+          "failed_seeds": [
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515
+          ]
+        }
+      }
+    }
+  ],
+  "selection": {
+    "number": 3,
+    "policy": "AB",
+    "note": "Tied joint at 16/16 on full development tasks. Select AB by its 9,504 fitted label rows versus 25,152 for joint."
+  }
+}

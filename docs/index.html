@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5fbfa">
+  <meta name="description" content="Share robot bodies, policies, data and benchmarks. Reproduce a MuJoCo challenge where a gantry assembles a working rover.">
+  <meta property="og:title" content="RoboHatchery · Robots that build robots">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://satoriyoukai.github.io/RoboHatchery/">
+  <meta property="og:image" content="https://satoriyoukai.github.io/RoboHatchery/media/poster.jpg">
+  <meta property="og:description" content="Explore robot bodies, reuse policies and reproduce a complete rover assembly in MuJoCo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>RoboHatchery · Open robotics lab</title>
+  <link rel="icon" href="site/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="site/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site/site.css">
+  <script type="module" src="site/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#library" data-zh="跳到资源库">Skip to library</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img width="35" height="35" src="site/mark.svg" alt="">RoboHatchery</a>
+      <nav aria-label="Sections">
+        <a href="#library" data-zh="资源库">Library</a>
+        <a href="#challenge" data-zh="装配挑战">Challenge</a>
+        <a href="#run" data-zh="快速开始">Quickstart</a>
+        <a href="#community" data-zh="参与贡献">Contribute</a>
+      </nav>
+      <div class="tools">
+        <button type="button" id="language"><i data-icon="globe"></i><span data-zh="English">中文</span></button>
+        <a class="github" href="https://github.com/SatoriYoukai/RoboHatchery" aria-label="GitHub"><i data-icon="git"></i><span>GitHub</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <div class="stage">
+      <div class="wrap hero">
+        <div class="intro">
+          <div class="overline"><span class="beacon"></span><span data-zh="开放机器人仿真实验室">Open robotics lab</span></div>
+          <h1><span data-zh="让机器人">Robots that</span><br><em data-zh="组装">build</em> <span data-zh="机器人。">robots.</span></h1>
+          <p data-zh="共享机器人本体、控制策略和仿真数据。组合不同技能，在相同任务中检验效果。">Share robot bodies, policies and simulation data. Combine skills, then test them on the same tasks.</p>
+          <div class="actions">
+            <a class="button primary" href="#library"><span data-zh="浏览资源库">Explore library</span><i data-icon="down"></i></a>
+            <button class="button" id="watch"><i data-icon="play"></i><span data-zh="观看仿真回放">Watch simulation</span></button>
+          </div>
+        </div>
+        <figure class="drawing">
+          <img src="site/rover.svg" width="640" height="453" alt="Exploded assembly diagram of a rover">
+          <span class="part battery" data-zh="电池">Battery</span>
+          <span class="part chip" data-zh="控制模块">Controller</span>
+          <span class="part rover" data-zh="小车底盘">Rover</span>
+          <figcaption data-zh="图 01 / 双模块装配示意图">FIG 01 / Assembly diagram</figcaption>
+        </figure>
+      </div>
+    </div>
+    <section class="wrap block" id="library">
+      <div class="section-title">
+        <h2><span data-zh="资源库">Resource library</span> <span id="count" aria-live="polite"></span></h2>
+        <div class="search">
+          <label><i data-icon="search"></i><input type="search" id="query" placeholder="Search resources" aria-label="Search resources"><kbd>/</kbd></label>
+          <select id="status" aria-label="Filter by source"></select>
+        </div>
+      </div>
+      <div id="filters" class="filters"></div>
+      <div id="cards" class="cards" aria-live="polite">
+        <p class="notice">Loading <a href="catalog.json">catalog.json</a>…</p>
+      </div>
+      <button class="button more" id="more" hidden></button>
+      <noscript><a href="https://github.com/SatoriYoukai/RoboHatchery/tree/main/catalog">Open the resource directory on GitHub</a></noscript>
+    </section>
+    <section id="challenge" class="slate">
+      <div class="wrap block">
+        <div class="overline"><span class="beacon"></span><span data-zh="装配挑战 / MuJoCo">Assembly challenge / MuJoCo</span></div>
+        <h2 data-zh="从抓起零件到小车上路">From first grasp to first drive</h2>
+        <div class="challenge-layout">
+          <div>
+            <video id="movie" width="1440" height="960" preload="none" controls playsinline poster="media/poster.jpg" src="media/assembly.mp4" aria-label="MuJoCo rover assembly"></video>
+            <p class="caption" data-zh="双模块仿真回放。完整评测需比较多次试验。">One dual-module rollout. Evaluate multiple trials to check repeatability.</p>
+          </div>
+          <div>
+            <div class="skill-tree" id="branches"></div>
+            <div class="skill-detail" id="explain" aria-live="polite"></div>
+            <a class="textlink" href="#r/gantry-l2"><span data-zh="查看配方和资源依赖">Inspect the recipe</span><i data-icon="right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="run">
+      <div class="section-title">
+        <h2 data-zh="快速开始">Quickstart</h2>
+        <a class="textlink" href="https://colab.research.google.com/github/SatoriYoukai/RoboHatchery/blob/main/notebooks/quickstart.ipynb"><i data-icon="book"></i><span data-zh="在 Colab 中训练">Train in Colab</span><i data-icon="external"></i></a>
+      </div>
+      <div id="runs" class="filters"></div>
+      <p id="instruction"></p>
+      <div id="quick"></div>
+      <div class="links">
+        <a class="textlink" id="guide" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/README.md"><span data-zh="使用说明">Read the guide</span><i data-icon="external"></i></a>
+        <a class="textlink" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/docs/COACH.md"><span data-zh="给编程智能体的练习指引">Agent coaching guide</span><i data-icon="external"></i></a>
+      </div>
+    </section>
+    <section class="community" id="community">
+      <div class="wrap block">
+        <div>
+          <h2 data-zh="分享你的实验">Share your experiment</h2>
+          <p data-zh="通过拉取请求提交资源清单，或复测现有配方并分享结果。">Submit a resource file in a pull request or share the results of a reproduction.</p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/CONTRIBUTING.md"><span data-zh="贡献指南">Contribute</span><i data-icon="external"></i></a>
+          <a class="button" href="https://github.com/SatoriYoukai/RoboHatchery/issues/new?template=reproduction.md"><span data-zh="反馈复测结果">Report a run</span><i data-icon="external"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img width="28" height="28" src="site/mark.svg" alt="">RoboHatchery</a>
+    <a href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/LICENSE" data-zh="项目代码 · MIT">Project code · MIT</a>
+    <a href="site/SpaceGrotesk-OFL.txt">Space Grotesk · OFL</a>
+    <a href="catalog.json" data-zh="资源目录 JSON">Catalog JSON</a>
+  </footer>
+  <dialog aria-labelledby="heading">
+    <div class="dialog-top">
+      <button id="translate"><i data-icon="globe"></i><span data-zh="English">中文</span></button>
+      <button id="permalink"><i data-icon="link"></i><span data-zh="复制链接">Copy link</span></button>
+      <button id="close" aria-label="Close"><i data-icon="close"></i></button>
+    </div>
+    <div id="detail"></div>
+  </dialog>
+</body>
+</html>

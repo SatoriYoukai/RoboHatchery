@@ -1,0 +1,28 @@
+{
+  "id": "battery",
+  "kind": "task",
+  "title": "Battery installation",
+  "summary": "Pick and seat one battery, release it and drive the rover to its assigned target. Level 1.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/sim.py",
+  "status": "bundled",
+  "maker": "RoboHatchery",
+  "tags": [
+    "training",
+    "assembly"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "workcell"
+  ],
+  "pins": {
+    "workcell": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m robotfoundry eval --level 1 --policy teacher --seed 500 --count 1"
+  ]
+}

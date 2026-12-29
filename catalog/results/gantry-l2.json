@@ -1,0 +1,546 @@
+{
+  "runtime": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "mujoco": "3.3.7"
+  },
+  "training": [
+    {
+      "level": 2,
+      "seed": 100,
+      "count": 24,
+      "skill": "A",
+      "fault": null,
+      "successes": 24,
+      "success_rate": 1.0,
+      "failures": {},
+      "training_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "training_rows": 3072,
+      "rows_by_phase": {
+        "0": 864,
+        "1": 864,
+        "2": 480,
+        "3": 864
+      },
+      "models": [
+        "A.npz"
+      ]
+    },
+    {
+      "level": 2,
+      "seed": 124,
+      "count": 24,
+      "skill": "B",
+      "fault": null,
+      "successes": 24,
+      "success_rate": 1.0,
+      "failures": {},
+      "training_seeds": [
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147
+      ],
+      "training_rows": 6432,
+      "rows_by_phase": {
+        "4": 2592,
+        "5": 1536,
+        "6": 864,
+        "7": 1440
+      },
+      "models": [
+        "B.npz",
+        "AB.npz"
+      ]
+    }
+  ],
+  "eval": {
+    "level": 2,
+    "seed": 500,
+    "count": 16,
+    "policy": "AB",
+    "fault": null,
+    "successes": 16,
+    "success_rate": 1.0,
+    "failures": {},
+    "episodes": [
+      {
+        "seed": 500,
+        "level": 2,
+        "target": -0.30305746446820275,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": -0.3030603436905867,
+        "goal_error": 2.8792223839557707e-06,
+        "wheel_travel": -0.30308864002201896,
+        "final_speed": -1.2534497134766053e-06,
+        "max_overlap": 0.00019679686840059064,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 501,
+        "level": 2,
+        "target": -0.3051634562861097,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": -0.30516630743261275,
+        "goal_error": 2.8511465030578442e-06,
+        "wheel_travel": -0.3051947724433531,
+        "final_speed": -2.5992338722170764e-06,
+        "max_overlap": 0.00019639465656746995,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 502,
+        "level": 2,
+        "target": 0.2817253123090956,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.28172776292453316,
+        "goal_error": 2.450615437576964e-06,
+        "wheel_travel": 0.2817540887521583,
+        "final_speed": -6.1618749444995495e-06,
+        "max_overlap": 0.0003927893126181546,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 503,
+        "level": 2,
+        "target": 0.29428692908243714,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.2942897484734304,
+        "goal_error": 2.819390993280546e-06,
+        "wheel_travel": 0.2943172338700214,
+        "final_speed": -2.936056245950594e-06,
+        "max_overlap": 0.00019639465670938326,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 504,
+        "level": 2,
+        "target": -0.341918036930144,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": -0.3419158959743455,
+        "goal_error": 2.1409557984797267e-06,
+        "wheel_travel": -0.34194781245952316,
+        "final_speed": -5.140454680217841e-05,
+        "max_overlap": 0.00019639465664903296,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 505,
+        "level": 2,
+        "target": 0.34631618392213764,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.34631254249494997,
+        "goal_error": 3.6414271876727966e-06,
+        "wheel_travel": 0.3463447956650077,
+        "final_speed": 6.11409297711406e-05,
+        "max_overlap": 0.00019639465659018713,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 506,
+        "level": 2,
+        "target": 0.313118373928412,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.3131209672342562,
+        "goal_error": 2.593305844178495e-06,
+        "wheel_travel": 0.31315017944355805,
+        "final_speed": 8.743915768340417e-06,
+        "max_overlap": 0.00019639465675895908,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 507,
+        "level": 2,
+        "target": -0.34050317441266026,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": -0.34050145416456556,
+        "goal_error": 1.7202480946942877e-06,
+        "wheel_travel": -0.34053323928829893,
+        "final_speed": -4.848752670819376e-05,
+        "max_overlap": 0.0001963946569878565,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 508,
+        "level": 2,
+        "target": -0.2933925651685144,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": -0.2933953694243795,
+        "goal_error": 2.8042558650742677e-06,
+        "wheel_travel": -0.29342280129519155,
+        "final_speed": 3.286018500021045e-06,
+        "max_overlap": 0.00019639465685949265,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 509,
+        "level": 2,
+        "target": 0.3037347638396499,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.30373763422718214,
+        "goal_error": 2.8703875322166894e-06,
+        "wheel_travel": 0.303765991665772,
+        "final_speed": 1.6860535530576573e-06,
+        "max_overlap": 0.00019639465666975489,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 510,
+        "level": 2,
+        "target": 0.256614455386495,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.2566158533253968,
+        "goal_error": 1.3979389018037303e-06,
+        "wheel_travel": 0.2566397698237543,
+        "final_speed": -6.687311826463327e-06,
+        "max_overlap": 0.00019639465696513907,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 511,
+        "level": 2,
+        "target": -0.30949370130702364,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": -0.30949645124489855,
+        "goal_error": 2.7499378749129555e-06,
+        "wheel_travel": -0.309525303133578,
+        "final_speed": -5.678186426349508e-06,
+        "max_overlap": 0.00019639465670124868,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 512,
+        "level": 2,
+        "target": 0.33779279679510466,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.3377918274677009,
+        "goal_error": 9.693274037325672e-07,
+        "wheel_travel": 0.3378232893236762,
+        "final_speed": 4.311012900981041e-05,
+        "max_overlap": 0.00019639465683183078,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 513,
+        "level": 2,
+        "target": 0.30648245601322527,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.30648528771061234,
+        "goal_error": 2.8316973870734508e-06,
+        "wheel_travel": 0.3065138896789086,
+        "final_speed": 3.4569732123735423e-06,
+        "max_overlap": 0.00019639465687943305,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 514,
+        "level": 2,
+        "target": -0.34028717342670833,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": -0.340285517371341,
+        "goal_error": 1.6560553673383716e-06,
+        "wheel_travel": -0.3403172256392231,
+        "final_speed": -4.804227233113532e-05,
+        "max_overlap": 0.00019639465661487637,
+        "duration": 15.520000000001852
+      },
+      {
+        "seed": 515,
+        "level": 2,
+        "target": 0.2852173316445231,
+        "success": true,
+        "failure": "",
+        "lifted": [
+          "controller",
+          "battery"
+        ],
+        "seated": [
+          "battery",
+          "controller"
+        ],
+        "powered": true,
+        "power_time": 11.520000000000516,
+        "hold_contacts": {
+          "controller": 36,
+          "battery": 36
+        },
+        "distance": 0.2852199075569926,
+        "goal_error": 2.575912469493513e-06,
+        "wheel_travel": 0.2852465776112971,
+        "final_speed": -5.539834766153185e-06,
+        "max_overlap": 0.00019639465667164186,
+        "duration": 15.520000000001852
+      }
+    ]
+  }
+}

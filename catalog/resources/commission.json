@@ -1,0 +1,30 @@
+{
+  "id": "commission",
+  "kind": "task",
+  "title": "Dual-module commissioning",
+  "summary": "Install the controller and battery on a free chassis and check retention during a scripted drive. Level 2.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/sim.py",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "training",
+    "assembly"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "workcell"
+  ],
+  "pins": {
+    "workcell": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24",
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill B --seed 124 --count 24"
+  ],
+  "evidence": "catalog/results/gantry-l2.json"
+}

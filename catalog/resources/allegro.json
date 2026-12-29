@@ -1,0 +1,31 @@
+{
+  "id": "allegro",
+  "kind": "robot",
+  "title": "Allegro right hand",
+  "summary": "Drive sixteen actuators through a closing motion on a mounted hand. No grasped object or learned policy.",
+  "version": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "license": "BSD-2-Clause",
+  "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/wonik_allegro",
+  "status": "tested",
+  "maker": "MuJoCo Menagerie",
+  "tags": [
+    "mujoco",
+    "menagerie",
+    "simulated"
+  ],
+  "compatibility": [
+    "menagerie-allegro"
+  ],
+  "requires": [
+    "mujoco"
+  ],
+  "pins": {
+    "mujoco": "3.3.7"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m robotfoundry.bodies allegro --fetch"
+  ],
+  "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/wonik_allegro/LICENSE",
+  "evidence": "docs/bodies.md"
+}

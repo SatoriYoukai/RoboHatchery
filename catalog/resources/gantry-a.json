@@ -1,0 +1,43 @@
+{
+  "id": "gantry-a",
+  "kind": "weights",
+  "title": "A · Pick",
+  "summary": "The first four heads approach, descend, grasp and lift the first module. Evaluation stops after the pick.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/A.npz",
+  "status": "bundled",
+  "maker": "RoboHatchery",
+  "tags": [
+    "cpu",
+    "npz",
+    "pick"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "phase-bc",
+    "pick-demos"
+  ],
+  "pins": {
+    "phase-bc": "0.1.0",
+    "pick-demos": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/gantry-l2/A.npz",
+      "bytes": 4070,
+      "sha256": "149b94ab1e62d01d6e644d2e6c4fb756abeb09ea93c2792f5267cde9fa07925b"
+    }
+  ],
+  "commands": [
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "phase-bc",
+  "kind": "architecture",
+  "title": "Phase-conditioned cloning",
+  "summary": "One least-squares head per phase. Scene coordinates modulate a cubic time basis. Geometry and timing are supplied, with no learned perception.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/policy.py",
+  "status": "bundled",
+  "maker": "RoboHatchery",
+  "tags": [
+    "cpu",
+    "cloning",
+    "regression"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "gantry"
+  ],
+  "pins": {
+    "gantry": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  }
+}

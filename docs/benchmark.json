@@ -1,0 +1,183 @@
+{
+  "level2-AB": {
+    "level": 2,
+    "policy": "AB",
+    "fault": null,
+    "seed": 1000,
+    "count": 64,
+    "successes": 64,
+    "powered": 64,
+    "failures": {},
+    "max_overlap": 0.00019679686842330864,
+    "max_abs_distance": 0.3633388345533768,
+    "positive_goals": 31,
+    "max_goal_error": 1.2208806666080818e-05
+  },
+  "level1-AB": {
+    "level": 1,
+    "policy": "AB",
+    "fault": null,
+    "seed": 1000,
+    "count": 64,
+    "successes": 64,
+    "powered": 64,
+    "failures": {},
+    "max_overlap": 0.00019639465688754367,
+    "max_abs_distance": 0.36906592168914026,
+    "positive_goals": 29,
+    "max_goal_error": 8.001091535925209e-06
+  },
+  "level2-joint": {
+    "level": 2,
+    "policy": "joint",
+    "fault": null,
+    "seed": 1000,
+    "count": 64,
+    "successes": 64,
+    "powered": 64,
+    "failures": {},
+    "max_overlap": 0.00019639465689368218,
+    "max_abs_distance": 0.3633388345533766,
+    "positive_goals": 31,
+    "max_goal_error": 1.2208806666247352e-05
+  },
+  "level2-teacher": {
+    "level": 2,
+    "policy": "teacher",
+    "fault": null,
+    "seed": 1000,
+    "count": 64,
+    "successes": 64,
+    "powered": 64,
+    "failures": {},
+    "max_overlap": 0.00020475454103557683,
+    "max_abs_distance": 0.36333883455337707,
+    "positive_goals": 31,
+    "max_goal_error": 1.2208806665803262e-05
+  },
+  "level2-mean": {
+    "level": 2,
+    "policy": "mean",
+    "fault": null,
+    "seed": 1000,
+    "count": 64,
+    "successes": 0,
+    "powered": 0,
+    "failures": {
+      "pick_controller": 64
+    },
+    "max_overlap": 0.0021109110300958946,
+    "max_abs_distance": 5.428157923148547e-13,
+    "positive_goals": 31,
+    "max_goal_error": 0.36335104336018553
+  },
+  "level2-A": {
+    "level": 2,
+    "policy": "A",
+    "fault": null,
+    "seed": 1000,
+    "count": 64,
+    "successes": 64,
+    "powered": 0,
+    "failures": {},
+    "max_overlap": 0.00019639465697677454,
+    "max_abs_distance": 5.428123228679027e-13,
+    "positive_goals": 31
+  },
+  "level2-AB-open_grip": {
+    "level": 2,
+    "policy": "AB",
+    "fault": "open_grip",
+    "seed": 1000,
+    "count": 20,
+    "successes": 0,
+    "powered": 0,
+    "failures": {
+      "pick_controller": 20
+    },
+    "max_overlap": 1.8384966374331013e-05,
+    "max_abs_distance": 4.658669283674755e-13,
+    "positive_goals": 7,
+    "max_goal_error": 0.36335104336018553
+  },
+  "level2-AB-no_power": {
+    "level": 2,
+    "policy": "AB",
+    "fault": "no_power",
+    "seed": 1000,
+    "count": 20,
+    "successes": 0,
+    "powered": 0,
+    "failures": {
+      "no_power": 20
+    },
+    "max_overlap": 0.00019639465695366824,
+    "max_abs_distance": 1.7750585121845477e-06,
+    "positive_goals": 7,
+    "max_goal_error": 0.363352818005242
+  },
+  "level2-AB-skip_controller": {
+    "level": 2,
+    "policy": "AB",
+    "fault": "skip_controller",
+    "seed": 1000,
+    "count": 20,
+    "successes": 0,
+    "powered": 0,
+    "failures": {
+      "missing_or_unseated": 20
+    },
+    "max_overlap": 0.00019639465678276028,
+    "max_abs_distance": 2.893105607217755e-07,
+    "positive_goals": 7,
+    "max_goal_error": 0.363350957211049
+  },
+  "level2-AB-wrong_slot": {
+    "level": 2,
+    "policy": "AB",
+    "fault": "wrong_slot",
+    "seed": 1000,
+    "count": 20,
+    "successes": 0,
+    "powered": 0,
+    "failures": {
+      "place_controller": 20
+    },
+    "max_overlap": 0.0003763748146046579,
+    "max_abs_distance": 0.0003821886523105531,
+    "positive_goals": 7,
+    "max_goal_error": 0.3629696427998694
+  },
+  "level2-AB-reverse_drive": {
+    "level": 2,
+    "policy": "AB",
+    "fault": "reverse_drive",
+    "seed": 1000,
+    "count": 20,
+    "successes": 0,
+    "powered": 20,
+    "failures": {
+      "missed_target": 20
+    },
+    "max_overlap": 0.00019639465695366824,
+    "max_abs_distance": 0.3633388361672517,
+    "positive_goals": 7,
+    "max_goal_error": 0.7266898795272946
+  },
+  "level2-AB-no_friction": {
+    "level": 2,
+    "policy": "AB",
+    "fault": "no_friction",
+    "seed": 1000,
+    "count": 20,
+    "successes": 0,
+    "powered": 0,
+    "failures": {
+      "pick_controller": 20
+    },
+    "max_overlap": 0.00019639465695366824,
+    "max_abs_distance": 4.658669283674755e-13,
+    "positive_goals": 7,
+    "max_goal_error": 0.36335104336018553
+  }
+}

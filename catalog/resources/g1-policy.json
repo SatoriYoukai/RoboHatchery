@@ -1,0 +1,38 @@
+{
+  "id": "g1-policy",
+  "kind": "weights",
+  "title": "Playground · G1 walking policy",
+  "summary": "A 29-action ONNX policy. Use the explicit bridge for the 43-actuator body. Direct application of the native gains failed the walking check.",
+  "version": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+  "license": "Apache-2.0",
+  "source": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/g1_policy.onnx",
+  "status": "tested",
+  "maker": "Google DeepMind",
+  "tags": [
+    "onnx",
+    "locomotion"
+  ],
+  "compatibility": [
+    "g1-bridge-v1"
+  ],
+  "requires": [],
+  "artifacts": [
+    {
+      "path": "g1_policy.onnx",
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/g1_policy.onnx",
+      "bytes": 903543,
+      "sha256": "db2eb258494c1297c43d2b9ffa94cdbde97654c2a44cbab0b40fd4b990752a5b"
+    }
+  ],
+  "commands": [
+    "python -m catalog fetch g1-policy --out runs/registry --remote"
+  ],
+  "license_url": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/LICENSE",
+  "evidence": "examples/bridge/report.json",
+  "interface": {
+    "observation": "obs float32[1,103] in Playground order, see examples/bridge/walk.py",
+    "action": "continuous_actions float32[1,29], neutral + 0.5 times output in rad, joint names in examples/bridge/report.json",
+    "phase": "1.5 Hz periodic clock",
+    "timing": "50 Hz control, 500 Hz physics"
+  }
+}

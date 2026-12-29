@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 453" stroke-linejoin="round">
+  <title>Assembly diagram of a rover with a removable battery and controller</title>
+  <defs>
+    <linearGradient id="rim" x2=".9" y2=".4">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#a3b8c4"/>
+    </linearGradient>
+    <linearGradient id="rubber" x2=".2" y2="1">
+      <stop stop-color="#446171"/><stop offset=".6" stop-color="#243a4c"/><stop offset="1" stop-color="#101f30"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#ffd977"/><stop offset="1" stop-color="#ffb127"/>
+    </linearGradient>
+    <linearGradient id="green" x2=".75" y2="1">
+      <stop stop-color="#7bf5cb"/><stop offset="1" stop-color="#27d6bb"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-100%" width="220%" height="300%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <path id="slot" d="M-52-56H52V56H-52Z"/>
+    <g id="hub">
+      <circle r="27" stroke="#071522" stroke-width="3" fill="url(#rim)"/>
+      <circle r="20" fill="#465f71" stroke="#f5fdff" stroke-width="1"/>
+      <circle r="11" fill="#1ae5be" stroke="#152936" stroke-width="4"/>
+      <path d="M-1-24v8M1 24v-8M-24 1h8M24-1h-8" stroke="#e6f2f6" stroke-width="3"/>
+    </g>
+    <g id="tire" transform="matrix(1 .43 0 1 0 0)">
+      <circle cx="33" cy="-32" r="44" fill="url(#rubber)"/>
+      <path fill="url(#rubber)" d="M-31-31L2-63Q33-86 65-63Q88-32 65-1L31 31Z"/>
+      <path stroke="#0f2232" stroke-width="3" fill="none" d="M-23-36L8-67M-10-41L21-72M4-41L35-72M16-37L47-68M27-30L58-61M34-20L65-51M40-9L71-40M42 3L73-28M38 18L69-13"/>
+      <circle r="43" fill="#15293c" stroke="#32485b" stroke-width="2"/>
+      <circle r="37" fill="#122436" stroke="#081a28" stroke-width="3"/>
+      <circle r="32" fill="none" stroke="#466174" stroke-dasharray="4 4" stroke-width="2"/>
+      <use href="#hub"/>
+    </g>
+    <g id="connector">
+      <path d="M-37 14h74v15h-74Z" fill="#0a2232"/>
+      <path d="M-31 17v9M-22 17v9M-13 17v9M-4 17v9M5 17v9M14 17v9M23 17v9M32 17v9" stroke="#f6c579" stroke-width="4"/>
+    </g>
+    <g id="socket">
+      <use href="#slot" fill="#334c5c" stroke="#677d8b" stroke-width="4"/>
+      <path d="M-51-39L-34-55H51V39L35 55H-51Z" fill="#112839"/>
+      <path d="M-43-36H29V46H-43Z" fill="#1a394c"/>
+      <path d="M-39-28h42L18-13V7M-33-19h32L10-8V7" fill="none" stroke="#4b6b79" stroke-width="2"/>
+      <use href="#connector"/>
+      <path d="M-57-43v-18h18M57 43v18H39" stroke="#078a7a" stroke-width="3" fill="none"/>
+    </g>
+    <g id="pins">
+      <path d="M-48-51v8M-41-51v8M-34-51v8M-27-51v8M-20-51v8M-13-51v8M-6-51v8M1-51v8M8-51v8M15-51v8M22-51v8M29-51v8M36-51v8M43-51v8" stroke="#133544" stroke-width="3"/>
+    </g>
+  </defs>
+  <g transform="translate(320 240)">
+    <!-- Ground plane and wheel contact shadows -->
+    <g transform="matrix(1 .43 -.88 .49 0 90)">
+      <path d="M-215-155H215V155H-215Z" stroke="#70b6ae" stroke-dasharray="5 6" fill="#ccf1eb" fill-opacity=".33"/>
+      <path d="M-215-135v-20h20M215-135v-20h-20M215 135v20h-20M-215 135v20h20" stroke="#2a9c91" stroke-width="2.5" fill="none"/>
+      <rect x="-159" y="-106" width="307" height="234" rx="34" fill="#123a50" opacity=".24" filter="url(#blur)"/>
+      <path d="M-90-96H90M-90 104H90" stroke="#102b3f" opacity=".53" stroke-width="36" filter="url(#blur)"/>
+    </g>
+    <!-- Back wheels, chassis, front grille -->
+    <use href="#tire" x="-16" y="-40"/>
+    <use href="#tire" x="164" y="38"/>
+    <path d="M-210-24L76 99 210 24V61L76 136-210 13Z" fill="#203a4c" stroke="#132838" stroke-width="2"/>
+    <path d="M-210-24L76 99V118L-210-5Z" fill="#8196a8"/>
+    <g transform="matrix(.88 -.49 0 1 76 99)">
+      <path d="M0 0H152V39L142 48H9L0 39Z" fill="#cad9e1" stroke="#7996a4" stroke-width="1.5"/>
+      <rect x="16" y="7" width="120" height="31" rx="14" fill="#122537"/>
+      <path d="M46 18v8M106 18v8" stroke="#53fad6" stroke-width="9" stroke-linecap="round"/>
+      <path d="M-5 43h162v13H-5Z" fill="#40566b"/>
+      <path d="M-5 50h162v6H-5Z" fill="#102438"/>
+    </g>
+    <g transform="matrix(1 .43 0 1 -210 -24)">
+      <path d="M0 19H286V42H0Z" fill="#324f61"/>
+      <path d="M115 26h53" stroke="#102437" stroke-width="10"/>
+      <path d="M118 26h36" stroke="#3aefcb" stroke-width="5"/>
+      <path d="M113 9h53" stroke="#a9bfca" stroke-width="4" stroke-dasharray="3 4"/>
+    </g>
+    <g transform="matrix(1 .43 -.88 .49 0 0)">
+      <rect x="-143" y="-76" width="286" height="152" rx="5" fill="#edf6fc" stroke="#364f66" stroke-width="2"/>
+      <path d="M-135 64H135M-135-64H135" stroke="#c0d3de" stroke-width="2"/>
+      <path d="M-130-68H130M-130 68H130" stroke="#3b5367" stroke-width="5" stroke-dasharray="5 60"/>
+      <use href="#socket" x="-66"/>
+      <use href="#socket" x="66"/>
+    </g>
+    <use href="#tire" x="-200" y="62"/>
+    <use href="#tire" x="-20" y="140"/>
+    <!-- Module registration guides -->
+    <g fill="none" stroke-width="1.8" stroke-dasharray="4 4">
+      <path d="M-167-83V-24M-67-44V20M35-96v66M-68-125v48" stroke="#d28c23"/>
+      <path d="M-35-39V33M69 1V79M167-52V24M63-96v76" stroke="#139f91"/>
+    </g>
+    <!-- Battery pack -->
+    <g transform="translate(-66 -148)">
+      <path d="M-101 5L3 50 101-5V37L3 92-101 47Z" fill="#d77819" stroke="#9d5816" stroke-width="1.5"/>
+      <path d="M3 50L101-5V37L3 92Z" fill="#f79c25"/>
+      <path d="M-101 33L3 78 101 23V37L3 92-101 47Z" fill="#9b4c12"/>
+      <path d="M3 78L101 23V37L3 92Z" fill="#b7600e"/>
+      <path d="M-84 24l40 17" stroke="#913f11" stroke-dasharray="3 4" stroke-width="9"/>
+      <path d="M23 56l54-30" stroke="#ae590f" stroke-width="14"/>
+      <path d="M28 54l29-16" stroke="#ffdf6a" stroke-width="8" stroke-dasharray="5 3"/>
+      <g transform="matrix(1 .43 -.88 .49 0 0)">
+        <rect x="-52" y="-56" width="104" height="112" rx="5" fill="url(#gold)" stroke="#d97815" stroke-width="1.5"/>
+        <path d="M-48-49H46M-48 48H46" stroke="#ffe2a8" stroke-width="3"/>
+        <path d="M-5-34H16L3-7H23L-13 35L-5 6H-23Z" fill="#6d390b"/>
+        <path d="M-41-38h10M-36-43v10M32 37h10" stroke="#8c4305" stroke-width="3"/>
+      </g>
+    </g>
+    <!-- Controller and contacts -->
+    <g transform="translate(66 -81)">
+      <path d="M-101 5L3 50 101-5V29L3 84-101 39Z" stroke="#086967" stroke-width="1.5" fill="#098881"/>
+      <path d="M3 50L101-5V29L3 84Z" fill="#0bb29f"/>
+      <path d="M-101 27L3 72 101 17V29L3 84-101 39Z" fill="#055a60"/>
+      <path d="M3 72L101 17V29L3 84Z" fill="#057577"/>
+      <path d="M-85 35l71 30" stroke="#f9cf83" stroke-width="7" stroke-dasharray="5 4"/>
+      <path d="M20 53l29-16M59 31l24-13" stroke="#10525e" stroke-width="9"/>
+      <g transform="matrix(1 .43 -.88 .49 0 0)">
+        <rect x="-52" y="-56" width="104" height="112" rx="5" fill="url(#green)" stroke="#059f8e" stroke-width="2"/>
+        <path d="M-42-25H-4L10-39H41M41-17H20L13-10V-1M-41-6H-31L-6 19V37H-42M-41 23H10L23 36H42" fill="none" stroke="#077e77" stroke-width="2"/>
+        <use href="#pins"/><use href="#pins" transform="rotate(180)"/>
+        <rect x="-22" y="-25" width="44" height="50" fill="#082739"/>
+        <rect x="-27" y="-30" width="44" height="50" fill="#183e54" stroke="#0a2337" stroke-width="2"/>
+        <path d="M-17-16L0-16M-17-10H-8" stroke="#b8e6ed" stroke-width="3"/>
+        <path d="M29 1h12M29 8h12M29 15h12" stroke="#146171" stroke-width="4"/>
+        <circle cx="8" cy="11" r="3" fill="#53fad6"/>
+      </g>
+    </g>
+    <!-- Leader lines to the labels -->
+    <g fill="none" stroke="#507d85" stroke-width="1.25">
+      <path d="M-300-149h107l23 23M300-144H185l-35 38M300 112h-101L158 71"/>
+    </g>
+    <g fill="#f8fffd" stroke="#285f6a" stroke-width="2">
+      <circle cx="-170" cy="-126" r="4"/><circle cx="150" cy="-106" r="4"/><circle cx="158" cy="71" r="4"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "id": "gantry-l2",
+  "kind": "recipe",
+  "title": "Train and assemble · Level 2",
+  "summary": "Fit A on scripted picks, fit B with A frozen and join the phase heads. Evaluate on 16 new layouts. Includes the fitted models, both training tables and a full evaluation trace.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/README.md",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "cpu",
+    "assembly",
+    "cloning"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "gantry-ab",
+    "commission-bench",
+    "gantry-rollout"
+  ],
+  "pins": {
+    "gantry-ab": "0.1.0",
+    "commission-bench": "0.1.0",
+    "gantry-rollout": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24",
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill B --seed 124 --count 24",
+    "python -m robotfoundry eval --out runs/rebuild --level 2 --policy AB --seed 500 --count 16 --traces",
+    "python -m catalog.repack runs/rebuild runs/rebuild"
+  ],
+  "evidence": "catalog/results/gantry-l2.json"
+}

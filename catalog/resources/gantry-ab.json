@@ -1,0 +1,45 @@
+{
+  "id": "gantry-ab",
+  "kind": "weights",
+  "title": "A + B · Composite policy",
+  "summary": "Eight phase heads joined without updating the pick controller. Use this checkpoint for evaluation on the level 2 workcell.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/AB.npz",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "cpu",
+    "npz",
+    "composite"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "gantry-a",
+    "gantry-b"
+  ],
+  "pins": {
+    "gantry-a": "0.1.0",
+    "gantry-b": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/gantry-l2/AB.npz",
+      "bytes": 7423,
+      "sha256": "4df7c1c96345a88ae9700564c6c8bc11e71417198622f4e360d9ffc578785226"
+    }
+  ],
+  "commands": [
+    "python -m catalog fetch gantry-ab --out runs/registry",
+    "python -m robotfoundry eval --out runs/registry --level 2 --policy AB --seed 500 --count 16"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  },
+  "evidence": "catalog/results/gantry-l2.json"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gantry-holdout",
+  "kind": "benchmark",
+  "title": "Commissioning · 64 layouts",
+  "summary": "Compare AB, joint cloning and the mean-action control on seeds 1000–1063. AB and joint both completed 64 trials. The phase mean failed every first pick. The benchmark also records six injected faults.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/docs/benchmark.json",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "evaluation",
+    "failure",
+    "holdout"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "commission",
+    "gantry-ab",
+    "gantry-baselines"
+  ],
+  "pins": {
+    "commission": "0.1.0",
+    "gantry-ab": "0.1.0",
+    "gantry-baselines": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m catalog fetch gantry-holdout --out runs/compare",
+    "python -m robotfoundry eval --out runs/compare --level 2 --policy AB --seed 1000 --count 64",
+    "python -m robotfoundry eval --out runs/compare --level 2 --policy joint --seed 1000 --count 64",
+    "python -m robotfoundry eval --out runs/compare --level 2 --policy mean --seed 1000 --count 64"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  },
+  "evidence": "docs/benchmark.json"
+}

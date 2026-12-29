@@ -1,0 +1,49 @@
+{
+  "id": "gantry-baselines",
+  "kind": "weights",
+  "title": "Joint cloning and phase mean",
+  "summary": "Two fits to the same 48 scripted episodes on seeds 100–147. One estimates a scene-conditioned policy. The other predicts one constant action per phase.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/policy.py",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "baseline",
+    "npz",
+    "cpu"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "commission",
+    "phase-bc"
+  ],
+  "pins": {
+    "commission": "0.1.0",
+    "phase-bc": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/gantry-l2/joint.npz",
+      "bytes": 7358,
+      "sha256": "11b9edb2058f5a1ae947e1b1d96e3f572b089e1581b8e9d2af6e32cfd482cca5"
+    },
+    {
+      "path": "catalog/assets/gantry-l2/mean.npz",
+      "bytes": 1379,
+      "sha256": "806b07a1ddeb4fd339ac6a6c2680198549b6d0eeee5c7756a9ab0e2ba8f1bbee"
+    }
+  ],
+  "commands": [
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill AB --seed 100 --count 48"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  },
+  "evidence": "docs/benchmark.json"
+}

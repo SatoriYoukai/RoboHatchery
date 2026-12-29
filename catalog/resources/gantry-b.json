@@ -1,0 +1,44 @@
+{
+  "id": "gantry-b",
+  "kind": "weights",
+  "title": "B · Place",
+  "summary": "Four placement heads trained on successful scenes with the frozen A controller. Combine with A for a full run.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/B.npz",
+  "status": "bundled",
+  "maker": "RoboHatchery",
+  "tags": [
+    "cpu",
+    "npz",
+    "place"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "phase-bc",
+    "place-demos"
+  ],
+  "pins": {
+    "phase-bc": "0.1.0",
+    "place-demos": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/gantry-l2/B.npz",
+      "bytes": 4579,
+      "sha256": "5a7164a9e0f8d772713a85691b53a3bcd93c992de4c7d326f6936f28ec8f9eff"
+    }
+  ],
+  "commands": [
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24",
+    "python -m robotfoundry train --out runs/rebuild --level 2 --skill B --seed 124 --count 24"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  }
+}

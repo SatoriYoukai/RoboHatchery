@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robohatchery"
+version = "0.1.0"
+description = "Robots building robots in simulation"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["mujoco==3.3.7", "numpy==2.2.6"]
+
+[project.optional-dependencies]
+bridge = ["onnxruntime==1.23.2"]
+video = ["pillow==11.3.0", "imageio-ffmpeg==0.6.0"]
+test = ["pytest==8.4.2"]
+
+[tool.setuptools.packages.find]
+include = ["robotfoundry*"]
+
+[tool.setuptools.package-data]
+robotfoundry = ["body_lock.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,23 @@
+{
+  "id": "maniskill-pd-position",
+  "title": "ManiSkill · Joint position PD control",
+  "summary": "Set absolute or incremental joint targets with configurable stiffness, damping and force limits. This controller requires a ManiSkill articulation and its joint configuration. No trained policy is included.",
+  "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_joint_pos.py",
+  "tags": [
+    "joint-control",
+    "pd-control",
+    "maniskill"
+  ],
+  "requires": [],
+  "kind": "architecture",
+  "version": "3.0.1",
+  "license": "Apache-2.0",
+  "maker": "ManiSkill",
+  "license_url": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/LICENSE",
+  "compatibility": [
+    "maniskill-3"
+  ],
+  "status": "upstream",
+  "artifacts": [],
+  "commands": []
+}

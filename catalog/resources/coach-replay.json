@@ -1,0 +1,32 @@
+{
+  "id": "coach-replay",
+  "kind": "recipe",
+  "title": "Replay a coaching session",
+  "summary": "Replay four training decisions and inspect the development failures that led to a larger demonstration set. Use a fresh run directory. The decisions are supplied by the example.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/coach/recipe.json",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "coach",
+    "replay",
+    "cpu"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "commission",
+    "phase-bc"
+  ],
+  "pins": {
+    "commission": "0.1.0",
+    "phase-bc": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m robotfoundry.coach --out runs/replay replay examples/coach/recipe.json"
+  ],
+  "evidence": "examples/coach/recipe.json"
+}

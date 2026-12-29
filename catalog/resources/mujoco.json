@@ -1,0 +1,27 @@
+{
+  "id": "mujoco",
+  "kind": "simulator",
+  "title": "MuJoCo 3.3.7",
+  "summary": "Physics engine pinned by the Python package. The workcell runs on CPU with no renderer during training or evaluation.",
+  "version": "3.3.7",
+  "license": "Apache-2.0",
+  "source": "https://github.com/google-deepmind/mujoco/releases/tag/3.3.7",
+  "status": "tested",
+  "maker": "Google DeepMind",
+  "tags": [
+    "physics",
+    "cpu",
+    "mjcf"
+  ],
+  "compatibility": [
+    "gantry-v1",
+    "menagerie-g1",
+    "menagerie-allegro",
+    "g1-bridge-v1"
+  ],
+  "requires": [],
+  "artifacts": [],
+  "commands": [],
+  "evidence": "catalog/results/gantry-l2.json",
+  "license_url": "https://github.com/google-deepmind/mujoco/blob/3.3.7/LICENSE"
+}

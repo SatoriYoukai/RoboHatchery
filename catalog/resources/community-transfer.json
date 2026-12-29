@@ -1,0 +1,33 @@
+{
+  "id": "community-transfer",
+  "kind": "recipe",
+  "title": "Mirrored supply pads",
+  "summary": "Add 100 g to the gripper and mirror the supply pads. Record eight demonstrations. Nearest-neighbour control failed to place the controller on seed 900, while the fitted policy completed the trial.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/community/transfer.py",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "failure",
+    "community",
+    "transfer"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "workcell",
+    "phase-bc"
+  ],
+  "pins": {
+    "workcell": "0.1.0",
+    "phase-bc": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m examples.community.transfer record runs/community",
+    "python -m examples.community.transfer compare runs/community"
+  ],
+  "evidence": "catalog/results/community-transfer.json"
+}

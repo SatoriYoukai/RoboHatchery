@@ -1,0 +1,32 @@
+{
+  "id": "g1",
+  "kind": "robot",
+  "title": "Unitree G1",
+  "summary": "43-actuator model with hands. The example fixes the pelvis and moves the right arm and fingers.",
+  "version": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "license": "BSD-3-Clause",
+  "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_g1",
+  "status": "tested",
+  "maker": "MuJoCo Menagerie",
+  "tags": [
+    "mujoco",
+    "menagerie",
+    "simulated"
+  ],
+  "compatibility": [
+    "menagerie-g1",
+    "g1-bridge-v1"
+  ],
+  "requires": [
+    "mujoco"
+  ],
+  "pins": {
+    "mujoco": "3.3.7"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m robotfoundry.bodies g1 --fetch"
+  ],
+  "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_g1/LICENSE",
+  "evidence": "docs/bodies.md"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "pick-demos",
+  "kind": "dataset",
+  "title": "Pick demonstrations",
+  "summary": "3,072 labelled control steps from 24 scripted picks. Seeds 100–123, phases 0–3. Includes episode and frame indices.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/pick.npz",
+  "status": "bundled",
+  "maker": "RoboHatchery",
+  "tags": [
+    "npz",
+    "synthetic",
+    "training"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "commission"
+  ],
+  "pins": {
+    "commission": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/gantry-l2/pick.npz",
+      "bytes": 29806,
+      "sha256": "a97775f93488b9e2fcbf75c74587f03dbc4cb02da77bfcf77a6becc64fb878f0"
+    }
+  ],
+  "commands": [
+    "python -m catalog fetch pick-demos --out runs/registry"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  }
+}

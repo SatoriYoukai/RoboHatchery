@@ -1,0 +1,33 @@
+{
+  "id": "gantry",
+  "kind": "robot",
+  "title": "Cartesian gantry",
+  "summary": "A parallel gripper on three linear axes. It assembles a free rolling chassis using contact and position control.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/scene.py",
+  "status": "bundled",
+  "maker": "RoboHatchery",
+  "tags": [
+    "mujoco",
+    "manipulation",
+    "simulated"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "mujoco"
+  ],
+  "pins": {
+    "mujoco": "3.3.7"
+  },
+  "artifacts": [],
+  "commands": [],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  }
+}

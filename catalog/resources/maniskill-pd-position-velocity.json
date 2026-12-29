@@ -1,0 +1,29 @@
+{
+  "id": "maniskill-pd-position-velocity",
+  "title": "ManiSkill · Joint position and velocity PD control",
+  "summary": "Extend the joint position controller with velocity targets. Each action contains all position commands followed by one velocity command per joint. Use the matching ManiSkill controller configuration.",
+  "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_joint_pos_vel.py",
+  "tags": [
+    "joint-control",
+    "pd-control",
+    "maniskill",
+    "velocity"
+  ],
+  "requires": [
+    "maniskill-pd-position"
+  ],
+  "pins": {
+    "maniskill-pd-position": "3.0.1"
+  },
+  "kind": "architecture",
+  "version": "3.0.1",
+  "license": "Apache-2.0",
+  "maker": "ManiSkill",
+  "license_url": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/LICENSE",
+  "compatibility": [
+    "maniskill-3"
+  ],
+  "status": "upstream",
+  "artifacts": [],
+  "commands": []
+}

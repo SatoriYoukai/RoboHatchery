@@ -1,0 +1,43 @@
+{
+  "id": "place-demos",
+  "kind": "dataset",
+  "title": "Placement demonstrations",
+  "summary": "6,432 teacher targets from 24 successful level 2 episodes. A handles the picks. Only phases 4–7 on seeds 124–147 enter the fit.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/place.npz",
+  "status": "bundled",
+  "maker": "RoboHatchery",
+  "tags": [
+    "npz",
+    "synthetic",
+    "training"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "commission",
+    "gantry-a"
+  ],
+  "pins": {
+    "commission": "0.1.0",
+    "gantry-a": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/gantry-l2/place.npz",
+      "bytes": 75160,
+      "sha256": "cb4036fa701a2fd499d23dd4b0005fe41f4d283832cff0e9b1f9575a1976b59e"
+    }
+  ],
+  "commands": [
+    "python -m catalog fetch place-demos --out runs/registry"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "gantry-rollout",
+  "kind": "dataset",
+  "title": "Rollout · Seed 500",
+  "summary": "A complete development episode from the merged policy. Includes observations, controls and simulator history. Keep it out of the training split.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/rollout-500.npz",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "npz",
+    "evaluation",
+    "trace"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "gantry-ab",
+    "commission-bench"
+  ],
+  "pins": {
+    "gantry-ab": "0.1.0",
+    "commission-bench": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/gantry-l2/rollout-500.npz",
+      "bytes": 257308,
+      "sha256": "04aed36ce4b655d684e296349ee0398a7cf9100a87b58661b7b0a1374ffc4e66"
+    }
+  ],
+  "commands": [
+    "python -m catalog fetch gantry-rollout --out runs/registry"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  },
+  "evidence": "catalog/results/gantry-l2.json"
+}

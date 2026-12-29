@@ -1,0 +1,46 @@
+{
+  "id": "timing-weights",
+  "kind": "weights",
+  "title": "Timing MLP · Joint fit",
+  "summary": "Trained on the same selected pick and place rows. Recheck against the 16 development scenes and compare against the fixed-clock control in the report.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/neural/mlp.npz",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "mlp",
+    "npz",
+    "cpu"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "timing-mlp",
+    "pick-demos",
+    "place-demos"
+  ],
+  "pins": {
+    "timing-mlp": "0.1.0",
+    "pick-demos": "0.1.0",
+    "place-demos": "0.1.0"
+  },
+  "artifacts": [
+    {
+      "path": "catalog/assets/neural/mlp.npz",
+      "bytes": 2921,
+      "sha256": "5a797f67cb301afacc4f30c38a62539566a14eab275e8e0cf796d906521a9dcc"
+    }
+  ],
+  "commands": [
+    "python -m examples.neural check"
+  ],
+  "interface": {
+    "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+    "action": "[x, y, z, half_gap] absolute world setpoints in m",
+    "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+    "timing": "50 Hz, phase and progress supplied by simulator"
+  },
+  "evidence": "examples/neural/report.json"
+}

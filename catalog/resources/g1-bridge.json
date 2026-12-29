@@ -1,0 +1,40 @@
+{
+  "id": "g1-bridge",
+  "kind": "recipe",
+  "title": "G1 · Transfer a walking policy",
+  "summary": "Map 29 actions by joint name onto a 43-actuator body. The stock gains failed, adapted gains passed at 0.5 m/s, and the faster test failed. Requires the bridge extra.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/bridge/walk.py",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "g1",
+    "walking",
+    "onnx",
+    "transfer"
+  ],
+  "compatibility": [
+    "g1-bridge-v1"
+  ],
+  "requires": [
+    "g1",
+    "g1-policy"
+  ],
+  "pins": {
+    "g1": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+    "g1-policy": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m catalog fetch g1-policy --out runs/registry --remote",
+    "python -m examples.bridge.walk --policy runs/registry/g1_policy.onnx --fetch --check"
+  ],
+  "evidence": "examples/bridge/report.json",
+  "interface": {
+    "observation": "obs float32[1,103] in Playground order, see examples/bridge/walk.py",
+    "action": "continuous_actions float32[1,29], neutral + 0.5 times output in rad, joint names in examples/bridge/report.json",
+    "phase": "1.5 Hz periodic clock",
+    "timing": "50 Hz control, 500 Hz physics"
+  }
+}

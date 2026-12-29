@@ -1,0 +1,24 @@
+{
+  "id": "fetch-pick",
+  "kind": "task",
+  "title": "Fetch · Pick and place",
+  "summary": "Move a block to a tabletop or airborne goal in FetchPickAndPlace-v4. The MuJoCo task takes three gripper displacements and one grasp command. MIT covers the Python task code. Model assets have separate notices.",
+  "version": "1.4.3",
+  "license": "MIT",
+  "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/fetch/pick_and_place.py",
+  "maker": "Farama Foundation",
+  "tags": [
+    "mujoco",
+    "gymnasium",
+    "manipulation",
+    "goal-conditioned"
+  ],
+  "compatibility": [
+    "fetch-pick-and-place-v4"
+  ],
+  "requires": [],
+  "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+  "status": "upstream",
+  "artifacts": [],
+  "commands": []
+}

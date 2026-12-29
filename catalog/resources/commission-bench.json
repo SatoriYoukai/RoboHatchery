@@ -1,0 +1,30 @@
+{
+  "id": "commission-bench",
+  "kind": "benchmark",
+  "title": "Level 2 · Development checks",
+  "summary": "Evaluate commissioning over seeds 500–515. Score full-episode success with contact, clearance, retention and driving checks. Use the same seeds for a paired comparison.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/sim.py",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "evaluation",
+    "cpu"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "commission"
+  ],
+  "pins": {
+    "commission": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m catalog fetch gantry-ab --out runs/registry",
+    "python -m robotfoundry eval --out runs/registry --level 2 --policy AB --seed 500 --count 16"
+  ],
+  "evidence": "catalog/results/gantry-l2.json"
+}

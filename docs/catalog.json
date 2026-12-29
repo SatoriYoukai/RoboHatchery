@@ -1,0 +1,996 @@
+{
+  "schema": 1,
+  "resources": [
+    {
+      "id": "allegro",
+      "kind": "robot",
+      "title": "Allegro right hand",
+      "summary": "Drive sixteen actuators through a closing motion on a mounted hand. No grasped object or learned policy.",
+      "version": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+      "license": "BSD-2-Clause",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/wonik_allegro",
+      "status": "tested",
+      "maker": "MuJoCo Menagerie",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated"
+      ],
+      "compatibility": [
+        "menagerie-allegro"
+      ],
+      "requires": [
+        "mujoco"
+      ],
+      "pins": {
+        "mujoco": "3.3.7"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m robotfoundry.bodies allegro --fetch"
+      ],
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/wonik_allegro/LICENSE",
+      "evidence": "docs/bodies.md"
+    },
+    {
+      "id": "battery",
+      "kind": "task",
+      "title": "Battery installation",
+      "summary": "Pick and seat one battery, release it and drive the rover to its assigned target. Level 1.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/sim.py",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "training",
+        "assembly"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "workcell"
+      ],
+      "pins": {
+        "workcell": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m robotfoundry eval --level 1 --policy teacher --seed 500 --count 1"
+      ]
+    },
+    {
+      "id": "coach-replay",
+      "kind": "recipe",
+      "title": "Replay a coaching session",
+      "summary": "Replay four training decisions and inspect the development failures that led to a larger demonstration set. Use a fresh run directory. The decisions are supplied by the example.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/coach/recipe.json",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "coach",
+        "replay",
+        "cpu"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "commission",
+        "phase-bc"
+      ],
+      "pins": {
+        "commission": "0.1.0",
+        "phase-bc": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m robotfoundry.coach --out runs/replay replay examples/coach/recipe.json"
+      ],
+      "evidence": "examples/coach/recipe.json"
+    },
+    {
+      "id": "commission-bench",
+      "kind": "benchmark",
+      "title": "Level 2 · Development checks",
+      "summary": "Evaluate commissioning over seeds 500–515. Score full-episode success with contact, clearance, retention and driving checks. Use the same seeds for a paired comparison.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/sim.py",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "evaluation",
+        "cpu"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "commission"
+      ],
+      "pins": {
+        "commission": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m catalog fetch gantry-ab --out runs/registry",
+        "python -m robotfoundry eval --out runs/registry --level 2 --policy AB --seed 500 --count 16"
+      ],
+      "evidence": "catalog/results/gantry-l2.json"
+    },
+    {
+      "id": "commission",
+      "kind": "task",
+      "title": "Dual-module commissioning",
+      "summary": "Install the controller and battery on a free chassis and check retention during a scripted drive. Level 2.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/sim.py",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "training",
+        "assembly"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "workcell"
+      ],
+      "pins": {
+        "workcell": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24",
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill B --seed 124 --count 24"
+      ],
+      "evidence": "catalog/results/gantry-l2.json"
+    },
+    {
+      "id": "community-transfer",
+      "kind": "recipe",
+      "title": "Mirrored supply pads",
+      "summary": "Add 100 g to the gripper and mirror the supply pads. Record eight demonstrations. Nearest-neighbour control failed to place the controller on seed 900, while the fitted policy completed the trial.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/community/transfer.py",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "failure",
+        "community",
+        "transfer"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "workcell",
+        "phase-bc"
+      ],
+      "pins": {
+        "workcell": "0.1.0",
+        "phase-bc": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m examples.community.transfer record runs/community",
+        "python -m examples.community.transfer compare runs/community"
+      ],
+      "evidence": "catalog/results/community-transfer.json"
+    },
+    {
+      "id": "fetch-pick",
+      "kind": "task",
+      "title": "Fetch · Pick and place",
+      "summary": "Move a block to a tabletop or airborne goal in FetchPickAndPlace-v4. The MuJoCo task takes three gripper displacements and one grasp command. MIT covers the Python task code. Model assets have separate notices.",
+      "version": "1.4.3",
+      "license": "MIT",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/fetch/pick_and_place.py",
+      "maker": "Farama Foundation",
+      "tags": [
+        "mujoco",
+        "gymnasium",
+        "manipulation",
+        "goal-conditioned"
+      ],
+      "compatibility": [
+        "fetch-pick-and-place-v4"
+      ],
+      "requires": [],
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "status": "upstream",
+      "artifacts": [],
+      "commands": []
+    },
+    {
+      "id": "g1-bridge",
+      "kind": "recipe",
+      "title": "G1 · Transfer a walking policy",
+      "summary": "Map 29 actions by joint name onto a 43-actuator body. The stock gains failed, adapted gains passed at 0.5 m/s, and the faster test failed. Requires the bridge extra.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/bridge/walk.py",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "g1",
+        "walking",
+        "onnx",
+        "transfer"
+      ],
+      "compatibility": [
+        "g1-bridge-v1"
+      ],
+      "requires": [
+        "g1",
+        "g1-policy"
+      ],
+      "pins": {
+        "g1": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+        "g1-policy": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m catalog fetch g1-policy --out runs/registry --remote",
+        "python -m examples.bridge.walk --policy runs/registry/g1_policy.onnx --fetch --check"
+      ],
+      "evidence": "examples/bridge/report.json",
+      "interface": {
+        "observation": "obs float32[1,103] in Playground order, see examples/bridge/walk.py",
+        "action": "continuous_actions float32[1,29], neutral + 0.5 times output in rad, joint names in examples/bridge/report.json",
+        "phase": "1.5 Hz periodic clock",
+        "timing": "50 Hz control, 500 Hz physics"
+      }
+    },
+    {
+      "id": "g1-policy",
+      "kind": "weights",
+      "title": "Playground · G1 walking policy",
+      "summary": "A 29-action ONNX policy. Use the explicit bridge for the 43-actuator body. Direct application of the native gains failed the walking check.",
+      "version": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+      "license": "Apache-2.0",
+      "source": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/g1_policy.onnx",
+      "status": "tested",
+      "maker": "Google DeepMind",
+      "tags": [
+        "onnx",
+        "locomotion"
+      ],
+      "compatibility": [
+        "g1-bridge-v1"
+      ],
+      "requires": [],
+      "artifacts": [
+        {
+          "path": "g1_policy.onnx",
+          "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/g1_policy.onnx",
+          "bytes": 903543,
+          "sha256": "db2eb258494c1297c43d2b9ffa94cdbde97654c2a44cbab0b40fd4b990752a5b"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch g1-policy --out runs/registry --remote"
+      ],
+      "license_url": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/LICENSE",
+      "evidence": "examples/bridge/report.json",
+      "interface": {
+        "observation": "obs float32[1,103] in Playground order, see examples/bridge/walk.py",
+        "action": "continuous_actions float32[1,29], neutral + 0.5 times output in rad, joint names in examples/bridge/report.json",
+        "phase": "1.5 Hz periodic clock",
+        "timing": "50 Hz control, 500 Hz physics"
+      }
+    },
+    {
+      "id": "g1",
+      "kind": "robot",
+      "title": "Unitree G1",
+      "summary": "43-actuator model with hands. The example fixes the pelvis and moves the right arm and fingers.",
+      "version": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_g1",
+      "status": "tested",
+      "maker": "MuJoCo Menagerie",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated"
+      ],
+      "compatibility": [
+        "menagerie-g1",
+        "g1-bridge-v1"
+      ],
+      "requires": [
+        "mujoco"
+      ],
+      "pins": {
+        "mujoco": "3.3.7"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m robotfoundry.bodies g1 --fetch"
+      ],
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_g1/LICENSE",
+      "evidence": "docs/bodies.md"
+    },
+    {
+      "id": "gantry-a",
+      "kind": "weights",
+      "title": "A · Pick",
+      "summary": "The first four heads approach, descend, grasp and lift the first module. Evaluation stops after the pick.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/A.npz",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "cpu",
+        "npz",
+        "pick"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "phase-bc",
+        "pick-demos"
+      ],
+      "pins": {
+        "phase-bc": "0.1.0",
+        "pick-demos": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/gantry-l2/A.npz",
+          "bytes": 4070,
+          "sha256": "149b94ab1e62d01d6e644d2e6c4fb756abeb09ea93c2792f5267cde9fa07925b"
+        }
+      ],
+      "commands": [
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      }
+    },
+    {
+      "id": "gantry-ab",
+      "kind": "weights",
+      "title": "A + B · Composite policy",
+      "summary": "Eight phase heads joined without updating the pick controller. Use this checkpoint for evaluation on the level 2 workcell.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/AB.npz",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "cpu",
+        "npz",
+        "composite"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "gantry-a",
+        "gantry-b"
+      ],
+      "pins": {
+        "gantry-a": "0.1.0",
+        "gantry-b": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/gantry-l2/AB.npz",
+          "bytes": 7423,
+          "sha256": "4df7c1c96345a88ae9700564c6c8bc11e71417198622f4e360d9ffc578785226"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch gantry-ab --out runs/registry",
+        "python -m robotfoundry eval --out runs/registry --level 2 --policy AB --seed 500 --count 16"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      },
+      "evidence": "catalog/results/gantry-l2.json"
+    },
+    {
+      "id": "gantry-b",
+      "kind": "weights",
+      "title": "B · Place",
+      "summary": "Four placement heads trained on successful scenes with the frozen A controller. Combine with A for a full run.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/B.npz",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "cpu",
+        "npz",
+        "place"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "phase-bc",
+        "place-demos"
+      ],
+      "pins": {
+        "phase-bc": "0.1.0",
+        "place-demos": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/gantry-l2/B.npz",
+          "bytes": 4579,
+          "sha256": "5a7164a9e0f8d772713a85691b53a3bcd93c992de4c7d326f6936f28ec8f9eff"
+        }
+      ],
+      "commands": [
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24",
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill B --seed 124 --count 24"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      }
+    },
+    {
+      "id": "gantry-baselines",
+      "kind": "weights",
+      "title": "Joint cloning and phase mean",
+      "summary": "Two fits to the same 48 scripted episodes on seeds 100–147. One estimates a scene-conditioned policy. The other predicts one constant action per phase.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/policy.py",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "baseline",
+        "npz",
+        "cpu"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "commission",
+        "phase-bc"
+      ],
+      "pins": {
+        "commission": "0.1.0",
+        "phase-bc": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/gantry-l2/joint.npz",
+          "bytes": 7358,
+          "sha256": "11b9edb2058f5a1ae947e1b1d96e3f572b089e1581b8e9d2af6e32cfd482cca5"
+        },
+        {
+          "path": "catalog/assets/gantry-l2/mean.npz",
+          "bytes": 1379,
+          "sha256": "806b07a1ddeb4fd339ac6a6c2680198549b6d0eeee5c7756a9ab0e2ba8f1bbee"
+        }
+      ],
+      "commands": [
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill AB --seed 100 --count 48"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      },
+      "evidence": "docs/benchmark.json"
+    },
+    {
+      "id": "gantry-holdout",
+      "kind": "benchmark",
+      "title": "Commissioning · 64 layouts",
+      "summary": "Compare AB, joint cloning and the mean-action control on seeds 1000–1063. AB and joint both completed 64 trials. The phase mean failed every first pick. The benchmark also records six injected faults.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/docs/benchmark.json",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "evaluation",
+        "failure",
+        "holdout"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "commission",
+        "gantry-ab",
+        "gantry-baselines"
+      ],
+      "pins": {
+        "commission": "0.1.0",
+        "gantry-ab": "0.1.0",
+        "gantry-baselines": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m catalog fetch gantry-holdout --out runs/compare",
+        "python -m robotfoundry eval --out runs/compare --level 2 --policy AB --seed 1000 --count 64",
+        "python -m robotfoundry eval --out runs/compare --level 2 --policy joint --seed 1000 --count 64",
+        "python -m robotfoundry eval --out runs/compare --level 2 --policy mean --seed 1000 --count 64"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      },
+      "evidence": "docs/benchmark.json"
+    },
+    {
+      "id": "gantry-l2",
+      "kind": "recipe",
+      "title": "Train and assemble · Level 2",
+      "summary": "Fit A on scripted picks, fit B with A frozen and join the phase heads. Evaluate on 16 new layouts. Includes the fitted models, both training tables and a full evaluation trace.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/README.md",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "cpu",
+        "assembly",
+        "cloning"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "gantry-ab",
+        "commission-bench",
+        "gantry-rollout"
+      ],
+      "pins": {
+        "gantry-ab": "0.1.0",
+        "commission-bench": "0.1.0",
+        "gantry-rollout": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24",
+        "python -m robotfoundry train --out runs/rebuild --level 2 --skill B --seed 124 --count 24",
+        "python -m robotfoundry eval --out runs/rebuild --level 2 --policy AB --seed 500 --count 16 --traces",
+        "python -m catalog.repack runs/rebuild runs/rebuild"
+      ],
+      "evidence": "catalog/results/gantry-l2.json"
+    },
+    {
+      "id": "gantry-rollout",
+      "kind": "dataset",
+      "title": "Rollout · Seed 500",
+      "summary": "A complete development episode from the merged policy. Includes observations, controls and simulator history. Keep it out of the training split.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/rollout-500.npz",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "npz",
+        "evaluation",
+        "trace"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "gantry-ab",
+        "commission-bench"
+      ],
+      "pins": {
+        "gantry-ab": "0.1.0",
+        "commission-bench": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/gantry-l2/rollout-500.npz",
+          "bytes": 257308,
+          "sha256": "04aed36ce4b655d684e296349ee0398a7cf9100a87b58661b7b0a1374ffc4e66"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch gantry-rollout --out runs/registry"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      },
+      "evidence": "catalog/results/gantry-l2.json"
+    },
+    {
+      "id": "gantry",
+      "kind": "robot",
+      "title": "Cartesian gantry",
+      "summary": "A parallel gripper on three linear axes. It assembles a free rolling chassis using contact and position control.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/scene.py",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "mujoco",
+        "manipulation",
+        "simulated"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "mujoco"
+      ],
+      "pins": {
+        "mujoco": "3.3.7"
+      },
+      "artifacts": [],
+      "commands": [],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      }
+    },
+    {
+      "id": "maniskill-pd-position-velocity",
+      "title": "ManiSkill · Joint position and velocity PD control",
+      "summary": "Extend the joint position controller with velocity targets. Each action contains all position commands followed by one velocity command per joint. Use the matching ManiSkill controller configuration.",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_joint_pos_vel.py",
+      "tags": [
+        "joint-control",
+        "pd-control",
+        "maniskill",
+        "velocity"
+      ],
+      "requires": [
+        "maniskill-pd-position"
+      ],
+      "pins": {
+        "maniskill-pd-position": "3.0.1"
+      },
+      "kind": "architecture",
+      "version": "3.0.1",
+      "license": "Apache-2.0",
+      "maker": "ManiSkill",
+      "license_url": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/LICENSE",
+      "compatibility": [
+        "maniskill-3"
+      ],
+      "status": "upstream",
+      "artifacts": [],
+      "commands": []
+    },
+    {
+      "id": "maniskill-pd-position",
+      "title": "ManiSkill · Joint position PD control",
+      "summary": "Set absolute or incremental joint targets with configurable stiffness, damping and force limits. This controller requires a ManiSkill articulation and its joint configuration. No trained policy is included.",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_joint_pos.py",
+      "tags": [
+        "joint-control",
+        "pd-control",
+        "maniskill"
+      ],
+      "requires": [],
+      "kind": "architecture",
+      "version": "3.0.1",
+      "license": "Apache-2.0",
+      "maker": "ManiSkill",
+      "license_url": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/LICENSE",
+      "compatibility": [
+        "maniskill-3"
+      ],
+      "status": "upstream",
+      "artifacts": [],
+      "commands": []
+    },
+    {
+      "id": "mujoco",
+      "kind": "simulator",
+      "title": "MuJoCo 3.3.7",
+      "summary": "Physics engine pinned by the Python package. The workcell runs on CPU with no renderer during training or evaluation.",
+      "version": "3.3.7",
+      "license": "Apache-2.0",
+      "source": "https://github.com/google-deepmind/mujoco/releases/tag/3.3.7",
+      "status": "tested",
+      "maker": "Google DeepMind",
+      "tags": [
+        "physics",
+        "cpu",
+        "mjcf"
+      ],
+      "compatibility": [
+        "gantry-v1",
+        "menagerie-g1",
+        "menagerie-allegro",
+        "g1-bridge-v1"
+      ],
+      "requires": [],
+      "artifacts": [],
+      "commands": [],
+      "evidence": "catalog/results/gantry-l2.json",
+      "license_url": "https://github.com/google-deepmind/mujoco/blob/3.3.7/LICENSE"
+    },
+    {
+      "id": "phase-bc",
+      "kind": "architecture",
+      "title": "Phase-conditioned cloning",
+      "summary": "One least-squares head per phase. Scene coordinates modulate a cubic time basis. Geometry and timing are supplied, with no learned perception.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/policy.py",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "cpu",
+        "cloning",
+        "regression"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "gantry"
+      ],
+      "pins": {
+        "gantry": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      }
+    },
+    {
+      "id": "pick-demos",
+      "kind": "dataset",
+      "title": "Pick demonstrations",
+      "summary": "3,072 labelled control steps from 24 scripted picks. Seeds 100–123, phases 0–3. Includes episode and frame indices.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/pick.npz",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "npz",
+        "synthetic",
+        "training"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "commission"
+      ],
+      "pins": {
+        "commission": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/gantry-l2/pick.npz",
+          "bytes": 29806,
+          "sha256": "a97775f93488b9e2fcbf75c74587f03dbc4cb02da77bfcf77a6becc64fb878f0"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch pick-demos --out runs/registry"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      }
+    },
+    {
+      "id": "place-demos",
+      "kind": "dataset",
+      "title": "Placement demonstrations",
+      "summary": "6,432 teacher targets from 24 successful level 2 episodes. A handles the picks. Only phases 4–7 on seeds 124–147 enter the fit.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/gantry-l2/place.npz",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "npz",
+        "synthetic",
+        "training"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "commission",
+        "gantry-a"
+      ],
+      "pins": {
+        "commission": "0.1.0",
+        "gantry-a": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/gantry-l2/place.npz",
+          "bytes": 75160,
+          "sha256": "cb4036fa701a2fd499d23dd4b0005fe41f4d283832cff0e9b1f9575a1976b59e"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch place-demos --out runs/registry"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      }
+    },
+    {
+      "id": "robosuite-sac",
+      "kind": "benchmark",
+      "title": "robosuite · Soft Actor-Critic benchmark",
+      "summary": "Compare Panda and Sawyer with pose or joint velocity control under the v1.0 protocol documented in robosuite 1.5.2. This MIT reference covers the protocol only. The experiment code lives in a separate repository.",
+      "version": "1.5.2",
+      "license": "MIT",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/docs/algorithms/benchmarking.md",
+      "maker": "ARISE Initiative",
+      "tags": [
+        "mujoco",
+        "reinforcement-learning",
+        "sac",
+        "manipulation"
+      ],
+      "compatibility": [
+        "robosuite-1-0"
+      ],
+      "requires": [],
+      "license_url": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/LICENSE",
+      "status": "upstream",
+      "artifacts": [],
+      "commands": []
+    },
+    {
+      "id": "timing-mlp",
+      "kind": "architecture",
+      "title": "Neural timing model",
+      "summary": "A shared tanh network learns timing from phase progress. Eight scene-conditioned affine heads predict the four setpoints. Joint training fits 472 parameters.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/neural/train.py",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "mlp",
+        "cloning",
+        "cpu"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "gantry"
+      ],
+      "pins": {
+        "gantry": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [
+        "python -m examples.neural train"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      },
+      "evidence": "examples/neural/report.json"
+    },
+    {
+      "id": "timing-weights",
+      "kind": "weights",
+      "title": "Timing MLP · Joint fit",
+      "summary": "Trained on the same selected pick and place rows. Recheck against the 16 development scenes and compare against the fixed-clock control in the report.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/assets/neural/mlp.npz",
+      "status": "tested",
+      "maker": "RoboHatchery",
+      "tags": [
+        "mlp",
+        "npz",
+        "cpu"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "timing-mlp",
+        "pick-demos",
+        "place-demos"
+      ],
+      "pins": {
+        "timing-mlp": "0.1.0",
+        "pick-demos": "0.1.0",
+        "place-demos": "0.1.0"
+      },
+      "artifacts": [
+        {
+          "path": "catalog/assets/neural/mlp.npz",
+          "bytes": 2921,
+          "sha256": "5a797f67cb301afacc4f30c38a62539566a14eab275e8e0cf796d906521a9dcc"
+        }
+      ],
+      "commands": [
+        "python -m examples.neural check"
+      ],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      },
+      "evidence": "examples/neural/report.json"
+    },
+    {
+      "id": "workcell",
+      "kind": "simulator",
+      "title": "Assembly workcell",
+      "summary": "Randomized parts, a wheeled chassis and a gantry in one seeded MJCF scene. A scripted drive test checks the assembly.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/robotfoundry/sim.py",
+      "status": "bundled",
+      "maker": "RoboHatchery",
+      "tags": [
+        "mjcf",
+        "cpu",
+        "simulation"
+      ],
+      "compatibility": [
+        "gantry-v1"
+      ],
+      "requires": [
+        "gantry"
+      ],
+      "pins": {
+        "gantry": "0.1.0"
+      },
+      "artifacts": [],
+      "commands": [],
+      "interface": {
+        "observation": "[sx, sy, dx, dy, zs, zd, t] world coordinates in m and progress in [0,1]",
+        "action": "[x, y, z, half_gap] absolute world setpoints in m",
+        "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
+        "timing": "50 Hz, phase and progress supplied by simulator"
+      }
+    }
+  ]
+}

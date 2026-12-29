@@ -1,0 +1,24 @@
+{
+  "id": "robosuite-sac",
+  "kind": "benchmark",
+  "title": "robosuite · Soft Actor-Critic benchmark",
+  "summary": "Compare Panda and Sawyer with pose or joint velocity control under the v1.0 protocol documented in robosuite 1.5.2. This MIT reference covers the protocol only. The experiment code lives in a separate repository.",
+  "version": "1.5.2",
+  "license": "MIT",
+  "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/docs/algorithms/benchmarking.md",
+  "maker": "ARISE Initiative",
+  "tags": [
+    "mujoco",
+    "reinforcement-learning",
+    "sac",
+    "manipulation"
+  ],
+  "compatibility": [
+    "robosuite-1-0"
+  ],
+  "requires": [],
+  "license_url": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/LICENSE",
+  "status": "upstream",
+  "artifacts": [],
+  "commands": []
+}

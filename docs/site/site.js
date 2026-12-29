@@ -54,10 +54,26 @@ let zh = new URL(location.href).searchParams.get("lang")==="zh";
 let resources = [], currentKind="all", limit=6, currentRun=0, skill=2, loaded=false;
 const query = $("#query"), status = $("#status"), dialog=$("dialog");
 const t = (english,chinese) => zh ? chinese : english;
-const nameOf = r => zh && translations[r.id]?.[0] || r.title;
-const summary = r => zh && translations[r.id]?.[1] || r.summary;
+const nameOf = r => zh && (r.title_zh || translations[r.id]?.[0]) || r.title;
+const summary = r => zh && (r.summary_zh || translations[r.id]?.[1]) || r.summary;
 const find = id => resources.find(r=>r.id===id);
-const rank = r => featured.includes(r.id) ? featured.indexOf(r.id) : 100;
+// Extra cards need only a manifest. Do not fetch off-site images or embed contributor markup.
+function media(r,key){
+  const hint=r[key];
+  const legacy=key==="video"?videos:images;
+  const pattern=key==="video"?/^docs\/media\/[A-Za-z0-9][A-Za-z0-9_-]*\.mp4$/:
+    /^docs\/media\/[A-Za-z0-9][A-Za-z0-9_-]*\.(?:jpg|png|webp)$/;
+  if(typeof hint==="string" && pattern.test(hint)) {
+    return hint.slice("docs/media/".length);
+  }
+  return Object.hasOwn(legacy,r.id) ? legacy[r.id] : null;
+}
+function rank(r) {
+  const slot=featured.indexOf(r.id);
+  if(slot===0 || slot===1) return slot;
+  if(r.preview) return r.video ? 2 : 3;
+  return slot===-1 ? 100 : 4+slot;
+}
 const tag = (what,cls="",...children) => {
   const el=document.createElement(what);
   el.className=cls;
@@ -104,18 +120,19 @@ const category = r=>tag("span","kind",icon(r.kind),t(...labels[r.kind]));
 const resourceURL = id=>"#r/"+encodeURIComponent(id);
 function card(r) {
   const a=link("",resourceURL(r.id),"card");
-  const pic=images[r.id];
-  if(typeof pic==="string" && !(currentKind==="all" && !query.value && status.value==="any" && ["g1","gantry"].includes(r.id))) {
+  const pic=media(r,"preview");
+  if(pic) {
     const img=tag("img");
     img.alt="";
     img.src="media/"+pic;
-    const preview=tag("div","preview "+(pic==="poster.jpg"?"gantry":pic.split(".")[0]),img);
+    const style=r.preview?"contribution":pic==="poster.jpg"?"gantry":pic.split(".")[0];
+    const preview=tag("div","preview "+style,img);
     preview.style.setProperty("--asset",`url("${img.src}")`);
     a.append(preview);
   }
   const kind=category(r);
   kind.style.width="100%";
-  kind.append(tag("span","corner",icon(videos[r.id]?"play":"right")));
+  kind.append(tag("span","corner",icon(media(r,"video")?"play":"right")));
   a.append(tag("div","inner",kind,tag("h3","",nameOf(r)),tag("p","desc",summary(r)),
     tag("div","meta",tag("span","",r.maker),statusMark(r))));
   return a;
@@ -125,7 +142,7 @@ function list() {
   const words=query.value.trim().toLowerCase().split(/\s+/);
   const matches=resources.filter(r=>{
     if(currentKind!=="all" && currentKind!==r.kind || status.value!=="any" && status.value!==r.status) return false;
-    const haystack=[r.id,r.title,r.summary,r.maker,r.license,r.kind,labels[r.kind],translations[r.id],r.tags,r.compatibility].join(" ").toLowerCase();
+    const haystack=[r.id,r.title,r.summary,r.title_zh,r.summary_zh,r.maker,r.license,r.kind,labels[r.kind],translations[r.id],r.tags,r.compatibility].join(" ").toLowerCase();
     return words.every(w=>haystack.includes(w));
   });
   $("#count").textContent=matches.length;
@@ -158,29 +175,39 @@ function detail(r,box) {
     link(t("Manifest","资源清单"),source(`catalog/resources/${r.id}.json`)));
   if(r.evidence) src.append(link(t("Evidence","实测依据"),source(r.evidence)));
   box.append(category(r),heading,info,tag("p","",summary(r)),src);
-  if(typeof videos[r.id]==="string"){
+  const movie=media(r,"video"),poster=media(r,"preview");
+  if(movie){
     const video=tag("video");
     video.controls=true;
     video.playsInline=true;
-    video.preload="none";
-    video.poster="media/"+images[r.id];
-    video.src="media/"+videos[r.id];
+    video.preload=poster?"none":"metadata";
+    if(poster) video.poster="media/"+poster;
+    video.src="media/"+movie;
     video.setAttribute("aria-label",nameOf(r));
     box.append(video);
     if(r.id==="g1-bridge") box.append(tag("p","",t(
       "Matching joint names alone led to a fall at 3.18 s. With 29 pairs of servo gains adjusted, the same policy traveled 3.40 m in six seconds. At a 1.5 m/s command, it veered out of lane.",
       "仅匹配关节名称时，3.18 秒触发跌倒判定。调整 29 对伺服增益后，同一策略在 6 秒内走了 3.40 米。速度指令提高到 1.5 米/秒时，模型仍会偏离规定通道。")));
-  } else if(["allegro","g1"].includes(r.id)){
-    const still=tag("img");still.src="media/"+images[r.id];still.alt=nameOf(r);
-    const button=tag("button","button more",t("Play motion","播放动作"));
-    button.onclick=()=>{
-      const play=still.src.endsWith(".png");
-      still.src=`media/${r.id}.${play?"gif":"png"}`;
-      button.textContent=play?t("Stop","停止"):t("Play motion","播放动作");
-    };
-    box.append(still,button);
+  } else if(poster){
+    const still=tag("img");still.src="media/"+poster;still.alt=nameOf(r);
+    box.append(still);
+    if(!r.preview && ["allegro","g1"].includes(r.id)){
+      const button=tag("button","button more",t("Play motion","播放动作"));
+      button.onclick=()=>{
+        const play=still.src.endsWith(".png");
+        still.src=`media/${r.id}.${play?"gif":"png"}`;
+        button.textContent=play?t("Stop","停止"):t("Play motion","播放动作");
+      };
+      box.append(button);
+    }
   }
   const section=(title,...nodes)=>box.append(tag("h3","",title),...nodes);
+  const commands=()=>{
+    if(r.commands.length) section(t("Commands","运行命令"),
+      tag("p","",t("Review the manifest and prerequisites first. Run from the project directory after setup.",
+        "请先检查资源清单和前置条件。安装后在项目根目录运行。")),terminal(r.commands.join("\n")));
+  };
+  if(r.kind==="recipe") commands();
   const group=(title,items)=>{
     if(items.length) section(title,tag("div","resource-links",...items.map(x=>link(nameOf(x),resourceURL(x.id),"resource-link"))));
   };
@@ -202,10 +229,11 @@ function detail(r,box) {
     const terms=Object.entries(r.interface).flatMap(([key,value])=>[tag("dt","",key),tag("dd","",value)]);
     section(t("Control interface","控制接口"),tag("dl","",...terms));
   }
-  section(t("Inspect locally","本地查看"),terminal(`python -m catalog show ${r.id}`));
-  if(r.commands.length){
-    section(t("Commands","运行命令"),tag("p","",t("Review the manifest and prerequisites first. Run from the project directory after setup.",
-      "请先检查资源清单和前置条件。安装后在项目根目录运行。")),terminal(r.commands.join("\n")));
+  if(r.kind==="recipe"){
+    section(t("Plan locally","本地检查配方"),terminal(`python -m catalog plan ${r.id}`));
+  } else {
+    section(t("Inspect locally","本地查看"),terminal(`python -m catalog show ${r.id}`));
+    commands();
   }
   if(r.artifacts.length){
     section(t("Files · SHA-256","文件及 SHA-256"));

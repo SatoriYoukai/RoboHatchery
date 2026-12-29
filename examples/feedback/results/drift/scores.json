@@ -1,0 +1,116 @@
+{
+  "nominal": {
+    "passed": 12,
+    "total": 36,
+    "failures": {
+      "place_battery": 24
+    },
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 6,
+      "8": 0,
+      "11": 0,
+      "14": 0,
+      "17": 0
+    }
+  },
+  "labels_without_sensor": {
+    "passed": 12,
+    "total": 36,
+    "failures": {
+      "place_battery": 24
+    },
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 6,
+      "8": 0,
+      "11": 0,
+      "14": 0,
+      "17": 0
+    }
+  },
+  "learned": {
+    "passed": 36,
+    "total": 36,
+    "failures": {},
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 6,
+      "8": 6,
+      "11": 6,
+      "14": 6,
+      "17": 6
+    }
+  },
+  "masked": {
+    "passed": 12,
+    "total": 36,
+    "failures": {
+      "place_battery": 24
+    },
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 6,
+      "8": 0,
+      "11": 0,
+      "14": 0,
+      "17": 0
+    }
+  },
+  "swapped": {
+    "passed": 6,
+    "total": 36,
+    "failures": {
+      "place_battery": 30
+    },
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 0,
+      "8": 0,
+      "11": 0,
+      "14": 0,
+      "17": 0
+    }
+  },
+  "geometric": {
+    "passed": 36,
+    "total": 36,
+    "failures": {},
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 6,
+      "8": 6,
+      "11": 6,
+      "14": 6,
+      "17": 6
+    }
+  },
+  "early": {
+    "passed": 12,
+    "total": 36,
+    "failures": {
+      "place_battery": 24
+    },
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 6,
+      "8": 0,
+      "11": 0,
+      "14": 0,
+      "17": 0
+    }
+  },
+  "command_log": {
+    "passed": 36,
+    "total": 36,
+    "failures": {},
+    "passes_by_abs_mm": {
+      "2": 6,
+      "5": 6,
+      "8": 6,
+      "11": 6,
+      "14": 6,
+      "17": 6
+    }
+  }
+}

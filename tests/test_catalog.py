@@ -21,6 +21,9 @@ def card():
     ("pins", {"fake": "2"}), ("requires", ["missing-pin"]), ("status", "tested"),
     ("evidence", "/etc/passwd"), ("artifacts", ["data"]), ("commands", ["echo run"]),
     ("script", "arbitrary"), ("interface", {"action": "unknown"}),
+    ("preview", "docs/media/../page.png"), ("video", "https://example.com/movie.mp4"),
+    ("preview", "docs/media/file.svg"), ("video", "docs/media/file.jpg"),
+    ("title_zh", ""), ("summary_zh", "a\nb"),
 ])
 def test_bad_cards(field, value):
     with pytest.raises(ValueError):
@@ -90,6 +93,18 @@ def test_index_optional_for_submissions(tmp_path):
     assert main(["check", "--index"], tmp_path) == 0
     submit(tmp_path, json.dumps({**card(), "title": "Updated"}))
     assert main(["check", "--index"], tmp_path) == 1
+
+
+def test_optional_local_media(tmp_path):
+    row = {**card(), "preview": "docs/media/item.png", "video": "docs/media/item.mp4",
+           "title_zh": "抓放", "summary_zh": "在仿真中放置物体。"}
+    submit(tmp_path, json.dumps(row))
+    folder = tmp_path / "docs/media"
+    folder.mkdir(parents=True)
+    (folder / "item.png").touch()
+    assert main(["check"], tmp_path) == 1
+    (folder / "item.mp4").touch()
+    assert load(tmp_path)[row["id"]] == row
 
 
 def test_cli(tmp_path, capsys):

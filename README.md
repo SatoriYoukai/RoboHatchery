@@ -10,6 +10,8 @@
 
 **First challenge · Robots that build robots.** Can the gripper seat both modules well enough for the rover to drive and stop without losing either one? [Video guide](docs/video.md).
 
+**[Same starting scene, opposite placement corrections](examples/feedback/README.md).** At seed 921002, a −8 mm error in the grasp command required a −9 mm correction to place the battery. A +8 mm error required +9 mm. Only one of five tested corrections worked in each case. On 18 new layouts with both drift directions, a learned correction and a simple geometric rule each passed **36/36** trials. The uncorrected policy passed **12/36**.
+
 ## Explore a recipe
 
 A recipe pairs a simulator with six kinds of resources. The [catalog](catalog/README.md) records how they fit together for a particular experiment. Here is one built for MuJoCo.

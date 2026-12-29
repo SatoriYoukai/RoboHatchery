@@ -1,0 +1,123 @@
+{
+  "kind": "registration",
+  "labels": [
+    {
+      "seed": 911000,
+      "shift_mm": -2,
+      "measured_mm": -2.0163146474389237,
+      "accepted_mm": [
+        0.0,
+        9.0
+      ],
+      "target_mm": 4.5
+    },
+    {
+      "seed": 911000,
+      "shift_mm": 2,
+      "measured_mm": 1.98132642224091,
+      "accepted_mm": [
+        0.0
+      ],
+      "target_mm": 0.0
+    },
+    {
+      "seed": 911001,
+      "shift_mm": -5,
+      "measured_mm": -5.014544583330043,
+      "accepted_mm": [
+        0.0,
+        9.0
+      ],
+      "target_mm": 4.5
+    },
+    {
+      "seed": 911001,
+      "shift_mm": 5,
+      "measured_mm": 4.979556812589157,
+      "accepted_mm": [
+        -9.0,
+        0.0
+      ],
+      "target_mm": -4.5
+    },
+    {
+      "seed": 911002,
+      "shift_mm": -8,
+      "measured_mm": -8.012773272434666,
+      "accepted_mm": [
+        9.0
+      ],
+      "target_mm": 9.0
+    },
+    {
+      "seed": 911002,
+      "shift_mm": 8,
+      "measured_mm": 7.977787776528232,
+      "accepted_mm": [
+        -9.0
+      ],
+      "target_mm": -9.0
+    },
+    {
+      "seed": 911003,
+      "shift_mm": -11,
+      "measured_mm": -10.996729901333282,
+      "accepted_mm": [
+        9.0
+      ],
+      "target_mm": 9.0
+    },
+    {
+      "seed": 911003,
+      "shift_mm": 11,
+      "measured_mm": 10.996729900452497,
+      "accepted_mm": [
+        -9.0
+      ],
+      "target_mm": -9.0
+    },
+    {
+      "seed": 911004,
+      "shift_mm": -14,
+      "measured_mm": -13.996034097962708,
+      "accepted_mm": [
+        9.0,
+        18.0
+      ],
+      "target_mm": 13.5
+    },
+    {
+      "seed": 911004,
+      "shift_mm": 14,
+      "measured_mm": 13.996034098522133,
+      "accepted_mm": [
+        -18.0,
+        -9.0
+      ],
+      "target_mm": -13.5
+    },
+    {
+      "seed": 911005,
+      "shift_mm": -17,
+      "measured_mm": -16.995276069523182,
+      "accepted_mm": [
+        18.0
+      ],
+      "target_mm": 18.0
+    },
+    {
+      "seed": 911005,
+      "shift_mm": 17,
+      "measured_mm": 16.995276069855134,
+      "accepted_mm": [
+        -18.0
+      ],
+      "target_mm": -18.0
+    }
+  ],
+  "trials": 60,
+  "passing_trials": 17,
+  "slope": -0.9917629943609787,
+  "intercept_mm": 0.36632525638044827,
+  "blind_mm": 0.375
+}

@@ -125,6 +125,13 @@ publish its own index with the same CLI.
 | `compatibility`, `interface` | At least one shared profile throughout a plan. Optional contracts specify observation, action, phase and timing. Declared contracts must match exactly. |
 | `artifacts` | An array of path, bytes and sha256 records. Use a file under `catalog/assets/` or a basename with an immutable raw GitHub `url`. Accepted extensions include NPZ, ONNX, safetensors, Parquet, CSV and JSONL. |
 | `commands` | Plain Python module invocations for review. Use an empty array for source-only entries. |
+| `title_zh`, `summary_zh` | Optional Chinese text. The site falls back to the English fields. |
+| `preview`, `video` | Optional existing files directly under `docs/media/`. Use a local PNG, JPG or WebP still and an MP4 clip. The CLI checks paths and extensions. Review the content and redistribution rights separately. |
+
+See [the feedback recipe](resources/feedback-replay.json) for a bilingual
+example. Its [experiment report](../examples/feedback/README.md) includes both
+successes and controls. The runner trains a fresh level 1 policy. No level 2
+checkpoint is needed.
 
 ### Maintainers
 

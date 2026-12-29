@@ -1,0 +1,41 @@
+{
+  "id": "feedback-replay",
+  "kind": "recipe",
+  "title": "Use pick feedback to correct placement",
+  "summary": "Two one-axis disturbances, each with 18 layouts tested in both directions. Learned and geometric corrections each passed 36/36 cases, up from 12/36. A post hoc rule using exact initial position and the logged grasp command tied them without post-lift sensing. Use fresh run directories.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/feedback/run.py",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "cpu",
+    "feedback",
+    "calibration",
+    "assembly"
+  ],
+  "compatibility": [
+    "gantry-v1"
+  ],
+  "requires": [
+    "battery",
+    "phase-bc"
+  ],
+  "pins": {
+    "battery": "0.1.0",
+    "phase-bc": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m examples.feedback.run both --kind registration --out runs/registration",
+    "python -m examples.feedback.run both --kind drift --out runs/drift",
+    "python -m examples.feedback.check runs/registration",
+    "python -m examples.feedback.check runs/drift",
+    "python -m examples.feedback.no_late --out runs/no-late"
+  ],
+  "evidence": "examples/feedback/README.md",
+  "title_zh": "利用抓取反馈修正放置位置",
+  "summary_zh": "两种单轴扰动各用 18 个布局，逐一测试正反两个方向。未修正时每组通过 12/36，学习修正和几何修正都通过 36/36。事后设计的规则只用精确初始位置和抓取指令记录，也能达到相同成绩，无需提起后再测量。请使用全新运行目录。",
+  "preview": "docs/media/feedback.png",
+  "video": "docs/media/feedback.mp4"
+}

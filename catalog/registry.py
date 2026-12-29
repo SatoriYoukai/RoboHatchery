@@ -24,7 +24,8 @@ REQUIRED = {
     "id", "kind", "title", "summary", "version", "license", "source", "status", "maker",
     "tags", "compatibility", "requires", "commands", "artifacts",
 }
-OPTIONAL = {"evidence", "license_url", "pins", "interface"}
+MEDIA = {"preview": r"png|jpg|webp", "video": "mp4"}
+OPTIONAL = {"evidence", "license_url", "pins", "interface", "title_zh", "summary_zh", *MEDIA}
 INTERFACE = {"observation", "action", "phase", "timing"}
 
 
@@ -84,6 +85,13 @@ def validate(row):
     require(row["status"] in STATUSES, "invalid status")
     for field in ("title", "summary", "maker"):
         require(_text(row[field], 320 if field == "summary" else 100), f"invalid {field}")
+    for field, length in (("title_zh", 100), ("summary_zh", 320)):
+        if field in row:
+            require(_text(row[field], length), f"invalid {field}")
+    for field, formats in MEDIA.items():
+        if field in row:
+            pattern = rf"docs/media/[A-Za-z0-9][A-Za-z0-9_-]*\.(?:{formats})"
+            require(_text(row[field]) and re.fullmatch(pattern, row[field]), f"invalid {field} path")
     require(_text(row["version"]) and re.fullmatch(VERSION, row["version"]), "invalid version")
     _url(row["source"])
     if "license_url" in row:
@@ -173,8 +181,9 @@ def load(root=ROOT):
             row = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_unique)
             validate(row)
             require(path.stem == row["id"] and path.stem not in records, "filename must match a unique id")
-            if "evidence" in row:
-                local(root, row["evidence"])
+            for field in ("evidence", *MEDIA):
+                if field in row:
+                    local(root, row[field])
             for item in row["artifacts"]:
                 if "url" not in item:
                     verify(local(root, item["path"]), item)

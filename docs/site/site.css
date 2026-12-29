@@ -216,3 +216,10 @@ dialog::backdrop{background:#081c30ab;backdrop-filter:blur(5px)}
 .badges code{font-size:13px;background:#edf3f5;padding:3px 7px;border-radius:4px}
 .badges>*{min-width:0}
 :lang(zh) .intro p{text-wrap:balance}
+.card .desc,.card .meta,.badges,.tag,.resource-link{overflow-wrap:anywhere;max-width:100%;min-width:0}
+.card .desc{width:100%}
+.preview.contribution img{object-fit:contain}
+.preview.contribution:before{filter:blur(20px) brightness(.8)}
+#detail .resource-link{text-align:left}
+#detail dd{min-width:0}
+#detail video{background-color:var(--ink)}

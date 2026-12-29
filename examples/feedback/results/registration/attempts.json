@@ -1,0 +1,602 @@
+[
+  {
+    "seed": 911000,
+    "shift_mm": -2,
+    "measured_mm": -2.0163146474389237,
+    "early_mm": -2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911000,
+    "shift_mm": -2,
+    "measured_mm": -2.0163146474389237,
+    "early_mm": -2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911000,
+    "shift_mm": -2,
+    "measured_mm": -2.0163146474389237,
+    "early_mm": -2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": 0.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911000,
+    "shift_mm": -2,
+    "measured_mm": -2.0163146474389237,
+    "early_mm": -2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": 9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911000,
+    "shift_mm": -2,
+    "measured_mm": -2.0163146474389237,
+    "early_mm": -2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911000,
+    "shift_mm": 2,
+    "measured_mm": 1.98132642224091,
+    "early_mm": 2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911000,
+    "shift_mm": 2,
+    "measured_mm": 1.98132642224091,
+    "early_mm": 2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "premature_motion"
+  },
+  {
+    "seed": 911000,
+    "shift_mm": 2,
+    "measured_mm": 1.98132642224091,
+    "early_mm": 2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": 0.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911000,
+    "shift_mm": 2,
+    "measured_mm": 1.98132642224091,
+    "early_mm": 2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": 9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911000,
+    "shift_mm": 2,
+    "measured_mm": 1.98132642224091,
+    "early_mm": 2.0,
+    "grasp_error_mm": -4.7297235572507645e-12,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911001,
+    "shift_mm": -5,
+    "measured_mm": -5.014544583330043,
+    "early_mm": -5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911001,
+    "shift_mm": -5,
+    "measured_mm": -5.014544583330043,
+    "early_mm": -5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911001,
+    "shift_mm": -5,
+    "measured_mm": -5.014544583330043,
+    "early_mm": -5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": 0.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911001,
+    "shift_mm": -5,
+    "measured_mm": -5.014544583330043,
+    "early_mm": -5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": 9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911001,
+    "shift_mm": -5,
+    "measured_mm": -5.014544583330043,
+    "early_mm": -5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911001,
+    "shift_mm": 5,
+    "measured_mm": 4.979556812589157,
+    "early_mm": 5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911001,
+    "shift_mm": 5,
+    "measured_mm": 4.979556812589157,
+    "early_mm": 5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": -9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911001,
+    "shift_mm": 5,
+    "measured_mm": 4.979556812589157,
+    "early_mm": 5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": 0.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911001,
+    "shift_mm": 5,
+    "measured_mm": 4.979556812589157,
+    "early_mm": 5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": 9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911001,
+    "shift_mm": 5,
+    "measured_mm": 4.979556812589157,
+    "early_mm": 5.000000000000001,
+    "grasp_error_mm": 1.5307199952019346e-11,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": -8,
+    "measured_mm": -8.012773272434666,
+    "early_mm": -8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": -8,
+    "measured_mm": -8.012773272434666,
+    "early_mm": -8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": -8,
+    "measured_mm": -8.012773272434666,
+    "early_mm": -8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": -8,
+    "measured_mm": -8.012773272434666,
+    "early_mm": -8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": 9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911002,
+    "shift_mm": -8,
+    "measured_mm": -8.012773272434666,
+    "early_mm": -8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": 8,
+    "measured_mm": 7.977787776528232,
+    "early_mm": 8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": 8,
+    "measured_mm": 7.977787776528232,
+    "early_mm": 8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": -9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911002,
+    "shift_mm": 8,
+    "measured_mm": 7.977787776528232,
+    "early_mm": 8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": 8,
+    "measured_mm": 7.977787776528232,
+    "early_mm": 8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": 9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911002,
+    "shift_mm": 8,
+    "measured_mm": 7.977787776528232,
+    "early_mm": 8.0,
+    "grasp_error_mm": 9.332812300755222e-12,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": -11,
+    "measured_mm": -10.996729901333282,
+    "early_mm": -11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": -11,
+    "measured_mm": -10.996729901333282,
+    "early_mm": -11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": -11,
+    "measured_mm": -10.996729901333282,
+    "early_mm": -11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": -11,
+    "measured_mm": -10.996729901333282,
+    "early_mm": -11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": 9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911003,
+    "shift_mm": -11,
+    "measured_mm": -10.996729901333282,
+    "early_mm": -11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "premature_motion"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": 11,
+    "measured_mm": 10.996729900452497,
+    "early_mm": 11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "premature_motion"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": 11,
+    "measured_mm": 10.996729900452497,
+    "early_mm": 11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": -9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911003,
+    "shift_mm": 11,
+    "measured_mm": 10.996729900452497,
+    "early_mm": 11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": 11,
+    "measured_mm": 10.996729900452497,
+    "early_mm": 11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": 9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911003,
+    "shift_mm": 11,
+    "measured_mm": 10.996729900452497,
+    "early_mm": 11.0,
+    "grasp_error_mm": 3.4139358007223564e-11,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911004,
+    "shift_mm": -14,
+    "measured_mm": -13.996034097962708,
+    "early_mm": -13.999999999999998,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911004,
+    "shift_mm": -14,
+    "measured_mm": -13.996034097962708,
+    "early_mm": -13.999999999999998,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911004,
+    "shift_mm": -14,
+    "measured_mm": -13.996034097962708,
+    "early_mm": -13.999999999999998,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911004,
+    "shift_mm": -14,
+    "measured_mm": -13.996034097962708,
+    "early_mm": -13.999999999999998,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": 9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911004,
+    "shift_mm": -14,
+    "measured_mm": -13.996034097962708,
+    "early_mm": -13.999999999999998,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": 18.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911004,
+    "shift_mm": 14,
+    "measured_mm": 13.996034098522133,
+    "early_mm": 13.999999999998327,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": -18.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911004,
+    "shift_mm": 14,
+    "measured_mm": 13.996034098522133,
+    "early_mm": 13.999999999998327,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": -9.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911004,
+    "shift_mm": 14,
+    "measured_mm": 13.996034098522133,
+    "early_mm": 13.999999999998327,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911004,
+    "shift_mm": 14,
+    "measured_mm": 13.996034098522133,
+    "early_mm": 13.999999999998327,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": 9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911004,
+    "shift_mm": 14,
+    "measured_mm": 13.996034098522133,
+    "early_mm": 13.999999999998327,
+    "grasp_error_mm": -2.1774249070460883e-11,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": -17,
+    "measured_mm": -16.995276069523182,
+    "early_mm": -17.0,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": -18.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": -17,
+    "measured_mm": -16.995276069523182,
+    "early_mm": -17.0,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": -17,
+    "measured_mm": -16.995276069523182,
+    "early_mm": -17.0,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": -17,
+    "measured_mm": -16.995276069523182,
+    "early_mm": -17.0,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": 9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": -17,
+    "measured_mm": -16.995276069523182,
+    "early_mm": -17.0,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": 18.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911005,
+    "shift_mm": 17,
+    "measured_mm": 16.995276069855134,
+    "early_mm": 16.99999999999833,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": -18.0,
+    "success": true,
+    "failure": ""
+  },
+  {
+    "seed": 911005,
+    "shift_mm": 17,
+    "measured_mm": 16.995276069855134,
+    "early_mm": 16.99999999999833,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": -9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": 17,
+    "measured_mm": 16.995276069855134,
+    "early_mm": 16.99999999999833,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": 0.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": 17,
+    "measured_mm": 16.995276069855134,
+    "early_mm": 16.99999999999833,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": 9.0,
+    "success": false,
+    "failure": "place_battery"
+  },
+  {
+    "seed": 911005,
+    "shift_mm": 17,
+    "measured_mm": 16.995276069855134,
+    "early_mm": 16.99999999999833,
+    "grasp_error_mm": -1.2961853812498703e-11,
+    "command_mm": 18.0,
+    "success": false,
+    "failure": "place_battery"
+  }
+]

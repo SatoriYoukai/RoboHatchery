@@ -4,6 +4,12 @@
 
 **找一台机器人，选一个控制器，看看哪些组合已经有人试过，再亲手复现。** RoboHatchery 是一个开放的机器人仿真实验目录。每份配方都列出实验需要的资源、运行步骤和检验方法。你也可以[提交自己的配方](CONTRIBUTING.md)。
 
+**[跟着无人机和无人车巡检三维仓库](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=zh)** · [看仿真实录](https://satoriyoukai.github.io/RoboHatchery/media/warehouse-zh.mp4) · [复现实验](examples/warehouse/README.md)
+
+[![无人机与载货无人车在仓库货架间巡检。点击打开三维回放。](docs/media/warehouse.png)](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=zh)
+
+北侧通道被一块托盘挡住了。[第 4.2 秒跟飞](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=zh&view=drone&t=4.2)，看无人机测出哪条路通畅。再切到[第 5.66 秒跟车](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=zh&run=local&view=cart&t=5.66)，看只靠车载测距的无人车何时折返。两次仿真中无人机都飞行，只有协作组使用其读数。在这一布局下，协作组用时 32.62 秒，车载组用时 40.03 秒。固定在 1.5 米高处的传感器也能选对路。可拖动时间轴、切换镜头，查看 MuJoCo 记录的运动轨迹。
+
 **[Fetch 机械臂能用上 Panda 的经验吗？](examples/experience/README.md)** 用 Panda 在 PyBullet 里的运动记录拟合控制器，换到 MuJoCo 里让 Fetch 试一试。[打开迁移实验笔记本](https://colab.research.google.com/github/SatoriYoukai/RoboHatchery/blob/main/notebooks/transfer.ipynb)或[在本地运行](#把控制器用到另一台机器人上)。
 
 [G1 行走对比视频](docs/media/walk.mp4) · [更换机器人模型](examples/bridge/README.md) · [试用神经控制器](examples/neural/README.md)

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "robohatchery"
-version = "0.2.0"
+version = "0.2.1"
 description = "Robots building robots in simulation"
 readme = "README.md"
 license = "MIT"

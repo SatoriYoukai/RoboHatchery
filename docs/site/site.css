@@ -45,7 +45,25 @@ h1 em{font-style:normal;color:#068f7d}
 .primary:hover{background:#174463;border-color:#174463}
 .primary svg{color:#65f0cd}
 .button#watch svg{color:var(--teal)}
-.drawing{margin:4px -1.5% 0 0;position:relative;align-self:center;user-select:none}
+.showcase{background:var(--ink);color:#fff;border-radius:17px;margin:32px 0;box-shadow:0 16px 40px #132d4017,0 2px 6px #152d4226;overflow:hidden;min-width:0}
+.warehouse{position:relative}
+#flight-movie{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.play-cover{position:absolute;inset:0;width:100%;display:flex;align-items:end;justify-content:flex-end;padding:17px 19px;background:linear-gradient(transparent 75%,#041d342e)}
+.play-cover>span,.interactive,.film-recipe>span,.showcase figcaption{display:flex;align-items:center}
+.play-cover>span{color:#fff;background:#081b2fdd;border-radius:30px;padding:10px 16px;font-size:14px;font-weight:600;gap:9px;border:1px solid #ffffff66;transition:background .2s}
+.play-cover svg{width:16px;height:16px;color:#68f4ce}
+.play-cover:hover>span{background:#0a263f}
+.play-cover:focus-visible{outline-offset:-4px;outline-color:#69efdc}
+.showcase figcaption{justify-content:space-between;gap:10px;padding:15px 21px;text-align:left}
+.film-recipe strong{font:650 clamp(16px,1.45vw,21px)/1.25 var(--type);letter-spacing:-.02em}
+.film-recipe>span{color:#a6d3dc;font-size:13px;gap:7px;margin-top:4px}
+.film-recipe svg{width:15px;height:15px}
+.film-recipe:hover>span{color:#80ffdc}
+.interactive{font-weight:650;gap:9px;border-radius:9px;color:var(--ink);background:#74edce;font-size:15px;line-height:1.35;padding:13px 17px;flex:none}
+.interactive:hover{background:#9af7de}
+.blueprint{margin-top:12px}
+.blueprint summary{cursor:pointer;color:#6ef2d1;font-size:14px;font-weight:600}
+.drawing{background:#f3fafa;border-radius:12px;margin:13px 0 0;position:relative;align-self:center;user-select:none}
 .drawing img{width:100%;height:auto}
 .part,.drawing figcaption{position:absolute;color:#346070;font-size:clamp(10px,1vw,13px)}
 .battery{left:3.1%;bottom:81.3%}
@@ -200,7 +218,7 @@ dialog{scroll-padding-top:60px}
   .intro{padding:32px 0 40px}
   h1{font-size:clamp(54px,5.6vw,72px);margin:18px 0}
   :lang(zh) h1{font-size:clamp(48px,5.2vw,64px)}
-  .drawing{width:min(100%,558px);justify-self:end}
+  .showcase{margin:21px 0}.showcase figcaption{padding-block:12px}
   #library{padding-top:28px}
   #filters{margin:18px 0}
 }
@@ -227,7 +245,11 @@ dialog{scroll-padding-top:60px}
   nav{gap:14px;font-size:13px}
   .hero{grid-template-columns:50% 50%}.intro{padding:35px 0 44px}
   h1{font-size:clamp(48px,6.35vw,60px)}
-  .drawing figcaption{font-size:9px}.drawing{margin-right:-4%}
+  .drawing figcaption{font-size:9px}
+  .showcase figcaption{padding:13px}
+  .interactive{padding:12px;gap:6px;font-size:13px}
+  .play-cover{padding:13px}
+  .play-cover>span{padding:7px 12px;font-size:13px}
   .actions .button{padding:0 11px;min-height:44px;gap:7px}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .challenge-layout{grid-template-columns:none;gap:28px}
@@ -253,7 +275,8 @@ dialog{scroll-padding-top:60px}
   h1{font-size:clamp(46px,10.9vw,65px);margin:15px 0}
   :lang(zh) h1{font-size:clamp(42px,10.3vw,60px)}
   .intro p{margin:0 auto 20px;font-size:16px}
-  .drawing{margin:0 auto 7px;width:min(100%,470px)}
+  .drawing{margin:12px auto;width:min(100%,470px)}
+  .showcase{margin:22px auto 28px;max-width:540px}
   .drawing figcaption{font-size:8px;bottom:3%}
   .part{font-size:10px}.stage:before{mask-image:linear-gradient(0deg,black,transparent 85%)}
   .section-title{gap:15px}
@@ -276,6 +299,13 @@ dialog{scroll-padding-top:60px}
   footer{padding:26px 0;gap:13px;font-size:12px}footer .brand{width:100%}
 }
 @media(max-width:580px){
+  .showcase{margin-top:16px;border-radius:13px}
+  .showcase figcaption{padding:11px 13px}
+  .film-recipe strong{font-size:14px}
+  .film-recipe>span{font-size:12px}
+  .showcase .interactive{padding:11px 10px;font-size:12px;gap:5px}
+  .play-cover{padding:9px}
+  .play-cover>span{font-size:12px;gap:6px}
   .recipe-links,.case-picker{padding:13px 12px}
   .recipe-link{column-gap:7px}
   .recipe-link span{padding:3px 5px}
@@ -293,6 +323,7 @@ dialog{scroll-padding-top:60px}
   .wrap{width:calc(100% - 28px)}
   .intro .actions{gap:6px}.actions .button{font-size:12px;padding:0 7px;gap:5px}
   .actions svg{width:14px}.intro p{font-size:15px}
+  .showcase .interactive svg{display:none}
   .tools{gap:9px}.skill-tree button{font-size:12px;padding-inline:4px}
   .search select{font-size:12px;padding:0 2px}
   #filters button{font-size:12px;padding:4px 0;gap:3px}
@@ -324,3 +355,16 @@ dialog{scroll-padding-top:60px}
 #detail .resource-link{text-align:left}
 #detail dd{min-width:0}
 #detail video{background-color:var(--ink)}
+.src .interactive{padding:9px 13px;font-size:14px}
+@media(min-width:640px){.src .interactive{margin-left:auto}}
+.warehouse{background:var(--ink);color:white}
+#detail .warehouse{overflow:hidden;border-radius:10px}
+#detail .warehouse video{border-radius:0;aspect-ratio:16/9}
+.warehouse video{cursor:pointer}
+.film-controls{display:flex;align-items:center;gap:12px;font:13px var(--mono);padding:2px 12px;border-bottom:1px solid #ffffff26}
+.film-controls button{height:38px;min-width:26px;display:grid;place-items:center}
+.film-controls button:hover{color:#6ef2d1}
+.film-controls input{cursor:pointer;accent-color:#73eccd}
+.film-controls input:focus-visible{outline:2px solid #6ef2d1!important}
+.warehouse:fullscreen{display:flex;flex-direction:column;justify-content:center}
+.warehouse:fullscreen video{width:100%;max-height:calc(100% - 43px);object-fit:contain}

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5fbfa">
-  <meta name="description" content="Share robot bodies, policies, data and benchmarks. Reproduce a MuJoCo challenge where a gantry assembles a working rover.">
+  <meta name="description" content="Share robot bodies, policies, data and benchmarks. Reproduce rover assembly and explore a drone and cart in a 3D warehouse.">
   <meta property="og:title" content="RoboHatchery · Robots that build robots">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://satoriyoukai.github.io/RoboHatchery/">
-  <meta property="og:image" content="https://satoriyoukai.github.io/RoboHatchery/media/poster.jpg">
-  <meta property="og:description" content="Explore robot bodies, reuse policies and reproduce a complete rover assembly in MuJoCo.">
+  <meta property="og:image" content="https://satoriyoukai.github.io/RoboHatchery/media/warehouse.png">
+  <meta property="og:description" content="Explore robot bodies and reuse policies in MuJoCo. Watch a gantry assemble a rover or a drone guide a cart through a warehouse.">
   <meta name="twitter:card" content="summary_large_image">
   <title>RoboHatchery · Open robotics lab</title>
   <link rel="icon" href="site/mark.svg" type="image/svg+xml">
@@ -41,18 +41,26 @@
         <div class="intro">
           <div class="overline"><span class="beacon"></span><span data-zh="开放机器人仿真实验室">Open robotics lab</span></div>
           <h1><span data-zh="让机器人">Robots that</span><br><em data-zh="组装">build</em> <span data-zh="机器人。">robots.</span></h1>
-          <p data-zh="共享机器人本体、控制策略和仿真数据。组合不同技能，在相同任务中检验效果。">Share robot bodies, policies and simulation data. Combine skills, then test them on the same tasks.</p>
+          <p data-zh="共享机器人本体、控制策略和仿真数据。从装配小车到仓库探路，复现实验，比较不同做法。">Share robot bodies, policies and simulation data. Reproduce experiments from rover assembly to warehouse navigation.</p>
           <div class="actions">
             <a class="button primary" href="#library"><span data-zh="浏览资源库">Explore library</span><i data-icon="down"></i></a>
-            <button class="button" id="watch"><i data-icon="play"></i><span data-zh="观看仿真回放">Watch simulation</span></button>
+            <button class="button" id="watch"><i data-icon="play"></i><span data-zh="观看小车装配">Watch assembly</span></button>
           </div>
         </div>
-        <figure class="drawing">
-          <img src="site/rover.svg" width="640" height="453" alt="Exploded assembly diagram of a rover">
-          <span class="part battery" data-zh="电池">Battery</span>
-          <span class="part chip" data-zh="控制模块">Controller</span>
-          <span class="part rover" data-zh="小车底盘">Rover</span>
-          <figcaption data-zh="图 01 / 双模块装配示意图">FIG 01 / Assembly diagram</figcaption>
+        <figure class="showcase">
+          <div class="warehouse">
+            <video controls id="flight-movie" src="media/warehouse.mp4" poster="media/warehouse.png" preload="none" playsinline width="1920" height="1080" aria-label="Drone and cart in a MuJoCo warehouse"></video>
+            <button hidden class="play-cover" id="flight-play" aria-controls="flight-movie">
+              <span><i data-icon="play"></i><span data-zh="播放影片">Watch film</span></span>
+            </button>
+          </div>
+          <figcaption>
+            <a class="film-recipe" href="#r/warehouse-survey">
+              <strong data-zh="无人机为载货小车探路">A drone guides a cart</strong>
+              <span><span data-zh="查看 MuJoCo 配方">MuJoCo recipe</span><i data-icon="right"></i></span>
+            </a>
+            <a class="interactive" href="flight/?lang=en" id="flight-viewer"><i data-icon="simulator"></i><span data-zh="交互 3D 回放">Explore in 3D</span></a>
+          </figcaption>
         </figure>
       </div>
     </div>
@@ -89,6 +97,16 @@
           <div>
             <video id="movie" width="1440" height="960" preload="none" controls playsinline poster="media/poster.jpg" src="media/assembly.mp4" aria-label="MuJoCo rover assembly"></video>
             <p class="caption" data-zh="双模块仿真回放。完整评测需比较多次试验。">One dual-module rollout. Evaluate multiple trials to check repeatability.</p>
+            <details class="blueprint">
+              <summary data-zh="查看小车装配分解图">Rover assembly diagram</summary>
+              <figure class="drawing">
+                <img src="site/rover.svg" width="640" height="453" alt="Exploded assembly diagram of a rover">
+                <span class="part battery" data-zh="电池">Battery</span>
+                <span class="part chip" data-zh="控制模块">Controller</span>
+                <span class="part rover" data-zh="小车底盘">Rover</span>
+                <figcaption data-zh="图 01 / 双模块装配示意图">FIG 01 / Assembly diagram</figcaption>
+              </figure>
+            </details>
           </div>
           <div>
             <div class="skill-tree" id="branches"></div>

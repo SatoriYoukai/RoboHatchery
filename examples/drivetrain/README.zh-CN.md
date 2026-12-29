@@ -35,3 +35,5 @@ python -m examples.drivetrain.gears --download --out runs/drivetrain
 完整阈值见[英文说明](README.md)。正常工况峰值穿透约 1.134 微米，减半步长时负载功相对变化最多约 0.0034%。错相组停在座面上方约 10 毫米，冲击穿透从 13.55 变为 17.45 微米。初相偏差小至 ±0.09° 也有卡住的记录。模型假定轴位受约束、无切向摩擦，质量和阻尼未经实机标定。未模拟机械臂抓取、自主对准或整车。
 
 安装视频依赖 `python -m pip install -e ".[video]"` 后可运行 `python -m examples.drivetrain.replay --results runs/drivetrain --out runs/drivetrain/media`。回放采用 100 微秒步长的正反转轨迹，侧视图为示意图。
+
+[补充实验](slow.md)尝试受控慢放与临时工具找齿，并展示改变摩擦模型或轴心偏移 0.05 毫米时的失败。

@@ -1,0 +1,787 @@
+{
+  "mujoco": "3.3.7",
+  "aircraft": "mj-bitcraze-crazyflie-2",
+  "revision": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "trials": [
+    {
+      "mode": "fresh",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 32.62,
+      "events": [
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": [
+            1
+          ]
+        },
+        {
+          "t": 4.2,
+          "event": "depart",
+          "lane": -1
+        },
+        {
+          "t": 17.72,
+          "event": "dock"
+        },
+        {
+          "t": 32.62,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.23793,
+          "hit": "pallet_seam"
+        },
+        {
+          "side": -1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.25802,
+          "hit": "pallet_seam"
+        },
+        {
+          "side": -1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [
+        1
+      ],
+      "message": [
+        1
+      ],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4342,
+      "home_error_m": 0.0332,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00039,
+      "dock_speed_m_s": 0.08981,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03504,
+      "blocked": 1
+    },
+    {
+      "mode": "local",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 40.03,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "depart",
+          "lane": 1
+        },
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": [
+            1
+          ]
+        },
+        {
+          "t": 5.66,
+          "event": "detour",
+          "distance_m": 0.44581,
+          "hit": "pallet_cargo"
+        },
+        {
+          "t": 25.15,
+          "event": "dock"
+        },
+        {
+          "t": 40.03,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.23793,
+          "hit": "pallet_seam"
+        },
+        {
+          "side": -1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.25802,
+          "hit": "pallet_seam"
+        },
+        {
+          "side": -1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [
+        1
+      ],
+      "message": [
+        1
+      ],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 11.2197,
+      "home_error_m": 0.0339,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00038,
+      "dock_speed_m_s": 0.08965,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03497,
+      "blocked": 1
+    },
+    {
+      "mode": "fixed",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 28.42,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "depart",
+          "lane": -1
+        },
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": [
+            1
+          ]
+        },
+        {
+          "t": 13.54,
+          "event": "dock"
+        },
+        {
+          "t": 28.42,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.23793,
+          "hit": "pallet_seam"
+        },
+        {
+          "side": -1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.25802,
+          "hit": "pallet_seam"
+        },
+        {
+          "side": -1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [
+        1
+      ],
+      "message": [
+        1
+      ],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4324,
+      "home_error_m": 0.0339,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00038,
+      "dock_speed_m_s": 0.08958,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03494,
+      "blocked": 1
+    },
+    {
+      "mode": "fresh",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 32.62,
+      "events": [
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": [
+            -1
+          ]
+        },
+        {
+          "t": 4.2,
+          "event": "depart",
+          "lane": 1
+        },
+        {
+          "t": 17.72,
+          "event": "dock"
+        },
+        {
+          "t": 32.62,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.23793,
+          "hit": "pallet_seam"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.25802,
+          "hit": "pallet_seam"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [
+        -1
+      ],
+      "message": [
+        -1
+      ],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4342,
+      "home_error_m": 0.0332,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00039,
+      "dock_speed_m_s": 0.08981,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03504,
+      "blocked": -1
+    },
+    {
+      "mode": "local",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 28.42,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "depart",
+          "lane": 1
+        },
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": [
+            -1
+          ]
+        },
+        {
+          "t": 13.54,
+          "event": "dock"
+        },
+        {
+          "t": 28.42,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.23793,
+          "hit": "pallet_seam"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.25802,
+          "hit": "pallet_seam"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [
+        -1
+      ],
+      "message": [
+        -1
+      ],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4324,
+      "home_error_m": 0.0339,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00038,
+      "dock_speed_m_s": 0.08958,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03494,
+      "blocked": -1
+    },
+    {
+      "mode": "fixed",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 28.42,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "depart",
+          "lane": 1
+        },
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": [
+            -1
+          ]
+        },
+        {
+          "t": 13.54,
+          "event": "dock"
+        },
+        {
+          "t": 28.42,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.23793,
+          "hit": "pallet_seam"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.25802,
+          "hit": "pallet_seam"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [
+        -1
+      ],
+      "message": [
+        -1
+      ],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4324,
+      "home_error_m": 0.0339,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00038,
+      "dock_speed_m_s": 0.08958,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03494,
+      "blocked": -1
+    },
+    {
+      "mode": "fresh",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 32.62,
+      "events": [
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": []
+        },
+        {
+          "t": 4.2,
+          "event": "depart",
+          "lane": 1
+        },
+        {
+          "t": 17.72,
+          "event": "dock"
+        },
+        {
+          "t": 32.62,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [],
+      "message": [],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4342,
+      "home_error_m": 0.0332,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00039,
+      "dock_speed_m_s": 0.08981,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03504,
+      "blocked": 0
+    },
+    {
+      "mode": "local",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 28.42,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "depart",
+          "lane": 1
+        },
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": []
+        },
+        {
+          "t": 13.54,
+          "event": "dock"
+        },
+        {
+          "t": 28.42,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [],
+      "message": [],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4324,
+      "home_error_m": 0.0339,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00038,
+      "dock_speed_m_s": 0.08958,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03494,
+      "blocked": 0
+    },
+    {
+      "mode": "fixed",
+      "sample_s": 4.2,
+      "flight_s": 9.2,
+      "total_s": 28.42,
+      "events": [
+        {
+          "t": 0.0,
+          "event": "depart",
+          "lane": 1
+        },
+        {
+          "t": 4.2,
+          "event": "sample",
+          "blocked": []
+        },
+        {
+          "t": 13.54,
+          "event": "dock"
+        },
+        {
+          "t": 28.42,
+          "event": "stop"
+        }
+      ],
+      "passed": true,
+      "drone": [
+        {
+          "side": 1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.63622,
+          "hit": "floor"
+        }
+      ],
+      "low": [
+        {
+          "side": 1,
+          "range_m": 0.30335,
+          "hit": "rack_north"
+        },
+        {
+          "side": -1,
+          "range_m": 0.30335,
+          "hit": "rack_south"
+        }
+      ],
+      "high": [
+        {
+          "side": 1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "range_m": 1.65529,
+          "hit": "floor"
+        }
+      ],
+      "low_message": [
+        1,
+        -1
+      ],
+      "high_message": [],
+      "message": [],
+      "flight": {
+        "survey_error_m": 0.001786,
+        "return_error_m": 0.001775
+      },
+      "distance_m": 8.4324,
+      "home_error_m": 0.0339,
+      "final_speed_m_s": 0.0,
+      "contacts": 0,
+      "peak_bin_offset_m": 0.00038,
+      "dock_speed_m_s": 0.08958,
+      "dock_bin_height_m": 0.15062,
+      "dock_bin_error_m": 0.03494,
+      "blocked": 0
+    }
+  ]
+}

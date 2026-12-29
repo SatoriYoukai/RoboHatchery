@@ -77,6 +77,48 @@
       "video": "docs/media/airground.mp4"
     },
     {
+      "id": "warehouse-survey",
+      "kind": "recipe",
+      "title": "Aerial aisle check in a 3D warehouse",
+      "title_zh": "三维仓库空地联合巡检",
+      "summary": "A Crazyflie and a loaded cart share one MuJoCo scene. With the north aisle blocked, waiting 4.20 s for the drone's reading cut the round trip from 40.03 to 32.62 s. The cart brought the same bin back.",
+      "summary_zh": "无人机与载货小车在同一 MuJoCo 仓库中运行。北路受阻时，小车等 4.20 秒收到无人机测距结果再发车，往返从 40.03 秒缩短到 32.62 秒。货箱随车返回，全程不卸货。",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/warehouse/README.md",
+      "version": "0.1.0",
+      "status": "tested",
+      "verification": "evaluated",
+      "maker": "RoboHatchery",
+      "license": "MIT",
+      "tags": [
+        "mujoco",
+        "cart",
+        "warehouse",
+        "drone",
+        "navigation",
+        "scene-3d",
+        "crazyflie"
+      ],
+      "evidence": "examples/warehouse/results.json",
+      "requires": [
+        "aisle-cart",
+        "mj-bitcraze-crazyflie-2"
+      ],
+      "pins": {
+        "aisle-cart": "0.1.0",
+        "mj-bitcraze-crazyflie-2": "0b8773ab17a2472e819ac366cd9f73d4df352435"
+      },
+      "compatibility": [
+        "menagerie-bitcraze-crazyflie-2"
+      ],
+      "commands": [
+        "python -m examples.warehouse.run --fetch",
+        "python -m examples.warehouse.render --english-only",
+        "python -m examples.warehouse.aircheck --fetch"
+      ],
+      "preview": "docs/media/warehouse.png",
+      "video": "docs/media/warehouse.mp4"
+    },
+    {
       "id": "nav2-depot",
       "kind": "dataset",
       "title": "Nav2 depot occupancy grid",

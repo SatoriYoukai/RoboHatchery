@@ -46,3 +46,4 @@ Both directions at two steps were tested for pre-seated, guided drop, missing, h
 
 **Limits.** Success depends on preset angular alignment. Even ±0.09° of initial phase error led to blocked insertion in a [separate check](pilot.md). The guide fixes lateral position and tilt. Shafts and bearings are ideal joints. Tooth contact is frictionless. Masses, damping, inertias and contact properties are assumptions. There is no arm, grasp, alignment search, physical calibration or full vehicle. Simulated penetration does not measure manufacturing tolerances.
 
+[Follow-up experiment](slow.md) — slow lowering, temporary idler torque and failures with friction or a 0.05 mm shaft shift.

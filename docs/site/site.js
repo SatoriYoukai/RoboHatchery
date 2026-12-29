@@ -30,10 +30,12 @@ const collectionNames = {
 };
 const images = {"gantry-l2":"poster.jpg","g1-bridge":"walk.jpg",allegro:"allegro.png",g1:"g1.png",gantry:"poster.jpg"};
 const videos = {"gantry-l2":"assembly.mp4","g1-bridge":"walk.mp4"};
-const featured = ["gantry-l2","g1-bridge","feedback-replay","allegro","g1","mj-boston-dynamics-spot","gantry","commission-bench","phase-bc","gantry-ab","pick-demos"];
+const featured = ["gantry-l2","g1-bridge","feedback-replay","warehouse-survey","allegro","g1","mj-boston-dynamics-spot","gantry","commission-bench","phase-bc","gantry-ab","pick-demos"];
 
 
 const paths = {
+  pause:"M8 5v14M16 5v14",
+  fullscreen:"M3 9V4h6M15 4h6v5M21 15v5h-6M9 20H3v-5",
   globe:"M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM3 12h18M12 3q-8 9 0 18 8-9 0-18Z",
   git:"M8 5a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM6 7v10m2 2a2 2 0 1 1-4 0 2 2 0 1 1 4 0Zm12-14a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM18 7q0 6-6 6t-6 4",
   search:"M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6",
@@ -438,9 +440,28 @@ function detail(r,box,requested) {
     video.playsInline=true;
     video.preload=poster?"none":"metadata";
     if(poster) video.poster="media/"+poster;
-    video.src="media/"+movie;
+    video.src=r.id==="warehouse-survey"?filmSource():"media/"+movie;
     video.setAttribute("aria-label",nameOf(r));
     box.append(video);
+    if(r.id==="warehouse-survey"){
+      const cover=$("#flight-play").cloneNode(true);
+      cover.removeAttribute("id");
+      cover.removeAttribute("aria-controls");
+      box.append(tag("div","warehouse",video,cover));
+      filmControls(video,cover);
+      const viewer=$("#flight-viewer").cloneNode(true);
+      viewer.removeAttribute("id");
+      const clip=tag("a","textlink",icon("play"),t("8 s preview","8 秒预览"));
+      clip.href="media/warehouse-preview.mp4";
+      src.append(clip,viewer);
+      box.append(tag("p","",t(
+        "When the north aisle was open, waiting for the drone cost 4.20 s. A fixed sensor at 1.5 m let the cart finish in 28.42 s on all three layouts. The 3D viewer plays back recorded motion from a simulation with known positions and ideal range sensing.",
+        "北路畅通时，等无人机反而多花 4.20 秒。把传感器固定在 1.5 米高处，三种布局都只用 28.42 秒。交互回放读取仿真轨迹，实验假定位姿已知，测距理想。")));
+      box.append(link(t("Earlier aisle study","查看早期通道对照实验"),resourceURL("airground-aisles"),"resource-link"));
+    }
+    if(r.id==="airground-aisles"){
+      box.append(tag("div","links",link(t("Drone and cart in one 3D scene","查看同一场景中的无人机与小车"),resourceURL("warehouse-survey"),"resource-link")));
+    }
     if(r.id==="g1-bridge") box.append(tag("p","",t(
       "Matching joint names alone led to a fall at 3.18 s. With 29 pairs of servo gains adjusted, the same policy traveled 3.40 m in six seconds. At a 1.5 m/s command, it veered out of lane.",
       "仅匹配关节名称时，3.18 秒触发跌倒判定。调整 29 对伺服增益后，同一策略在 6 秒内走了 3.40 米。速度指令提高到 1.5 米/秒时，模型仍会偏离规定通道。")));
@@ -563,6 +584,7 @@ function route() {
   if(r) detail(r,box,new URLSearchParams(options).get("case"));
   else box.append(tag("p","",t("Resource not found","未找到该资源")));
   $("#movie").pause();
+  $("#flight-movie").pause();
   if(!dialog.open) dialog.showModal();
   dialog.scrollTop=0;
   $("#close").focus({preventScroll:true});
@@ -596,6 +618,68 @@ $("#permalink").onclick=e=>{
   url.search=zh ? "?lang=zh" : "";
   copy(e.currentTarget,url.href);
 };
+const warehouseFilm=$("#flight-movie");
+const filmSource=()=>t("media/warehouse.mp4","media/warehouse-zh.mp4");
+function syncFilm(){
+  const next=filmSource();
+  if(warehouseFilm.getAttribute("src")===next) return;
+  const time=warehouseFilm.currentTime,resume=!warehouseFilm.paused;
+  warehouseFilm.src=next;
+  if(time>0) warehouseFilm.currentTime=time;
+  if(resume) warehouseFilm.play().catch(()=>{});
+}
+// Keep controls below the film so they never cover the embedded captions.
+function filmControls(video,cover){
+  const frame=video.parentElement;
+  video.controls=false;
+  cover.hidden=false;
+  const toggle=tag("button"),seek=tag("input"),clock=tag("output"),full=tag("button","",icon("fullscreen"));
+  seek.type="range";
+  seek.min="0";
+  seek.max="0";
+  seek.step="0.1";
+  full.hidden=!(frame.requestFullscreen || video.webkitEnterFullscreen);
+  const panel=tag("div","film-controls",toggle,seek,clock,full);
+  panel.hidden=true;
+  frame.append(panel);
+  const stamp=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+  const update=()=>{
+    const duration=Number.isFinite(video.duration)?video.duration:0;
+    seek.max=String(duration);
+    seek.value=String(video.currentTime);
+    clock.value=stamp(video.currentTime)+" / "+stamp(duration);
+    seek.ariaLabel=t("Film position","影片进度");
+    seek.setAttribute("aria-valuetext",clock.value);
+    full.ariaLabel=t("Toggle fullscreen","切换全屏");
+    toggle.ariaLabel=video.paused?t("Play","播放"):t("Pause","暂停");
+    toggle.replaceChildren(icon(video.paused?"play":"pause"));
+  };
+  const start=()=>{
+    cover.hidden=true;
+    panel.hidden=false;
+    update();
+    video.play().catch(error=>{
+      if(error.name==="AbortError") return;
+      video.controls=true;
+      panel.hidden=true;
+    });
+  };
+  cover.onclick=()=>{start();toggle.focus({preventScroll:true});};
+  toggle.onclick=()=>video.paused?start():video.pause();
+  video.onclick=()=>{if(!video.controls) toggle.click();};
+  seek.oninput=()=>{if(video.duration) video.currentTime=Number(seek.value);};
+  full.onclick=()=>{
+    if(document.fullscreenElement) document.exitFullscreen();
+    else if(frame.requestFullscreen) frame.requestFullscreen().catch(()=>video.controls=true);
+    else video.webkitEnterFullscreen();
+  };
+  video.addEventListener("play",()=>{cover.hidden=true;panel.hidden=false;});
+  for(const event of ["timeupdate","play","pause","loadedmetadata"]) video.addEventListener(event,update);
+  return update;
+}
+const syncControls=filmControls(warehouseFilm,$("#flight-play"));
+warehouseFilm.onplay=()=>$("#movie").pause();
+$("#movie").onplay=()=>warehouseFilm.pause();
 $("#watch").onclick=()=>{
   location.hash="challenge";
   $("#challenge").scrollIntoView();
@@ -633,6 +717,8 @@ function quickstart() {
       install+"\npython -m robotfoundry train --level 2 --skill A --seed 100 --count 24\npython -m robotfoundry train --level 2 --skill B --seed 124 --count 24\npython -m robotfoundry eval --level 2 --policy AB --seed 500 --count 16"],
     [t("G1 transfer","G1 迁移"),t("Use a fresh environment for the walking benchmark. This command downloads the models and runs the reference, transfer and stress tests.","请在独立环境下载模型，运行参考、迁移和压力测试。"),
       install.replace("[video]","[bridge]")+"\npython -m examples.bridge.walk --fetch --check"],
+    [t("Warehouse","仓库巡检"),t("Fetch the Crazyflie model and compare three routing strategies in the same warehouse. Rendering requires OpenGL. To include the Chinese film, install a Chinese font listed in the recipe and omit --english-only.","下载 Crazyflie 模型，比较同一仓库中的三种选路方法。渲染影片需要 OpenGL。若已安装微软雅黑、苹方或 Noto Sans CJK，去掉 --english-only 可同时生成中文版。"),
+      install+"\npython -m examples.warehouse.run --fetch\npython -m examples.warehouse.render --english-only\npython -m examples.warehouse.aircheck --fetch"],
     [t("Coach","智能体练习"),t("After installation, let a human or coding agent run one round, read the failures and choose the next experiment. Use a fresh output folder.","安装后由人或编程智能体先跑一轮，根据失败记录决定下一轮实验。使用全新输出目录。"),
       'python -m robotfoundry.coach --out runs/coach step --level 2 --skill A --count 2 --note "Check first lift"\npython -m robotfoundry.coach --out runs/coach history'],
     [t("Reproduce","复测"),t("Run in the installed project and review the JSON before sharing it in a reproduction report.","在已安装的项目中执行。分享复测报告前，请先检查输出的 JSON。"),"python -m examples.community.recheck"]
@@ -655,6 +741,10 @@ function render() {
     el.textContent=t(el.dataset.en,el.dataset.zh);
   });
   $("#guide").href=source(t("README.md","README.zh-CN.md"));
+  $("#flight-viewer").href="flight/?lang="+t("en","zh");
+  syncFilm();
+  syncControls();
+  warehouseFilm.ariaLabel=t("Drone and cart in a MuJoCo warehouse","MuJoCo 仓库仿真实录，看看无人机如何为小车探路");
   $("#close").ariaLabel=t("Close","关闭");
   $("nav").ariaLabel=t("Sections","章节");
   $(".drawing img").alt=t("Exploded view of a rover","小车装配分解图");

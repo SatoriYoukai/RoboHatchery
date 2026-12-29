@@ -1,0 +1,129 @@
+{
+  "mujoco": "3.3.7",
+  "aircraft": "mj-bitcraze-crazyflie-2",
+  "revision": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "timestep_s": 0.002,
+  "sample_s": 4.2,
+  "duration_s": 9.2,
+  "wind_m_s": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "mass_kg": 0.027,
+  "geom_fluid_nonzero_entries": 0,
+  "aircraft_geom_fluid_nonzero_entries": 0,
+  "aircraft_gear": {
+    "body_thrust": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "x_moment": [
+      0.0,
+      0.0,
+      0.0,
+      -1e-05,
+      0.0,
+      0.0
+    ],
+    "y_moment": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1e-05,
+      0.0
+    ],
+    "z_moment": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1e-05
+    ]
+  },
+  "unpowered_drop_100ms_m": 0.049889645553066075,
+  "default": {
+    "density_kg_m3": 1.225,
+    "viscosity_Pa_s": 1.8e-05,
+    "sample_xyz_m": [
+      -0.0014253434421703168,
+      0.0,
+      1.4989244412202596
+    ],
+    "ray_origin_m": [
+      -0.0014217415178207804,
+      0.0,
+      1.4789244415446061
+    ],
+    "blocked": [
+      1
+    ],
+    "readings": [
+      {
+        "side": 1,
+        "range_m": 1.23793,
+        "hit": "pallet_seam"
+      },
+      {
+        "side": -1,
+        "range_m": 1.63622,
+        "hit": "floor"
+      }
+    ],
+    "return_xyz_m": [
+      -1.0986379160403943,
+      0.0,
+      0.8211386827889035
+    ],
+    "peak_fluid_force_N": 0.0017756905670499976,
+    "peak_fluid_torque_Nm": 6.6824136573102205e-09
+  },
+  "fluid_off": {
+    "density_kg_m3": 0.0,
+    "viscosity_Pa_s": 0.0,
+    "sample_xyz_m": [
+      -0.00018373224703270184,
+      0.0,
+      1.4998813989835098
+    ],
+    "ray_origin_m": [
+      -0.00018322155588173573,
+      0.0,
+      1.47988139899003
+    ],
+    "blocked": [
+      1
+    ],
+    "readings": [
+      {
+        "side": 1,
+        "range_m": 1.23884,
+        "hit": "pallet_seam"
+      },
+      {
+        "side": -1,
+        "range_m": 1.63709,
+        "hit": "floor"
+      }
+    ],
+    "return_xyz_m": [
+      -1.0998161533325868,
+      0.0,
+      0.8201185722726781
+    ],
+    "peak_fluid_force_N": 0.0,
+    "peak_fluid_torque_Nm": 0.0
+  },
+  "position_difference_m": {
+    "maximum": 0.011451749816529518,
+    "at_time_s": 2.488,
+    "sample": 0.0015675989667437021,
+    "end": 0.001558482782075722
+  }
+}

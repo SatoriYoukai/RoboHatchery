@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a2029">
+<title>仓库里的空地协作 · RoboHatchery</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand" id="brand"><img src="mark.svg" width="34" height="34" alt="">RoboHatchery</div>
+  <h1 data-en="Warehouse · 3D replay">仓库巡检 · 三维回放</h1>
+  <div class="modes switch" role="group" aria-label="选择记录" data-label="Replay">
+    <button data-run="fresh" aria-pressed="true"><span data-en="Air + ground">空地协作</span></button>
+    <button data-run="local" aria-pressed="false"><span data-en="Onboard only">仅用车载测距</span></button>
+  </div>
+  <div class="tools">
+    <button id="quality" data-icon="quality" data-title="高画质" data-en-title="High quality"></button><button id="about" data-icon="info" data-title="回放说明" data-en-title="About this replay"></button>
+    <button id="lang" data-title="切换语言" data-en-title="Switch language">EN</button>
+    <button id="expand" data-icon="expand" data-title="全屏" data-en-title="Full screen"></button>
+  </div>
+</header>
+<main>
+  <div id="stage">
+    <canvas id="world" tabindex="0" aria-label="仓库巡检三维场景。可拖动旋转和滚轮缩放。" data-label="Warehouse simulation. Drag to orbit, scroll to zoom."></canvas>
+    <div class="edge"></div>
+    <div class="pin" id="flyTag"><i></i><span data-en="Drone">无人机</span></div>
+    <div class="pin" id="cartTag"><i></i><span data-en="Cart">无人车</span></div>
+    <div class="pin" id="obstacleTag"><i></i><span data-en="Pallet">挡道托盘</span></div>
+  </div>
+  <div class="meta">
+    <div class="tag"><i></i><span data-en="MuJoCo · recorded simulation">MuJoCo 仿真数据回放</span></div>
+    <div class="values">
+      <span id="uav" data-icon="drone"></span><b id="elevation">—</b><small>m</small>
+      <span id="ugv" data-icon="cart"></span><b id="velocity">—</b><small>m/s</small>
+    </div>
+  </div>
+  <div class="view switch" role="group" aria-label="镜头" data-label="View">
+    <button data-view="scene" aria-pressed="true" data-icon="cube"><span data-en="Orbit">全景</span></button>
+    <button data-view="drone" aria-pressed="false" data-icon="drone"><span data-en="Drone">跟飞</span></button>
+    <button data-view="cart" aria-pressed="false" data-icon="cart"><span data-en="Cart">跟车</span></button>
+    <button data-view="map" aria-pressed="false" data-icon="map"><span data-en="Top">俯视</span></button>
+  </div>
+  <div class="hint"><span data-icon="move"></span><span data-en="Drag to orbit · Scroll to zoom">拖动旋转 · 滚轮缩放</span></div>
+  <div class="side">
+    <button data-icon="plus" id="zoomIn" data-title="放大" data-en-title="Zoom in"></button>
+    <button data-icon="minus" id="zoomOut" data-title="缩小" data-en-title="Zoom out"></button>
+    <button data-icon="reset" id="reset" data-title="重置当前镜头" data-en-title="Reset view"></button>
+    <button data-icon="trace" id="trace" aria-pressed="true" data-title="显示或隐藏轨迹与标注" data-en-title="Toggle paths and labels"></button>
+  </div>
+  <div class="playback">
+    <div class="story">
+      <div><strong id="chapter"></strong><span id="description"></span></div>
+      <span id="time"><b>0.00</b> / <span></span> s</span>
+    </div>
+    <div class="transport">
+      <button id="play" data-icon="play" data-title="播放" data-en-title="Play"></button>
+      <button id="rewind" data-icon="replay" data-title="回到起点" data-en-title="Return to start"></button>
+      <div id="timeline">
+        <div id="marks"></div>
+        <input id="seek" aria-label="仿真时间" data-label="Simulation time" type="range" min="0" max="1" step="0.001" value="0">
+      </div>
+      <button id="speed" data-title="播放速度" data-en-title="Playback speed">1×</button>
+    </div>
+    <div id="jumps"></div>
+  </div>
+  <div id="loading" role="status"><span data-en="Preparing the warehouse…">正在载入仓库与运动记录…</span></div>
+</main>
+<dialog id="details">
+  <form method="dialog"><button data-icon="close" data-title="关闭" data-en-title="Close"></button></form>
+  <h2 data-en="One pallet, two decisions">一块托盘，两种走法</h2>
+  <p data-en="A loaded cart must visit the opposite dock and bring the same bin back. A pallet blocks the north aisle. The drone flies in both records. Only the first controller uses its range readings.">无人车带货箱到访对侧站点，随即原箱返回。北通道被托盘挡住。两次仿真中无人机都飞行，只有空地协作组采用它的测距结果。</p>
+  <div id="comparison"></div>
+  <p id="finding"></p>
+  <p data-en="The drone uses two ideal range rays at a known pose. A fixed sensor high enough could also see over the screens. This single layout does not show that flying always saves time.">无人机从已知位置向两条通道各发出一束理想测距射线。足够高的固定传感器也可能越过挡板看清通道。这里只比较北侧被堵的布局。</p>
+  <h3 data-en="Read the replay">怎么看回放</h3>
+  <p data-en="This browser interpolates recorded MuJoCo poses. It does not run physics. The numbers show the drone body height and horizontal cart speed. Lines show recorded paths. Propeller motion and surface details are illustrative.">网页按时间插值回放已记录的 MuJoCo 位姿，不在线计算物理过程。上方显示无人机机身高度和车体水平速度，线条标出已走轨迹。旋翼转动、表面材质和部分外观细节用于展示。</p>
+  <p data-en="Drag to orbit. Scroll or pinch to zoom. Right-drag or use two fingers to pan in the overview. Click an event to pause there. Press Space to play or pause, ←/→ to skip 1 s, and 1–4 to change the view.">拖动旋转，滚轮或双指缩放。全景下右键拖动或双指平移。点事件可暂停至对应时刻。空格播放或暂停，左右键跳转 1 秒，数字键 1–4 切换镜头。</p>
+  <p class="credits">RoboHatchery · MuJoCo · Crazyflie 2 · Three.js</p>
+</dialog>
+<noscript>请启用 JavaScript 以查看三维回放。 Enable JavaScript to view this replay.</noscript>
+<script src="engine.js"></script>
+<script src="records.js"></script>
+<script src="plant.js"></script>
+<script src="drone.js"></script>
+<script src="cart.js"></script>
+<script src="scene.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>

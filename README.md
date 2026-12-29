@@ -4,11 +4,13 @@
 
 **Find a robot and a controller, see which combinations people have tried, and rerun the experiment.** RoboHatchery is an open catalog of robotics simulations. Each recipe links the resources, instructions and checks for one experiment. Share your own through a [pull request](CONTRIBUTING.md).
 
-**[Follow a drone and a loaded cart through a 3D warehouse](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en)** · [Watch the simulation video](https://satoriyoukai.github.io/RoboHatchery/media/warehouse.mp4) · [Reproduce the experiment](examples/warehouse/README.md)
+**[Watch the drone and cart in a 3D warehouse](https://satoriyoukai.github.io/RoboHatchery/warehouse/?lang=en)** · [Interactive replay](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en) · [Reproduce the experiments](examples/warehouse/README.md)
 
-[![A drone and a loaded cart among the warehouse racks. Open the 3D replay.](docs/media/warehouse.png)](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en)
+[![A drone and a loaded cart in the warehouse. Play the demonstration.](docs/media/warehouse-cycles-cover.jpg)](https://satoriyoukai.github.io/RoboHatchery/warehouse/?lang=en)
 
-A pallet blocks the north aisle. [Follow the drone at 4.2 seconds](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en&view=drone&t=4.2) as it checks both lanes. Then [follow the cart at 5.66 seconds](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en&run=local&view=cart&t=5.66) as its onboard sensor triggers a detour. The drone flies in both runs. On this layout, the cart took 32.62 seconds using the drone’s readings and 40.03 seconds relying on its own sensor. A fixed sensor at 1.5 m could also identify the clear lane. Scrub or orbit the recorded MuJoCo scene in your browser.
+A pallet blocks the north aisle. The cart waits 4.2 seconds for the drone’s readings and still gets back 7.41 seconds earlier than when it relies on its onboard sensor. A fixed sensor at 1.5 m saves another 4.2 seconds. [Ride with the cart at 5.66 seconds](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en&run=local&view=cart&t=5.66) to see why it turns back.
+
+The film uses Blender to render MuJoCo records. Separate trials explore [friction under the bin](examples/warehouse/CARTCHECK.md) and [feedback delay in a four-motor flight model](examples/flight_lab/README.md). The interactive viewer replays the two opening trips.
 
 **[Can a Fetch arm use experience from a Panda?](examples/experience/README.md)** Try a controller fitted to Panda movements in PyBullet on a Fetch arm in MuJoCo. [Open the transfer notebook](https://colab.research.google.com/github/SatoriYoukai/RoboHatchery/blob/main/notebooks/transfer.ipynb) or [run it locally](#try-a-controller-on-another-robot).
 

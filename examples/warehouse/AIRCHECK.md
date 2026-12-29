@@ -1,5 +1,7 @@
 # What the warehouse flight simulates
 
+This check covers the opening warehouse run and the cargo test, which both use collective thrust and moments. The [feedback experiment](../flight_lab/README.md) at the end of the film uses a separate four-motor model.
+
 The 27 g Crazyflie flies under closed-loop control in the cart's MuJoCo world. Its rigid body experiences gravity and passive fluid forces. The controller commands total thrust and three body moments directly. The propeller animation illustrates rotation. Blade aerodynamics, motor response, propeller wash and ground effect are outside this model.
 
 ## Reproduce the check

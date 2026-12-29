@@ -1,0 +1,94 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四个电机，能飞得一样吗？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132d39;background:#eff3f2;font:16px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+header{background:#112c39;color:white;padding:34px max(4vw,calc((100vw - 1150px)/2)) 44px}
+main{max-width:1190px;margin:-22px auto 55px;padding:0 20px}
+h1{font-size:clamp(28px,4vw,46px);line-height:1.2;margin:10px 0}header b{color:#7ee7c2;letter-spacing:2px;font-size:14px}
+header p{margin:10px 0 0;color:#cfdee4}article{padding:20px 24px;border-radius:14px;background:white;margin-bottom:18px;box-shadow:0 4px 12px #102d3908}
+h2{margin:0 0 12px;font-size:21px}p{margin:9px 0}small,.muted{color:#506b73}select{font:inherit;font-weight:600;border:1px solid #99b0ba;color:#193143;border-radius:8px;padding:7px;max-width:100%;background:white}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}svg{display:block;width:100%;height:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:15px}td,th{text-align:right;border-bottom:1px solid #dde4e8;padding:8px 12px}td:first-child,th:first-child{text-align:left}
+button{color:#175c8f;cursor:pointer;font:inherit;padding:3px 0;border:none;background:transparent;text-decoration:underline}
+tr.sel{background:#e0f4ed}.scroller{overflow:auto}.yes{color:#087054}.no{color:#aa430e}
+@media(max-width:800px){.cards{grid-template-columns:1fr;gap:0}article{padding:15px}main{padding:0 10px}}
+</style></head><body>
+<header><b>ROBOHATCHERY　/　仓内巡检台架</b><h1>四个电机，能飞得一样吗？</h1>
+<p>同一架 27 克小型无人机，同一条跨货架往返路线。只改动力和反馈条件，比较它能否按时到位。</p></header>
+<main>
+<article><h2>先看结论</h2><p id="result"></p><p>这是仿真实验。转速系数、电机响应时间和机体几何来自不同资料，尚未用同一架真机校准。没有真实硬件接入。</p></article>
+<article id="inspect"><label for="case">查看工况　</label><select id="case"></select>
+<p id="desc"></p><div class="cards"><div><b>位置误差 · 毫米</b><svg id="pos" viewBox="0 0 520 240"></svg></div>
+<div><b>各电机转速 · 转/分</b><svg id="rpm" viewBox="0 0 520 240"></svg></div></div>
+<small>左图深色线是当前工况，灰线为同类任务中原有直接施力的无风、无延迟基准。竖线为第 4.2 秒巡检时刻。图表每 20 毫秒取样，表格指标由全部 2 毫秒记录计算。</small>
+</article>
+<article><h2>全部工况</h2>
+<p class="muted">点名称切换上方曲线。位置检查要求第 4.2 秒和第 9.2 秒误差各小于 10 毫米，且途中没有接触。悬停项以原地悬停为目标，其他项都按同一航线飞行。</p>
+<div class="scroller"><table><thead><tr><th>工况</th><th>第 4.2 秒<br>误差 mm</th><th>第 9.2 秒<br>误差 mm</th><th>全程最大<br>误差 mm</th><th>位置检查</th><th>控制器力矩<br>触限步数</th><th>电机转速<br>触限步数</th></tr></thead><tbody></tbody></table></div></article>
+<article><h2>怎样读这组结果</h2>
+<p>原版直接请求机身总推力和三个方向的力矩。新模式沿用同一控制器，把请求分给四个独立的电机，各自按一阶响应改变转速，逐个在桨轴施力。单桨的推力和反扭矩都与转速平方成正比。没有逐桨空气流场、下洗、真实电池或机载固件。</p>
+<p>有两道不同的限幅。第一道是原版飞控给力矩请求设的上限，第二道是四个电机各自的转速上限。碰到第一道时，即使电机尚有余量，控制器也可能无力纠正偏差。两者不能混淆。</p>
+<p>位置和速度来自仿真真值。延迟只作用于这条反馈链，控制器使用当前时刻的航线参考。测距射线仍然使用真实位置，不能将脱离航线后的命中当作成功盘点。小车在测试中保持零轮速指令。</p>
+<p>72 毫秒是<a href="https://arxiv.org/pdf/2404.07837v2#page=5">另一架 Crazyflie 2.1 的辨识值</a>。本实验沿用 <a href="https://github.com/utiasDSL/gym-pybullet-drones/blob/cb844bf22426e1ccbc3011a14c61f87e4887978f/gym_pybullet_drones/assets/cf2x.urdf">CF2X 仿真系数</a>，其反扭矩与推力之比约为该论文估计值的 5.52 倍。偏航表现尤其需要另行验证。</p>
+</article></main>
+<script>
+const data=__RESULTS__;
+const names={
+'hold-direct':'原地悬停 · 直接施力','hold-rotors':'原地悬停 · 四电机',
+original:'原版 · 直接施力',instant:'四电机 · 瞬时响应',lag25:'四电机 · 25 ms',lag72:'四电机 · 72 ms',
+'airflow-direct':'侧风 · 直接施力',airflow:'侧风 · 四电机',
+'delay-direct':'反馈迟 40 ms · 直接施力',delay:'反馈迟 40 ms · 四电机',
+'rpm-limit':'电机上限降到 65%','unspun':'初始转速为零',
+'delay20-direct':'反馈迟 20 ms · 直接施力',delay20:'反馈迟 20 ms · 四电机',
+'delay40-instant':'反馈迟 40 ms · 四电机瞬时响应','delay40-lag25':'反馈迟 40 ms · 电机 25 ms',
+'delay40-relaxed':'反馈迟 40 ms · 力矩上限放宽 25 倍'};
+const $=id=>document.getElementById(id);
+const colors=['#007862','#bb5215','#1d60c4','#8d4387'];
+const mm=x=>(1000*x).toFixed(2);
+const fmt=x=>x?mm(x.error_m):'—';
+function plot(id,series,low,high,palette,legend){
+ const X=t=>65+t*434/9.2,Y=v=>194-(v-low)*160/(high-low);
+ let html='';
+ for(let j=0;j<5;j++){
+  let val=low+(high-low)*j/4;
+  html+='<path stroke="#dae3e3" d="M65 '+Y(val)+'H500"/><text x="59" y="'+(Y(val)+4)+'" font-size="12" text-anchor="end">'+(+val.toFixed(2))+'</text>';
+ }
+ html+='<path stroke="#899" stroke-dasharray="3 4" d="M'+X(4.2)+' 34V194"/>';
+ for(let t of [0,2,4.2,6,8,9.2]) html+='<text x="'+X(t)+'" y="219" text-anchor="middle" font-size="13">'+t+'s</text>';
+ series.forEach((s,i)=>{
+   const pts=s.map(r=>X(r[0]).toFixed(2)+','+Y(r[1]).toFixed(2)).join(' ');
+   html+='<polyline fill="none" stroke="'+palette[i]+'" stroke-width="'+(i===0&&id==='pos'?4:1.8)+'" points="'+pts+'"/>';
+   html+='<text x="'+(65+i*100)+'" y="19" font-size="13" font-weight="bold" fill="'+palette[i]+'">'+legend[i]+'</text>';
+ });
+ $(id).innerHTML=html;
+}
+function choose(k){
+ const r=data[k],cfg=r.case;
+ $('case').value=k;
+ let info=cfg.direct?'原版直接施力':'电机时间常数 '+Math.round(cfg.tau*1000)+' ms';
+ info+='，反馈延迟 '+cfg.delay_ms+' ms，侧风 '+cfg.crosswind+' m/s。';
+ if(r.first_contact_s!==null) info+='第 '+r.first_contact_s+' 秒接触'+(r.contact_geoms.includes('floor')?'地面':'货架承板')+'，试验终止。';
+ $('desc').textContent=info;
+ const base=data[cfg.hover?'hold-direct':'original'];
+ const errs=x=>x.trace.map(row=>[row[0],row[1]]);
+ plot('pos',[errs(base),errs(r)],0,Math.max(1,Math.ceil(1000*Math.max(base.peak_tracking_error_m,r.peak_tracking_error_m))),['#bac8ce','#075961'],['原版无风','当前']);
+ if(cfg.direct){
+   $('rpm').innerHTML='<text x="260" y="116" text-anchor="middle" fill="#526973">此模式没有独立电机转速</text>';
+ }else{
+   const series=colors.map((_,i)=>r.trace.map(row=>[row[0],row[i+2]]));
+   plot('rpm',series,Math.max(0,Math.floor((Math.min(...r.rpm_min)-80)/100)*100),Math.ceil((Math.max(...r.rpm_max)+80)/100)*100,colors,['电机 0','电机 1','电机 2','电机 3']);
+ }
+ document.querySelectorAll('tbody tr').forEach(row=>row.classList.toggle('sel',row.dataset.key===k));
+}
+for(let [k,r] of Object.entries(data)){
+ $('case').add(new Option(names[k],k));
+ const tr=document.createElement('tr');
+ tr.dataset.key=k;
+ tr.innerHTML='<td><button>'+names[k]+'</button></td><td>'+fmt(r.sample)+'</td><td>'+fmt(r.end)+'</td><td>'+mm(r.peak_tracking_error_m)+'</td><td class="'+(r.position_pass?'yes':'no')+'">'+(r.position_pass?'通过':r.first_contact_s?'接触中止':'未达标')+'</td><td>'+r.upstream_torque_limit_steps+'</td><td>'+(r.saturated_steps??'—')+'</td>';
+ tr.querySelector('button').onclick=()=>{choose(k);$('inspect').scrollIntoView({behavior:'smooth'});};
+ document.querySelector('tbody').appendChild(tr);
+}
+$('case').onchange=()=>choose($('case').value);
+$('result').textContent='无风且无反馈延迟时，加入 72 毫秒电机响应后，巡检点误差从 '+fmt(data.original.sample)+' 增到 '+fmt(data.lag72.sample)+' 毫米，仍满足要求。状态反馈再晚 40 毫秒时，瞬时响应和 25 毫秒响应都通过，72 毫秒响应在约 '+data.delay.first_contact_s.toFixed(2)+' 秒接触货架。单独将反馈延迟减到 20 毫秒也通过。这些数值只对当前航线和控制器有效。';
+choose('lag72');
+</script></body></html>

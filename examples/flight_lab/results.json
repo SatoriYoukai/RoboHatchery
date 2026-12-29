@@ -1,0 +1,1169 @@
+{
+  "mujoco": "3.3.7",
+  "aircraft_revision": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "dt_s": 0.002,
+  "kf_N_rpm2": 3.16e-10,
+  "km_Nm_rpm2": 7.94e-12,
+  "max_rpm": 21713.71372943953,
+  "trim_rpm": [
+    14461.839892429914,
+    14174.586398887694,
+    14489.764946041929,
+    14770.8903484621
+  ],
+  "mixing_matrix": [
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      -0.033362,
+      -0.033362,
+      0.031954,
+      0.031954
+    ],
+    [
+      -0.032017,
+      0.033299,
+      0.033299,
+      -0.032017
+    ],
+    [
+      -0.025126582278481014,
+      0.025126582278481014,
+      -0.025126582278481014,
+      0.025126582278481014
+    ]
+  ],
+  "rows": [
+    {
+      "case": {
+        "name": "hold-direct",
+        "direct": true,
+        "hover": true,
+        "tau": null,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": null,
+        "initial_hover": null,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0,
+        "xyz_m": [
+          -1.1,
+          0.0,
+          0.82
+        ],
+        "speed_m_s": 0.0
+      },
+      "end": {
+        "error_m": 0.0,
+        "xyz_m": [
+          -1.1,
+          0.0,
+          0.82
+        ],
+        "speed_m_s": 0.0
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": null,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": null,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.0,
+      "peak_lateral_m": 0.0,
+      "peak_fluid_N": 0.0,
+      "peak_thrust_gap_N": 0.0,
+      "peak_torque_gap_Nm": 0.0,
+      "saturated_steps": null
+    },
+    {
+      "case": {
+        "name": "hold-rotors",
+        "direct": false,
+        "hover": true,
+        "tau": 0.072,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 1.5592747684028974e-16,
+        "xyz_m": [
+          -1.1,
+          1.5592747684028974e-16,
+          0.82
+        ],
+        "speed_m_s": 1.1630441938836602e-14
+      },
+      "end": {
+        "error_m": 1.1841673020891515e-15,
+        "xyz_m": [
+          -1.1,
+          1.1841673020891515e-15,
+          0.82
+        ],
+        "speed_m_s": 3.4003073272041708e-15
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": null,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": null,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 3.555005840636004e-15,
+      "peak_lateral_m": 3.555005840636004e-15,
+      "peak_fluid_N": 2.9436089144321266e-19,
+      "peak_thrust_gap_N": 3.885780586188048e-16,
+      "peak_torque_gap_Nm": 4.139984569458655e-17,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14461.839892429894,
+        14174.586398887674,
+        14489.764946041909,
+        14770.890348462079
+      ],
+      "rpm_max": [
+        14461.83989242994,
+        14174.586398887714,
+        14489.764946041952,
+        14770.890348462119
+      ]
+    },
+    {
+      "case": {
+        "name": "original",
+        "direct": true,
+        "hover": false,
+        "tau": null,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": null,
+        "initial_hover": null,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0017856177129538726,
+        "xyz_m": [
+          -0.0014253434421703168,
+          0.0,
+          1.4989244412202596
+        ],
+        "speed_m_s": 0.002414599536007892,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23793,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63622,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.0017753510094515004,
+        "xyz_m": [
+          -1.0986379160403943,
+          0.0,
+          0.8211386827889035
+        ],
+        "speed_m_s": 0.0024381104112825096
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.011298343977339162,
+      "peak_lateral_m": 0.0,
+      "peak_fluid_N": 0.0017756905670499976,
+      "peak_thrust_gap_N": 0.0,
+      "peak_torque_gap_Nm": 0.0,
+      "saturated_steps": null
+    },
+    {
+      "case": {
+        "name": "instant",
+        "direct": false,
+        "hover": false,
+        "tau": 0.0,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0017856177129543223,
+        "xyz_m": [
+          -0.0014253434421700425,
+          3.5585767201153403e-16,
+          1.4989244412202585
+        ],
+        "speed_m_s": 0.0024145995360079103,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23793,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63622,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.0017753510094508035,
+        "xyz_m": [
+          -1.0986379160403947,
+          3.7168378016232447e-16,
+          0.8211386827889029
+        ],
+        "speed_m_s": 0.0024381104112818175
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.01129834397733919,
+      "peak_lateral_m": 7.036262049111746e-16,
+      "peak_fluid_N": 0.0017756905670499956,
+      "peak_thrust_gap_N": 1.1102230246251565e-16,
+      "peak_torque_gap_Nm": 3.531719072529953e-18,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14134.742210087328,
+        13868.976632676484,
+        14177.023817112688,
+        14437.119951069437
+      ],
+      "rpm_max": [
+        14821.308076321924,
+        14514.942371612573,
+        14837.957448926121,
+        15137.787336837813
+      ]
+    },
+    {
+      "case": {
+        "name": "lag25",
+        "direct": false,
+        "hover": false,
+        "tau": 0.025,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.002324960714699343,
+        "xyz_m": [
+          -0.00140230790957416,
+          -2.2050503367082406e-10,
+          1.4981455526829697
+        ],
+        "speed_m_s": 0.002591607682405395,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23719,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63552,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.0024365304579308683,
+        "xyz_m": [
+          -1.0986177814795537,
+          -2.159533866782574e-10,
+          0.8220065275064548
+        ],
+        "speed_m_s": 0.0027756066916999906
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.010555096605079696,
+      "peak_lateral_m": 2.207668535529366e-10,
+      "peak_fluid_N": 0.001782522131093939,
+      "peak_thrust_gap_N": 0.0006701698936376066,
+      "peak_torque_gap_Nm": 1.3357674103636837e-06,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14127.896030614824,
+        13862.238361513853,
+        14170.136319948404,
+        14430.126654551628
+      ],
+      "rpm_max": [
+        14828.798111306054,
+        14522.37616992934,
+        14845.554519935873,
+        15145.439349402684
+      ]
+    },
+    {
+      "case": {
+        "name": "lag72",
+        "direct": false,
+        "hover": false,
+        "tau": 0.072,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.003799187226947357,
+        "xyz_m": [
+          -0.0013520905009828056,
+          -2.223278887015887e-09,
+          1.4964495528644202
+        ],
+        "speed_m_s": 0.004110908948542298,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23557,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63398,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.004125537196132531,
+        "xyz_m": [
+          -1.0985671490087805,
+          -2.2703602427812735e-09,
+          0.823868720097607
+        ],
+        "speed_m_s": 0.004578786456966913
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.011224931677797189,
+      "peak_lateral_m": 2.5409443045437166e-09,
+      "peak_fluid_N": 0.0018039746711540048,
+      "peak_thrust_gap_N": 0.0021091179720270636,
+      "peak_torque_gap_Nm": 4.081418847331953e-06,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14113.061633891064,
+        13847.71029893906,
+        14155.284958537844,
+        14414.975458150635
+      ],
+      "rpm_max": [
+        14844.838295688662,
+        14538.190825722131,
+        14861.718605093472,
+        15161.82419352716
+      ]
+    },
+    {
+      "case": {
+        "name": "airflow-direct",
+        "direct": true,
+        "hover": false,
+        "tau": null,
+        "crosswind": 0.6,
+        "delay_ms": 0,
+        "limit": null,
+        "initial_hover": null,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.010319682024630088,
+        "xyz_m": [
+          -0.001425617704165987,
+          0.01016669034191508,
+          1.498950305405057
+        ],
+        "speed_m_s": 0.002433256280015303,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23466,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.64066,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.010430513645703651,
+        "xyz_m": [
+          -1.0986377804867242,
+          0.010275518069242972,
+          0.8211634867079265
+        ],
+        "speed_m_s": 0.002422123216682345
+      },
+      "completed": true,
+      "position_pass": false,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": false,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.015033338888733443,
+      "peak_lateral_m": 0.010309846770565127,
+      "peak_fluid_N": 0.0020925753899288992,
+      "peak_thrust_gap_N": 0.0,
+      "peak_torque_gap_Nm": 0.0,
+      "saturated_steps": null
+    },
+    {
+      "case": {
+        "name": "airflow",
+        "direct": false,
+        "hover": false,
+        "tau": 0.072,
+        "crosswind": 0.6,
+        "delay_ms": 0,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.010853553182154465,
+        "xyz_m": [
+          -0.0013525275794315276,
+          0.010176919657535205,
+          1.496478552554871
+        ],
+        "speed_m_s": 0.004130823740474087,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.2323,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63843,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.011071623036411866,
+        "xyz_m": [
+          -1.0985668613840214,
+          0.01026374677561691,
+          0.8238964666678684
+        ],
+        "speed_m_s": 0.004558686236798595
+      },
+      "completed": true,
+      "position_pass": false,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": false,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.01495030209894216,
+      "peak_lateral_m": 0.010285884340031365,
+      "peak_fluid_N": 0.0021147431868803906,
+      "peak_thrust_gap_N": 0.0021086920777386164,
+      "peak_torque_gap_Nm": 4.280523201486968e-06,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14113.15999769718,
+        13847.714576109385,
+        14155.328125782196,
+        14414.928925989658
+      ],
+      "rpm_max": [
+        14844.758446129677,
+        14538.191858299271,
+        14861.780944358483,
+        15161.96768577548
+      ]
+    },
+    {
+      "case": {
+        "name": "delay-direct",
+        "direct": true,
+        "hover": false,
+        "tau": null,
+        "crosswind": 0.0,
+        "delay_ms": 40,
+        "limit": null,
+        "initial_hover": null,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0026319509197666358,
+        "xyz_m": [
+          -0.001337612624579195,
+          0.0,
+          1.4977332935543775
+        ],
+        "speed_m_s": 0.0029182146851496507,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.2368,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63514,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.0028131992688687386,
+        "xyz_m": [
+          -1.0986474424644705,
+          0.0,
+          0.82246671405709
+        ],
+        "speed_m_s": 0.003194383850595714
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.028656715391666775,
+      "peak_lateral_m": 0.0,
+      "peak_fluid_N": 0.0017883370435725883,
+      "peak_thrust_gap_N": 0.0,
+      "peak_torque_gap_Nm": 0.0,
+      "saturated_steps": null
+    },
+    {
+      "case": {
+        "name": "delay",
+        "direct": false,
+        "hover": false,
+        "tau": 0.072,
+        "crosswind": 0.0,
+        "delay_ms": 40,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 2.7895916838067762,
+        "xyz_m": [
+          -2.7895646139246946,
+          5.886810071561003e-07,
+          1.5122893084731723
+        ],
+        "speed_m_s": 2.580221670261574,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 3.02622,
+            "hit": "pallet_cargo"
+          },
+          {
+            "side": -1,
+            "range_m": 3.23995,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": null,
+      "completed": false,
+      "position_pass": false,
+      "raw_ray_match": true,
+      "first_contact_s": 6.192,
+      "contact_geoms": [
+        "rack_deck"
+      ],
+      "contact_step_end_s": 6.194,
+      "inspection_qualified": false,
+      "steps": 3097,
+      "upstream_torque_limit_steps": 2896,
+      "upstream_thrust_limit_steps": 480,
+      "peak_tracking_error_m": 4.278156264200306,
+      "peak_lateral_m": 0.004400312482751871,
+      "peak_fluid_N": 0.26169132090385183,
+      "peak_thrust_gap_N": 0.015614778033001653,
+      "peak_torque_gap_Nm": 1.9184388845846836e-05,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14185.5446336762,
+        13919.903005593758,
+        14229.040824411808,
+        14489.01371700462
+      ],
+      "rpm_max": [
+        16644.776457232343,
+        16298.30389899152,
+        16658.05208817002,
+        17002.40355956841
+      ]
+    },
+    {
+      "case": {
+        "name": "rpm-limit",
+        "direct": false,
+        "hover": false,
+        "tau": 0.072,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": 0.65,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": null,
+      "end": null,
+      "completed": false,
+      "position_pass": false,
+      "raw_ray_match": false,
+      "first_contact_s": 0.8,
+      "contact_geoms": [
+        "floor"
+      ],
+      "contact_step_end_s": 0.802,
+      "inspection_qualified": false,
+      "steps": 401,
+      "upstream_torque_limit_steps": 399,
+      "upstream_thrust_limit_steps": 235,
+      "peak_tracking_error_m": 1.2181121879767853,
+      "peak_lateral_m": 0.679207426060387,
+      "peak_fluid_N": 0.06895332624202634,
+      "peak_thrust_gap_N": 0.23839775410245995,
+      "peak_torque_gap_Nm": 0.00025405594022147885,
+      "saturated_steps": 401,
+      "rpm_min": [
+        489.7060346626474,
+        489.7060346626474,
+        489.7060346626474,
+        1352.7546611309556
+      ],
+      "rpm_max": [
+        14113.913924135693,
+        14113.913924135693,
+        14113.913924135693,
+        14113.913924135693
+      ]
+    },
+    {
+      "case": {
+        "name": "unspun",
+        "direct": false,
+        "hover": false,
+        "tau": 0.072,
+        "crosswind": 0.0,
+        "delay_ms": 0,
+        "limit": 1.0,
+        "initial_hover": false,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.005427802621676166,
+        "xyz_m": [
+          -0.0013497601756945813,
+          -2.237254440981191e-09,
+          1.4947427013811294
+        ],
+        "speed_m_s": 0.00662800720408687,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23395,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63244,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.004124479741390463,
+        "xyz_m": [
+          -1.0985671436267224,
+          -2.27037783647562e-09,
+          0.8238675904321285
+        ],
+        "speed_m_s": 0.004577161814131808
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 39,
+      "upstream_thrust_limit_steps": 62,
+      "peak_tracking_error_m": 0.2296798197390056,
+      "peak_lateral_m": 2.5424031214724345e-09,
+      "peak_fluid_N": 0.0025365051348983448,
+      "peak_thrust_gap_N": 0.2690750366557331,
+      "peak_torque_gap_Nm": 5.633636764194675e-06,
+      "saturated_steps": 0,
+      "rpm_min": [
+        396.18966571276945,
+        388.3202060570247,
+        396.95468715802457,
+        404.65626455320216
+      ],
+      "rpm_max": [
+        16264.807877279172,
+        15950.341371517727,
+        16304.810587737878,
+        16612.567812120673
+      ]
+    },
+    {
+      "case": {
+        "name": "delay20-direct",
+        "direct": true,
+        "hover": false,
+        "tau": null,
+        "crosswind": 0.0,
+        "delay_ms": 20,
+        "limit": null,
+        "initial_hover": null,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0021674852162531337,
+        "xyz_m": [
+          -0.0013767444943805789,
+          0.0,
+          1.4983259131564137
+        ],
+        "speed_m_s": 0.002523339777253191,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23736,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63568,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.002256764804275533,
+        "xyz_m": [
+          -1.0986497196735576,
+          0.0,
+          0.8218082395919344
+        ],
+        "speed_m_s": 0.0026768781655687373
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.01243350010287984,
+      "peak_lateral_m": 0.0,
+      "peak_fluid_N": 0.0017813784334865213,
+      "peak_thrust_gap_N": 0.0,
+      "peak_torque_gap_Nm": 0.0,
+      "saturated_steps": null
+    },
+    {
+      "case": {
+        "name": "delay20",
+        "direct": false,
+        "hover": false,
+        "tau": 0.072,
+        "crosswind": 0.0,
+        "delay_ms": 20,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0043429651770814474,
+        "xyz_m": [
+          -0.0013182729254351466,
+          -4.467652403211221e-09,
+          1.4958619445359702
+        ],
+        "speed_m_s": 0.005281083978092646,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23501,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63345,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.004958375400750666,
+        "xyz_m": [
+          -1.0979243904607794,
+          -2.2795426752692678e-08,
+          0.8245030358265225
+        ],
+        "speed_m_s": 0.005750146420054338
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 1813,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.01668463804323259,
+      "peak_lateral_m": 2.674287266982897e-08,
+      "peak_fluid_N": 0.0018167115201393365,
+      "peak_thrust_gap_N": 0.0021740942653093454,
+      "peak_torque_gap_Nm": 1.2483952287733446e-05,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14105.647691919432,
+        13842.289215624856,
+        14149.701974543997,
+        14407.442254864762
+      ],
+      "rpm_max": [
+        14853.028758828834,
+        14547.724243358503,
+        14871.393544551525,
+        15170.193383846477
+      ]
+    },
+    {
+      "case": {
+        "name": "delay40-instant",
+        "direct": false,
+        "hover": false,
+        "tau": 0.0,
+        "crosswind": 0.0,
+        "delay_ms": 40,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0026319509197672577,
+        "xyz_m": [
+          -0.0013376126245789142,
+          5.943318242812048e-16,
+          1.4977332935543766
+        ],
+        "speed_m_s": 0.002918214685150707,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.2368,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63514,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.00281319926886866,
+        "xyz_m": [
+          -1.09864744246447,
+          4.983420042441035e-16,
+          0.8224667140570897
+        ],
+        "speed_m_s": 0.003194383850595993
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 0,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.028656715391666844,
+      "peak_lateral_m": 6.150955942732039e-16,
+      "peak_fluid_N": 0.0017883370435725899,
+      "peak_thrust_gap_N": 1.1102230246251565e-16,
+      "peak_torque_gap_Nm": 3.726708058430883e-18,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14122.756279430569,
+        13857.175942630056,
+        14164.961812685153,
+        14424.876582695833
+      ],
+      "rpm_max": [
+        14834.517556638979,
+        14528.035426263683,
+        14851.338421331146,
+        15151.282149766339
+      ]
+    },
+    {
+      "case": {
+        "name": "delay40-lag25",
+        "direct": false,
+        "hover": false,
+        "tau": 0.025,
+        "crosswind": 0.0,
+        "delay_ms": 40,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 1.0
+      },
+      "sample": {
+        "error_m": 0.0033517340682201564,
+        "xyz_m": [
+          -0.0014039987087481314,
+          -3.3271104879919864e-09,
+          1.4969564972663245
+        ],
+        "speed_m_s": 0.0036654193359356682,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 1.23606,
+            "hit": "pallet_seam"
+          },
+          {
+            "side": -1,
+            "range_m": 1.63444,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": {
+        "error_m": 0.003618923042348996,
+        "xyz_m": [
+          -1.0985649477235597,
+          -2.449834737686751e-09,
+          0.8233222325250231
+        ],
+        "speed_m_s": 0.004040586135837724
+      },
+      "completed": true,
+      "position_pass": true,
+      "raw_ray_match": true,
+      "first_contact_s": null,
+      "contact_geoms": [],
+      "contact_step_end_s": null,
+      "inspection_qualified": true,
+      "steps": 4600,
+      "upstream_torque_limit_steps": 1010,
+      "upstream_thrust_limit_steps": 0,
+      "peak_tracking_error_m": 0.028812093045039434,
+      "peak_lateral_m": 9.946198460530198e-09,
+      "peak_fluid_N": 0.0017994047992727677,
+      "peak_thrust_gap_N": 0.0007080695945611559,
+      "peak_torque_gap_Nm": 7.1006544635570835e-06,
+      "saturated_steps": 0,
+      "rpm_min": [
+        14114.248899602973,
+        13851.055605884585,
+        14158.655344392066,
+        14416.233878403244
+      ],
+      "rpm_max": [
+        14842.645182142785,
+        14539.613128389168,
+        14863.025675282446,
+        15159.561233891494
+      ]
+    },
+    {
+      "case": {
+        "name": "delay40-relaxed",
+        "direct": false,
+        "hover": false,
+        "tau": 0.072,
+        "crosswind": 0.0,
+        "delay_ms": 40,
+        "limit": 1.0,
+        "initial_hover": true,
+        "moment_scale": 25.0
+      },
+      "sample": {
+        "error_m": 2.058513412239073,
+        "xyz_m": [
+          2.049715830705081,
+          3.263064409472337e-05,
+          1.3098882416567257
+        ],
+        "speed_m_s": 2.202411407089243,
+        "observed": [
+          1
+        ],
+        "rays": [
+          {
+            "side": 1,
+            "range_m": 2.31743,
+            "hit": "pallet_cargo"
+          },
+          {
+            "side": -1,
+            "range_m": 2.54371,
+            "hit": "floor"
+          }
+        ]
+      },
+      "end": null,
+      "completed": false,
+      "position_pass": false,
+      "raw_ray_match": true,
+      "first_contact_s": 4.69,
+      "contact_geoms": [
+        "floor"
+      ],
+      "contact_step_end_s": 4.692,
+      "inspection_qualified": false,
+      "steps": 2346,
+      "upstream_torque_limit_steps": 1379,
+      "upstream_thrust_limit_steps": 521,
+      "peak_tracking_error_m": 2.7812311025070815,
+      "peak_lateral_m": 0.0034275884256689928,
+      "peak_fluid_N": 0.06133440677769052,
+      "peak_thrust_gap_N": 0.32856290423330764,
+      "peak_torque_gap_Nm": 0.0007340031510877475,
+      "saturated_steps": 195,
+      "rpm_min": [
+        1332.8089713298077,
+        1713.7866619600013,
+        2930.745012319165,
+        74.34825499713699
+      ],
+      "rpm_max": [
+        16806.15905022714,
+        16470.551590523475,
+        16660.603600842547,
+        17155.49826889811
+      ]
+    }
+  ]
+}

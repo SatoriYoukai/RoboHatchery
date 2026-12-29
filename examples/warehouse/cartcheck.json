@@ -1,0 +1,174 @@
+[
+  {
+    "case": "original",
+    "absolute_yaw_deg": 1044.347,
+    "rolling_error_m": 0.4082,
+    "first_5cm_step_end_s": null,
+    "worst_overlap_pair": [
+      "cart",
+      "bin"
+    ],
+    "passed": true,
+    "last_tick_s": 40.03,
+    "docked_with_bin": true,
+    "path_m": 11.2197,
+    "wheel_rim_m": 13.2631,
+    "peak_offset_m": 0.00038,
+    "floor_contact_step_end_s": null,
+    "chassis_hits": [],
+    "wheel_floor_mu": 1.0,
+    "deck_bin_mu": 1.0,
+    "skid_floor_mu": 0.005,
+    "peak_torque_Nm": 0.16,
+    "peak_tire_tangent_N": 8.29139,
+    "max_overlap_mm": 0.9582
+  },
+  {
+    "case": "no_torque",
+    "absolute_yaw_deg": 0.0,
+    "rolling_error_m": 0.0,
+    "first_5cm_step_end_s": null,
+    "worst_overlap_pair": [
+      "cart",
+      "bin"
+    ],
+    "passed": false,
+    "last_tick_s": 54.99,
+    "docked_with_bin": false,
+    "path_m": 0.0,
+    "wheel_rim_m": 0.0,
+    "peak_offset_m": 0.0,
+    "floor_contact_step_end_s": null,
+    "chassis_hits": [],
+    "wheel_floor_mu": 1.0,
+    "deck_bin_mu": 1.0,
+    "skid_floor_mu": 0.005,
+    "peak_torque_Nm": 0.0,
+    "peak_tire_tangent_N": 0.0,
+    "max_overlap_mm": 0.9479
+  },
+  {
+    "case": "tires_only",
+    "absolute_yaw_deg": 1043.251,
+    "rolling_error_m": 0.3569,
+    "first_5cm_step_end_s": null,
+    "worst_overlap_pair": [
+      "cart",
+      "bin"
+    ],
+    "passed": true,
+    "last_tick_s": 39.56,
+    "docked_with_bin": true,
+    "path_m": 11.2115,
+    "wheel_rim_m": 13.21,
+    "peak_offset_m": 0.00039,
+    "floor_contact_step_end_s": null,
+    "chassis_hits": [],
+    "wheel_floor_mu": 0.9,
+    "deck_bin_mu": 1.0,
+    "skid_floor_mu": 0.005,
+    "peak_torque_Nm": 0.16,
+    "peak_tire_tangent_N": 7.82883,
+    "max_overlap_mm": 0.9592
+  },
+  {
+    "case": "low_traction",
+    "absolute_yaw_deg": 0.08,
+    "rolling_error_m": 12.6439,
+    "first_5cm_step_end_s": null,
+    "worst_overlap_pair": [
+      "cart",
+      "bin"
+    ],
+    "passed": false,
+    "last_tick_s": 54.99,
+    "docked_with_bin": false,
+    "path_m": 0.0,
+    "wheel_rim_m": 12.6441,
+    "peak_offset_m": 0.0,
+    "floor_contact_step_end_s": null,
+    "chassis_hits": [],
+    "wheel_floor_mu": 0.001,
+    "deck_bin_mu": 1.0,
+    "skid_floor_mu": 0.005,
+    "peak_torque_Nm": 0.16,
+    "peak_tire_tangent_N": 0.00411,
+    "max_overlap_mm": 0.9484
+  },
+  {
+    "case": "slippery_deck",
+    "absolute_yaw_deg": 765.706,
+    "rolling_error_m": 0.5449,
+    "first_5cm_step_end_s": 1.372,
+    "worst_overlap_pair": [
+      "floor",
+      "bin"
+    ],
+    "passed": false,
+    "last_tick_s": 54.99,
+    "docked_with_bin": false,
+    "path_m": 3.5998,
+    "wheel_rim_m": 4.5018,
+    "peak_offset_m": 0.95394,
+    "floor_contact_step_end_s": 1.746,
+    "chassis_hits": [],
+    "wheel_floor_mu": 1.0,
+    "deck_bin_mu": 0.005,
+    "skid_floor_mu": 0.005,
+    "peak_torque_Nm": 0.16,
+    "peak_tire_tangent_N": 8.40724,
+    "max_overlap_mm": 9.901
+  },
+  {
+    "case": "blind",
+    "absolute_yaw_deg": 192.683,
+    "rolling_error_m": 0.2174,
+    "first_5cm_step_end_s": null,
+    "worst_overlap_pair": [
+      "pallet_board_0",
+      "cart"
+    ],
+    "passed": false,
+    "last_tick_s": 54.99,
+    "docked_with_bin": false,
+    "path_m": 1.8027,
+    "wheel_rim_m": 2.3179,
+    "peak_offset_m": 0.00876,
+    "floor_contact_step_end_s": null,
+    "chassis_hits": [
+      "pallet_board_0"
+    ],
+    "wheel_floor_mu": 1.0,
+    "deck_bin_mu": 1.0,
+    "skid_floor_mu": 0.005,
+    "peak_torque_Nm": 0.16,
+    "peak_tire_tangent_N": 10.13769,
+    "max_overlap_mm": 1.597
+  },
+  {
+    "case": "straight",
+    "absolute_yaw_deg": 0.0,
+    "rolling_error_m": 0.0124,
+    "first_5cm_step_end_s": null,
+    "worst_overlap_pair": [
+      "floor",
+      "cart"
+    ],
+    "passed": false,
+    "last_tick_s": 54.99,
+    "docked_with_bin": false,
+    "path_m": 0.3154,
+    "wheel_rim_m": 0.3208,
+    "peak_offset_m": 0.00145,
+    "floor_contact_step_end_s": null,
+    "chassis_hits": [
+      "rack_end_-1"
+    ],
+    "wheel_floor_mu": 1.0,
+    "deck_bin_mu": 1.0,
+    "skid_floor_mu": 0.005,
+    "peak_torque_Nm": 0.16,
+    "peak_tire_tangent_N": 2.30156,
+    "max_overlap_mm": 1.2675
+  }
+]

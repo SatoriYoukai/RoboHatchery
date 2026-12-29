@@ -1,0 +1,56 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.500 line:12% position:50% align:center
+Can a drone save time?
+MuJoCo simulation. Rotor motion is illustrative.
+
+00:00:02.500 --> 00:00:04.500 line:12% position:50% align:center
+The cart tries the north aisle first.
+
+00:00:04.500 --> 00:00:06.500 line:12% position:50% align:center
+Its range sensor detects a pallet.
+
+00:00:06.500 --> 00:00:08.500 line:12% position:50% align:center
+The cart turns back to take the south aisle.
+
+00:00:08.500 --> 00:00:10.500 line:12% position:50% align:center
+The drone checks both aisles using two ideal range rays.
+
+00:00:10.500 --> 00:00:12.500 line:12% position:50% align:center
+After a 4.20 s wait, the cart takes the south aisle.
+
+00:00:12.500 --> 00:00:15.000 line:12% position:50% align:center
+The cart carries parts past the rack.
+
+00:00:15.000 --> 00:00:17.500 line:12% position:50% align:center
+At the dock, the cart turns with the bin still aboard.
+
+00:00:17.500 --> 00:00:20.000 line:12% position:50% align:center
+It returns along the same aisle.
+
+00:00:20.000 --> 00:00:23.000 line:12% position:50% align:center
+North blocked. The report cut this trip from 40.03 s to 32.62 s.
+
+00:00:23.000 --> 00:00:26.000 line:12% position:50% align:center
+An ideal, zero-delay probe at 1.5 m did better at 28.42 s.
+
+00:00:26.000 --> 00:00:29.000 line:12% position:50% align:center
+New runs. Only the bin-deck friction coefficient changes.
+
+00:00:29.000 --> 00:00:31.500 line:12% position:50% align:center
+The bin on the right slips as the cart accelerates.
+
+00:00:31.500 --> 00:00:33.500 line:12% position:50% align:center
+At 1.742 s its horizontal offset reaches 228 mm.
+
+00:00:33.500 --> 00:00:36.000 line:12% position:50% align:center
+New four-motor model. Feedback delay is 20 vs 40 ms.
+
+00:00:36.000 --> 00:00:39.000 line:12% position:50% align:center
+Cutaway. The drone on the right pitches toward the deck.
+
+00:00:39.000 --> 00:00:41.000 line:12% position:50% align:center
+Rack contact at 6.192 s with 40 ms delay.
+
+00:00:41.000 --> 00:00:44.000 line:12% position:50% align:center
+RoboHatchery. Same task, different conditions.

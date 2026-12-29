@@ -8,7 +8,7 @@
 
 ## Use
 
-Open [index.html](index.html) in a WebGL 2 browser. The complete folder works offline. The hosted site also offers the [English video](../media/warehouse.mp4) or [中文视频](../media/warehouse-zh.mp4) outside this directory.
+Open [index.html](index.html) in a WebGL 2 browser. The complete folder works offline. The hosted site also offers a [video of these and two additional experiments](../media/warehouse-zh.mp4) outside this directory.
 
 - [Survey at 4.20 s](index.html?lang=en&run=fresh&view=scene&t=4.2) · [Cart rerouting at 5.66 s](index.html?lang=en&run=local&view=cart&t=5.66)
 - [Track the drone](index.html?lang=en&view=drone) · [Overhead view](index.html?lang=en&view=map)

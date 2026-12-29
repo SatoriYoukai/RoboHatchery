@@ -1,8 +1,20 @@
 # Aerial aisle check in a 3D warehouse
 
-[Watch the 32-second film](../../docs/media/warehouse.mp4) · [Silent preview](../../docs/media/warehouse-preview.mp4) · [Inspect all nine trials](results.json) · [Flight model and checks](AIRCHECK.md)
+[Watch the demonstration](https://satoriyoukai.github.io/RoboHatchery/warehouse/?lang=en) · [Orbit the recorded scene](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en) · [Inspect all nine trials](results.json)
 
-![The Crazyflie above the cart and its loaded bin, seen from a single camera at 8.69 seconds in the local trial](../../docs/media/warehouse.png)
+![Drone and loaded cart in a warehouse rendered with Blender Cycles](../../docs/media/warehouse-cycles-cover.jpg)
+
+## What the film shows
+
+Blender Cycles renders three separate MuJoCo experiments. The display cameras and lighting play no part in the controllers. The interactive replay covers the opening comparison.
+
+| Experiment | What changes | How to check it |
+| --- | --- | --- |
+| Two routes through the warehouse | The cart either waits for a report or leaves immediately | [Compare travel times](#compare-round-trips) and [check the aircraft model](AIRCHECK.md) |
+| A bin sliding off the cart | Change friction where the bin rests on the deck, keeping wheel traction unchanged | [Inspect the seven cart trials](CARTCHECK.md) |
+| Delayed flight feedback | Two state delays in a four-motor model with a 72 ms motor response time constant | [Compare all 17 flight trials](../flight_lab/README.md) |
+
+The opening and cargo experiments use collective thrust and moments. Only the final experiment replaces these with four separate rotor forces and keeps the cart stationary. These runs do not measure a real aircraft’s stability limit.
 
 **The report saved 7.41 seconds in the filmed layout.** A pallet blocked the north aisle. The cart that relied on its forward sensor drove into that aisle and turned back. The other cart waited 4.2 seconds for the aircraft's report and drove directly south. Waiting cost 4.2 seconds in each layout where north was open.
 
@@ -15,12 +27,23 @@ From a source checkout, use a fresh Python environment. The first run retrieves 
 ```sh
 python -m pip install -e ".[video,test]"
 python -m examples.warehouse.run --fetch
-python -m examples.warehouse.render --english-only
+python -m examples.warehouse.render --preview-only
 python -m examples.warehouse.aircheck
 python -m pytest -q tests/test_warehouse.py
 ```
 
-Use `--film-only` on the simulation command for just the two filmed runs. Omit `--english-only` on the render command to also produce a Chinese edition if you have Microsoft YaHei, PingFang or Noto Sans CJK. For individual keyframes, use `--preview-only`. Both commands support `--cache PATH`. Tests use the default cache or `ROBOHATCHERY_CACHE` and skip aircraft-dependent checks when that cache is empty.
+The first command after installation runs all nine dispatch trials. Add `--film-only` to run just the two shown. The preview command renders MuJoCo keyframes for comparison. Use `--cache PATH` for a custom model cache. Tests look for the default cache or `ROBOHATCHERY_CACHE` and skip the aircraft checks when the aircraft files are absent.
+
+To reproduce the additional experiments and export the high-rate motion records, run these commands from the same checkout.
+
+```sh
+python -m examples.warehouse.cartcheck
+python -m examples.warehouse.film_export
+python -m examples.flight_lab.run
+python -m examples.flight_lab.film
+```
+
+The opening uses 50 Hz poses. Both later experiments use 500 Hz poses. The cart export contains 872 poses per case, from 0 to 1.742 seconds, ending just before the first reported floor contact in the slippery case. Its event list still describes the entire trial. The experiments each have their own simulation clock. See the [rendering instructions](cycles/README.md) to rebuild the film.
 
 ## Compare round trips
 
@@ -50,6 +73,6 @@ The [trial checks](run.py) require a visit with the bin centre within 6.5 cm hor
 
 ## Records and assets
 
-The simulation writes `runs/warehouse` by default. The filmed runs are `local.json` and `fresh.json`. Other layouts have suffixes `-south` or `-clear`. The summary omits per-frame data. Each trace records time in seconds, cart, aircraft and bin positions in metres followed by quaternions in wxyz order, and two wheel angles in radians. The [renderer](render.py) interpolates 50 Hz poses, varies playback speed by shot and uses the measured event times. The web preview is a 720p copy of the 1080p excerpts.
+The simulation writes `runs/warehouse` by default. The filmed runs are `local.json` and `fresh.json`. Other layouts have suffixes `-south` or `-clear`. The summary omits per-frame data. Each trace records time in seconds, cart, aircraft and bin positions in metres followed by quaternions in wxyz order, and two wheel angles in radians. The [renderer](render.py) interpolates 50 Hz poses, varies playback speed by shot and uses the measured event times.
 
 The [Crazyflie 2 MJCF and meshes](https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/bitcraze_crazyflie_2) come from Google DeepMind's MuJoCo Menagerie under the [MIT license](https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/bitcraze_crazyflie_2/LICENSE). The loader uses the [existing lock](../../robotfoundry/menagerie_lock.json), assembles the scene in memory and [splits the propeller visual](rotors.py) without changing the collision model. The cart and warehouse use original procedural geometry. [Rebuild the bundled textures](plant_textures.py) with Pillow and NumPy.

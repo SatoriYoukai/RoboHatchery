@@ -8,7 +8,7 @@
   <meta property="og:title" content="RoboHatchery · Robots that build robots">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://satoriyoukai.github.io/RoboHatchery/">
-  <meta property="og:image" content="https://satoriyoukai.github.io/RoboHatchery/media/warehouse.png">
+  <meta property="og:image" content="https://satoriyoukai.github.io/RoboHatchery/media/warehouse-cycles-cover.jpg">
   <meta property="og:description" content="Explore robot bodies and reuse policies in MuJoCo. Watch a gantry assemble a rover or a drone guide a cart through a warehouse.">
   <meta name="twitter:card" content="summary_large_image">
   <title>RoboHatchery · Open robotics lab</title>
@@ -49,15 +49,15 @@
         </div>
         <figure class="showcase">
           <div class="warehouse">
-            <video controls id="flight-movie" src="media/warehouse.mp4" poster="media/warehouse.png" preload="none" playsinline width="1920" height="1080" aria-label="Drone and cart in a MuJoCo warehouse"></video>
+            <video controls id="flight-movie" src="media/warehouse-zh.mp4" poster="media/warehouse-cycles-cover.jpg" preload="none" playsinline width="1920" height="1080" aria-label="Drone and cart in a MuJoCo warehouse"><track kind="subtitles" src="media/warehouse-en.vtt" srclang="en" label="English"></video>
             <button hidden class="play-cover" id="flight-play" aria-controls="flight-movie">
               <span><i data-icon="play"></i><span data-zh="播放影片">Watch film</span></span>
             </button>
           </div>
           <figcaption>
             <a class="film-recipe" href="#r/warehouse-survey">
-              <strong data-zh="无人机为载货小车探路">A drone guides a cart</strong>
-              <span><span data-zh="查看 MuJoCo 配方">MuJoCo recipe</span><i data-icon="right"></i></span>
+              <strong data-zh="无人机与无人车协同">Drone and cart coordination</strong>
+              <span><span data-zh="MuJoCo 仿真 · Cycles 光追">MuJoCo · Blender Cycles</span><i data-icon="right"></i></span>
             </a>
             <a class="interactive" href="flight/?lang=en" id="flight-viewer"><i data-icon="simulator"></i><span data-zh="交互 3D 回放">Explore in 3D</span></a>
           </figcaption>

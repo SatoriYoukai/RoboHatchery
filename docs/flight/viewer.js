@@ -50,7 +50,7 @@ try{
   if(!window.RECORDS) throw Error("Missing records");
 }catch(error){
   console.error(error);
-  $("#loading").innerHTML=tr("无法载入三维场景。请确认浏览器已启用 WebGL 2，并保留完整的回放目录。","Unable to load the 3D scene. Check WebGL 2 support and keep the replay folder intact.")+'<br><a href="'+tr("../media/warehouse-zh.mp4","../media/warehouse.mp4")+'">'+tr("观看视频","Watch the video")+'</a>';
+  $("#loading").innerHTML=tr("无法载入三维场景。请确认浏览器已启用 WebGL 2，并保留完整的回放目录。","Unable to load the 3D scene. Check WebGL 2 support and keep the replay folder intact.")+'<br><a href="../media/warehouse-zh.mp4">'+tr("观看视频","Watch the video")+'</a>';
   return;
 }
 const views=["scene","drone","cart","map"];

@@ -13147,7 +13147,7 @@
       "artifacts": [],
       "commands": [
         "python -m examples.warehouse.run --fetch",
-        "python -m examples.warehouse.render --english-only",
+        "python -m examples.warehouse.render --preview-only",
         "python -m examples.warehouse.aircheck --fetch"
       ],
       "id": "warehouse-survey",
@@ -13177,8 +13177,8 @@
       "compatibility": [
         "menagerie-bitcraze-crazyflie-2"
       ],
-      "preview": "docs/media/warehouse.png",
-      "video": "docs/media/warehouse.mp4",
+      "preview": "docs/media/warehouse-cycles-cover.jpg",
+      "video": "docs/media/warehouse-zh.mp4",
       "collection": "airground"
     },
     {

@@ -37,5 +37,6 @@
   "title_zh": "利用抓取反馈修正放置位置",
   "summary_zh": "两种单轴扰动各用 18 个布局，逐一测试正反两个方向。未修正时每组通过 12/36，学习修正和几何修正都通过 36/36。事后设计的规则只用精确初始位置和抓取指令记录，也能达到相同成绩，无需提起后再测量。请使用全新运行目录。",
   "preview": "docs/media/feedback.png",
-  "video": "docs/media/feedback.mp4"
+  "video": "docs/media/feedback.mp4",
+  "verification": "evaluated"
 }

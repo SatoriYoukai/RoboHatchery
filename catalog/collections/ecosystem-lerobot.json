@@ -1,0 +1,458 @@
+{
+  "defaults": {
+    "kind": "architecture",
+    "maker": "Hugging Face",
+    "license": "Apache-2.0",
+    "version": "0.7.0",
+    "status": "upstream",
+    "verification": "source",
+    "license_url": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/LICENSE",
+    "commands": [],
+    "requires": [],
+    "artifacts": []
+  },
+  "resources": [
+    {
+      "id": "lerobot-act",
+      "title": "LeRobot · ACTPolicy",
+      "title_zh": "LeRobot · ACTPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/act/modeling_act.py#L43",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "act"
+      ],
+      "summary": "Policy key act. n_obs_steps=1, chunk_size=100, n_action_steps=100. Inspect configuration_act.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 act. n_obs_steps=1, chunk_size=100, n_action_steps=100。传感器与具体配置见同目录 configuration_act.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-act"
+      ]
+    },
+    {
+      "id": "lerobot-cosmos3",
+      "title": "LeRobot · Cosmos3Policy",
+      "title_zh": "LeRobot · Cosmos3Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/cosmos3/modeling_cosmos3.py#L118",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "cosmos3"
+      ],
+      "summary": "Policy key cosmos3_nano, cosmos3_edge. n_obs_steps=1, chunk_size=16, n_action_steps=16. Inspect configuration_cosmos3.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 cosmos3_nano, cosmos3_edge. n_obs_steps=1, chunk_size=16, n_action_steps=16。传感器与具体配置见同目录 configuration_cosmos3.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-cosmos3"
+      ]
+    },
+    {
+      "id": "lerobot-diffusion",
+      "title": "LeRobot · DiffusionPolicy",
+      "title_zh": "LeRobot · DiffusionPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/diffusion/modeling_diffusion.py#L56",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "diffusion"
+      ],
+      "summary": "Policy key diffusion. n_obs_steps=2, horizon=64, n_action_steps=32. Inspect configuration_diffusion.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 diffusion. n_obs_steps=2, horizon=64, n_action_steps=32。传感器与具体配置见同目录 configuration_diffusion.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-diffusion"
+      ]
+    },
+    {
+      "id": "lerobot-dm05",
+      "title": "LeRobot · DM05Policy",
+      "title_zh": "LeRobot · DM05Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/dm05/modeling_dm05.py#L191",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "dm05"
+      ],
+      "summary": "Policy key dm05. n_obs_steps=1, chunk_size=50, max_action_dim=32. Inspect configuration_dm05.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 dm05. n_obs_steps=1, chunk_size=50, max_action_dim=32。传感器与具体配置见同目录 configuration_dm05.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-dm05"
+      ]
+    },
+    {
+      "id": "lerobot-eo1",
+      "title": "LeRobot · EO1Policy",
+      "title_zh": "LeRobot · EO1Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/eo1/modeling_eo1.py#L67",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "eo1"
+      ],
+      "summary": "Policy key eo1. n_obs_steps=1, chunk_size=16, n_action_steps=16. Inspect configuration_eo1.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 eo1. n_obs_steps=1, chunk_size=16, n_action_steps=16。传感器与具体配置见同目录 configuration_eo1.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-eo1"
+      ]
+    },
+    {
+      "id": "lerobot-evo1",
+      "title": "LeRobot · Evo1Policy",
+      "title_zh": "LeRobot · Evo1Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/evo1/modeling_evo1.py#L35",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "evo1"
+      ],
+      "summary": "Policy key evo1. n_obs_steps=1, chunk_size=50, n_action_steps=50. Inspect configuration_evo1.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 evo1. n_obs_steps=1, chunk_size=50, n_action_steps=50。传感器与具体配置见同目录 configuration_evo1.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-evo1"
+      ]
+    },
+    {
+      "id": "lerobot-fastwam",
+      "title": "LeRobot · FastWAMPolicy",
+      "title_zh": "LeRobot · FastWAMPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/fastwam/modeling_fastwam.py#L43",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "fastwam"
+      ],
+      "summary": "Policy key fastwam. n_obs_steps=1, action_dim=7, action_horizon=32. Inspect configuration_fastwam.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 fastwam. n_obs_steps=1, action_dim=7, action_horizon=32。传感器与具体配置见同目录 configuration_fastwam.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-fastwam"
+      ]
+    },
+    {
+      "id": "lerobot-fineart-vla",
+      "title": "LeRobot · FineARTVLAPolicy",
+      "title_zh": "LeRobot · FineARTVLAPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/fineart_vla/modeling_fineart_vla.py#L719",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "fineart-vla"
+      ],
+      "summary": "Policy key fineart_vla. Inspect configuration_fineart_vla.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 fineart_vla。传感器与具体配置见同目录 configuration_fineart_vla.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-fineart-vla"
+      ]
+    },
+    {
+      "id": "lerobot-flux3",
+      "title": "LeRobot · Flux3Policy",
+      "title_zh": "LeRobot · Flux3Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/flux3/modeling_flux3.py#L105",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "flux3"
+      ],
+      "summary": "Policy key flux3. n_obs_steps=1, chunk_size=32, n_action_steps=32. Inspect configuration_flux3.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 flux3. n_obs_steps=1, chunk_size=32, n_action_steps=32。传感器与具体配置见同目录 configuration_flux3.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-flux3"
+      ]
+    },
+    {
+      "id": "lerobot-gaussian-actor",
+      "title": "LeRobot · GaussianActorPolicy",
+      "title_zh": "LeRobot · GaussianActorPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/gaussian_actor/modeling_gaussian_actor.py#L36",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "gaussian-actor"
+      ],
+      "summary": "Policy key gaussian_actor. Inspect configuration_gaussian_actor.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 gaussian_actor。传感器与具体配置见同目录 configuration_gaussian_actor.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-gaussian-actor"
+      ]
+    },
+    {
+      "id": "lerobot-groot",
+      "title": "LeRobot · GrootPolicy",
+      "title_zh": "LeRobot · GrootPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/groot/modeling_groot.py#L68",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "groot"
+      ],
+      "summary": "Policy key groot. n_obs_steps=1, chunk_size=40, n_action_steps=40. Inspect configuration_groot.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 groot. n_obs_steps=1, chunk_size=40, n_action_steps=40。传感器与具体配置见同目录 configuration_groot.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-groot"
+      ]
+    },
+    {
+      "id": "lerobot-lawam",
+      "title": "LeRobot · LaWAMPolicy",
+      "title_zh": "LeRobot · LaWAMPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/lawam/modeling_lawam.py#L174",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "lawam"
+      ],
+      "summary": "Policy key lawam. n_obs_steps=1, chunk_size=50, action_horizon=8. Inspect configuration_lawam.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 lawam. n_obs_steps=1, chunk_size=50, action_horizon=8。传感器与具体配置见同目录 configuration_lawam.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-lawam"
+      ]
+    },
+    {
+      "id": "lerobot-lingbot-va",
+      "title": "LeRobot · LingBotVAPolicy",
+      "title_zh": "LeRobot · LingBotVAPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/lingbot_va/modeling_lingbot_va.py#L62",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "lingbot-va"
+      ],
+      "summary": "Policy key lingbot_va. action_dim=30, n_obs_steps=1. Inspect configuration_lingbot_va.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 lingbot_va. action_dim=30, n_obs_steps=1。传感器与具体配置见同目录 configuration_lingbot_va.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-lingbot-va"
+      ]
+    },
+    {
+      "id": "lerobot-lingbot-vla-v2",
+      "title": "LeRobot · LingbotVLAV2Policy",
+      "title_zh": "LeRobot · LingbotVLAV2Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/lingbot_vla_v2/modeling_lingbot_vla_v2.py#L2036",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "lingbot-vla-v2"
+      ],
+      "summary": "Policy key lingbot_vla_v2. n_obs_steps=1, chunk_size=50, n_action_steps=50. Inspect configuration_lingbot_vla_v2.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 lingbot_vla_v2. n_obs_steps=1, chunk_size=50, n_action_steps=50。传感器与具体配置见同目录 configuration_lingbot_vla_v2.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-lingbot-vla-v2"
+      ]
+    },
+    {
+      "id": "lerobot-molmoact2",
+      "title": "LeRobot · MolmoAct2Policy",
+      "title_zh": "LeRobot · MolmoAct2Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/molmoact2/modeling_molmoact2.py#L607",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "molmoact2"
+      ],
+      "summary": "Policy key molmoact2. n_obs_steps=1, chunk_size=30, n_action_steps=30. Inspect configuration_molmoact2.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 molmoact2. n_obs_steps=1, chunk_size=30, n_action_steps=30。传感器与具体配置见同目录 configuration_molmoact2.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-molmoact2"
+      ]
+    },
+    {
+      "id": "lerobot-multi-task-dit",
+      "title": "LeRobot · MultiTaskDiTPolicy",
+      "title_zh": "LeRobot · MultiTaskDiTPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/multi_task_dit/modeling_multi_task_dit.py#L71",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "multi-task-dit"
+      ],
+      "summary": "Policy key multi_task_dit. n_obs_steps=2, horizon=32, n_action_steps=24. Inspect configuration_multi_task_dit.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 multi_task_dit. n_obs_steps=2, horizon=32, n_action_steps=24。传感器与具体配置见同目录 configuration_multi_task_dit.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-multi-task-dit"
+      ]
+    },
+    {
+      "id": "lerobot-pi0",
+      "title": "LeRobot · PI0Policy",
+      "title_zh": "LeRobot · PI0Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/pi0/modeling_pi0.py#L766",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "pi0"
+      ],
+      "summary": "Policy key pi0. n_obs_steps=1, chunk_size=50, n_action_steps=50. Inspect configuration_pi0.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 pi0. n_obs_steps=1, chunk_size=50, n_action_steps=50。传感器与具体配置见同目录 configuration_pi0.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-pi0"
+      ]
+    },
+    {
+      "id": "lerobot-pi0-fast",
+      "title": "LeRobot · PI0FastPolicy",
+      "title_zh": "LeRobot · PI0FastPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/pi0_fast/modeling_pi0_fast.py#L747",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "pi0-fast"
+      ],
+      "summary": "Policy key pi0_fast. chunk_size=50, n_action_steps=50, max_action_dim=32. Inspect configuration_pi0_fast.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 pi0_fast. chunk_size=50, n_action_steps=50, max_action_dim=32。传感器与具体配置见同目录 configuration_pi0_fast.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-pi0-fast"
+      ]
+    },
+    {
+      "id": "lerobot-pi05",
+      "title": "LeRobot · PI05Policy",
+      "title_zh": "LeRobot · PI05Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/pi05/modeling_pi05.py#L1063",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "pi05"
+      ],
+      "summary": "Policy key pi05. n_obs_steps=1, chunk_size=50, n_action_steps=50. Inspect configuration_pi05.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 pi05. n_obs_steps=1, chunk_size=50, n_action_steps=50。传感器与具体配置见同目录 configuration_pi05.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-pi05"
+      ]
+    },
+    {
+      "id": "lerobot-smolvla",
+      "title": "LeRobot · SmolVLAPolicy",
+      "title_zh": "LeRobot · SmolVLAPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/smolvla/modeling_smolvla.py#L144",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "smolvla"
+      ],
+      "summary": "Policy key smolvla. n_obs_steps=1, chunk_size=50, n_action_steps=50. Inspect configuration_smolvla.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 smolvla. n_obs_steps=1, chunk_size=50, n_action_steps=50。传感器与具体配置见同目录 configuration_smolvla.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-smolvla"
+      ]
+    },
+    {
+      "id": "lerobot-tdmpc",
+      "title": "LeRobot · TDMPCPolicy",
+      "title_zh": "LeRobot · TDMPCPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/tdmpc/modeling_tdmpc.py#L45",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "tdmpc"
+      ],
+      "summary": "Policy key tdmpc. n_obs_steps=1, horizon=5, n_action_steps=1. Inspect configuration_tdmpc.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 tdmpc. n_obs_steps=1, horizon=5, n_action_steps=1。传感器与具体配置见同目录 configuration_tdmpc.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-tdmpc"
+      ]
+    },
+    {
+      "id": "lerobot-vla-jepa",
+      "title": "LeRobot · VLAJEPAPolicy",
+      "title_zh": "LeRobot · VLAJEPAPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/vla_jepa/modeling_vla_jepa.py#L385",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "vla-jepa"
+      ],
+      "summary": "Policy key vla_jepa. n_obs_steps=1, chunk_size=7, n_action_steps=7. Inspect configuration_vla_jepa.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 vla_jepa. n_obs_steps=1, chunk_size=7, n_action_steps=7。传感器与具体配置见同目录 configuration_vla_jepa.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-vla-jepa"
+      ]
+    },
+    {
+      "id": "lerobot-vqbet",
+      "title": "LeRobot · VQBeTPolicy",
+      "title_zh": "LeRobot · VQBeTPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/vqbet/modeling_vqbet.py#L41",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "vqbet"
+      ],
+      "summary": "Policy key vqbet. n_obs_steps=5, action_chunk_size=5. Inspect configuration_vqbet.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 vqbet. n_obs_steps=5, action_chunk_size=5。传感器与具体配置见同目录 configuration_vqbet.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-vqbet"
+      ]
+    },
+    {
+      "id": "lerobot-wall-oss-05",
+      "title": "LeRobot · WallOSS05Policy",
+      "title_zh": "LeRobot · WallOSS05Policy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/wall_oss_05/modeling_wall_oss_05.py#L786",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "wall-oss-05"
+      ],
+      "summary": "Policy key wall_oss_05. n_obs_steps=1, chunk_size=32, n_action_steps=32. Inspect configuration_wall_oss_05.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 wall_oss_05. n_obs_steps=1, chunk_size=32, n_action_steps=32。传感器与具体配置见同目录 configuration_wall_oss_05.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-wall-oss-05"
+      ]
+    },
+    {
+      "id": "lerobot-wall-x",
+      "title": "LeRobot · WallXPolicy",
+      "title_zh": "LeRobot · WallXPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/wall_x/modeling_wall_x.py#L1794",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "wall-x"
+      ],
+      "summary": "Policy key wall_x. n_obs_steps=1, chunk_size=32, n_action_steps=32. Inspect configuration_wall_x.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 wall_x. n_obs_steps=1, chunk_size=32, n_action_steps=32。传感器与具体配置见同目录 configuration_wall_x.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-wall-x"
+      ]
+    },
+    {
+      "id": "lerobot-xvla",
+      "title": "LeRobot · XVLAPolicy",
+      "title_zh": "LeRobot · XVLAPolicy",
+      "source": "https://github.com/huggingface/lerobot/blob/410c095eacc0011d998a73383eb94abed2715af0/src/lerobot/policies/xvla/modeling_xvla.py#L275",
+      "tags": [
+        "lerobot",
+        "policy",
+        "pytorch",
+        "xvla"
+      ],
+      "summary": "Policy key xvla. n_obs_steps=1, chunk_size=32, n_action_steps=32. Inspect configuration_xvla.py for defaults and sensors. Python 3.12+. Source only. Checkpoint licenses are separate.",
+      "summary_zh": "策略标识及配置声明 xvla. n_obs_steps=1, chunk_size=32, n_action_steps=32。传感器与具体配置见同目录 configuration_xvla.py。需要 Python 3.12 或更高版本。仅收录实现，权重另行授权。",
+      "compatibility": [
+        "lerobot-xvla"
+      ]
+    }
+  ]
+}

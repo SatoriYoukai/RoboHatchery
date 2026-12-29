@@ -14,14 +14,13 @@
     "mjcf"
   ],
   "compatibility": [
-    "gantry-v1",
-    "menagerie-g1",
-    "menagerie-allegro",
-    "g1-bridge-v1"
+    "mujoco-3"
   ],
   "requires": [],
   "artifacts": [],
   "commands": [],
   "evidence": "catalog/results/gantry-l2.json",
-  "license_url": "https://github.com/google-deepmind/mujoco/blob/3.3.7/LICENSE"
+  "license_url": "https://github.com/google-deepmind/mujoco/blob/3.3.7/LICENSE",
+  "verification": "stepped",
+  "engine": true
 }

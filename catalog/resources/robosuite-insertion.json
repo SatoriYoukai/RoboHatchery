@@ -1,0 +1,52 @@
+{
+  "id": "robosuite-insertion",
+  "kind": "recipe",
+  "title": "Does the peg clear the plate?",
+  "title_zh": "双臂插销真的穿过孔板了吗？",
+  "summary": "Two Panda arms in robosuite. At 45 mm lateral offset the official signal held for 3/3 trials, yet the peg stayed against the plate in all three. Compare the aperture geometry and contact forces. Use the separate Python 3.12 environment in examples/robosuite_assembly/README.md.",
+  "summary_zh": "在 robosuite 中，两台 Panda 机械臂配合插销。横向指令偏移 45 毫米时，3 次都满足官方成功条件，但销都顶住了孔板。对照孔口几何、穿出深度与接触力。按 examples/robosuite_assembly/README.md 单独建立 Python 3.12 环境。",
+  "maker": "RoboHatchery contributors",
+  "version": "1.0.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/tree/main/examples/robosuite_assembly",
+  "license_url": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/LICENSE",
+  "status": "tested",
+  "verification": "evaluated",
+  "tags": [
+    "robosuite",
+    "mujoco",
+    "panda",
+    "industrial",
+    "assembly",
+    "insertion",
+    "contact",
+    "cpu"
+  ],
+  "compatibility": [
+    "robosuite-two-arm-peg-in-hole"
+  ],
+  "requires": [
+    "robosuite-two-arm-peg-in-hole"
+  ],
+  "pins": {
+    "robosuite-two-arm-peg-in-hole": "1.5.2"
+  },
+  "commands": [
+    "python -m examples.robosuite_assembly --out runs/robosuite-insertion/report.json --traces runs/robosuite-insertion/traces"
+  ],
+  "artifacts": [],
+  "external_artifacts": [
+    {
+      "url": "https://files.pythonhosted.org/packages/c8/54/3c0940c92d381eb5837cd29bf2c9fbf0a9dff313a2b2779e3902665276b3/robosuite-1.5.2-py3-none-any.whl",
+      "bytes": 156827641,
+      "sha256": "b9e02df55de8949739de6ba1d196d2ba59cf33c51a76efcfbe5c2f73cdcf99ce"
+    }
+  ],
+  "evidence": "examples/robosuite_assembly/report.json",
+  "interface": {
+    "observation": "Two world-frame wrist poses and base rotations from simulator state",
+    "action": "Two 6D OSC_POSE base-frame deltas normalized to [-1, 1], peg arm first",
+    "phase": "Turn the plate, align, insert, hold",
+    "timing": "20 Hz for 100 steps. Both checks score the last 10 samples."
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "defaults": {
+    "status": "upstream",
+    "verification": "source",
+    "requires": [],
+    "artifacts": [],
+    "commands": []
+  },
+  "resources": [
+    {
+      "id": "aisle-cart",
+      "kind": "robot",
+      "title": "Loaded differential-drive cart",
+      "title_zh": "差速小车与自由货箱",
+      "summary": "Two driven wheels carry a free 250 g bin to a waypoint and back. Checks bin motion, contacts, return error and final speed. No unloading.",
+      "summary_zh": "双驱动轮小车载 250 克自由货箱经过站点并返回，检查货箱位移、碰撞、回站偏差和终速。无卸货动作。",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/airground/ground.py",
+      "version": "0.1.0",
+      "status": "tested",
+      "verification": "evaluated",
+      "maker": "RoboHatchery",
+      "license": "MIT",
+      "tags": [
+        "mujoco",
+        "cart",
+        "warehouse"
+      ],
+      "evidence": "examples/airground/report.json",
+      "requires": [
+        "mujoco"
+      ],
+      "pins": {
+        "mujoco": "3.3.7"
+      },
+      "compatibility": [
+        "menagerie-bitcraze-crazyflie-2"
+      ],
+      "commands": []
+    },
+    {
+      "id": "airground-aisles",
+      "kind": "recipe",
+      "title": "Does an overhead aisle check save time?",
+      "title_zh": "空中先看一眼，载货小车能省时吗？",
+      "summary": "A four-second flight saves 7.53 s when the preferred aisle is blocked and costs 4 s otherwise. A fixed 0.4 m sensor matches its information without flying. Separate MuJoCo scenes, ideal ranges, known poses.",
+      "summary_zh": "首选通道堵塞时，先飞一趟净省 7.53 秒，否则多花 4 秒。固定 0.4 米高的测距器获得同样信息，无需飞行。两套独立仿真，位姿已知，测距理想。",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/airground/README.md",
+      "version": "0.1.0",
+      "status": "tested",
+      "verification": "evaluated",
+      "maker": "RoboHatchery",
+      "license": "MIT",
+      "tags": [
+        "mujoco",
+        "cart",
+        "warehouse",
+        "drone",
+        "navigation"
+      ],
+      "evidence": "examples/airground/report.json",
+      "requires": [
+        "aisle-cart",
+        "mj-bitcraze-crazyflie-2"
+      ],
+      "pins": {
+        "aisle-cart": "0.1.0",
+        "mj-bitcraze-crazyflie-2": "0b8773ab17a2472e819ac366cd9f73d4df352435"
+      },
+      "compatibility": [
+        "menagerie-bitcraze-crazyflie-2"
+      ],
+      "commands": [
+        "python -m examples.airground.run --fetch",
+        "python -m examples.airground.parallel --fetch"
+      ],
+      "preview": "docs/media/airground.png",
+      "video": "docs/media/airground.mp4"
+    },
+    {
+      "id": "nav2-depot",
+      "kind": "dataset",
+      "title": "Nav2 depot occupancy grid",
+      "title_zh": "Nav2 仓库栅格地图",
+      "summary": "Read and verified the trinary PGM and YAML pair. 604 by 307 cells at 5 cm resolution. Use the depot scan recipe for a local planner and simulated range sweep.",
+      "license": "Apache-2.0",
+      "version": "7d8a187fe539ee978d87b5462b31fd50cca1b879",
+      "source": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_bringup/maps/depot.yaml",
+      "license_url": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_bringup/package.xml",
+      "maker": "ros-navigation",
+      "tags": [
+        "map",
+        "navigation",
+        "warehouse"
+      ],
+      "compatibility": [
+        "nav2-depot"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "evidence": "examples/airground/depot.json",
+      "external_artifacts": [
+        {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_bringup/maps/depot.pgm",
+          "bytes": 185443,
+          "sha256": "71bbac79cfc2f5db89095182bfa86b29d96b07d4ed3b7726e513ed57afffc851"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_bringup/maps/depot.yaml",
+          "bytes": 124,
+          "sha256": "9749da3322f0166cd9ae97484de6fc671e3ff4705ea02e98934582afdfb89ef9"
+        }
+      ]
+    },
+    {
+      "id": "depot-scan",
+      "kind": "recipe",
+      "title": "Trace a route on a Nav2 depot map",
+      "title_zh": "在 Nav2 仓库地图上规划和模拟扫描",
+      "summary": "Plan an 18.05 m grid route on the full map. Build a partial occupancy grid from 73 synthetic scans at known poses. This CPU example runs without ROS and does not estimate poses.",
+      "summary_zh": "依据全图规划 18.05 米栅格路径，用 73 个已知位姿下的合成扫描拼出局部占据栅格。无需 ROS，未做定位估计。",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/airground/depot.py",
+      "version": "0.1.0",
+      "status": "tested",
+      "verification": "evaluated",
+      "maker": "RoboHatchery",
+      "license": "MIT",
+      "tags": [
+        "map",
+        "navigation",
+        "warehouse"
+      ],
+      "evidence": "examples/airground/depot.json",
+      "requires": [
+        "nav2-depot"
+      ],
+      "pins": {
+        "nav2-depot": "7d8a187fe539ee978d87b5462b31fd50cca1b879"
+      },
+      "compatibility": [
+        "nav2-depot"
+      ],
+      "commands": [
+        "python -m examples.airground.depot --fetch"
+      ]
+    },
+    {
+      "id": "clearpath-warehouse",
+      "kind": "simulator",
+      "title": "Clearpath Gazebo warehouse",
+      "title_zh": "Clearpath 仓储仿真场景",
+      "summary": "Gazebo SDF world in the Clearpath simulation stack. See clearpath_gz/launch/simulation.launch.py for the ROS 2 launch interface. External model dependencies have separate terms.",
+      "license": "BSD-3-Clause",
+      "version": "cabc660415ce610de11da702bcb8cf508e3f60bb",
+      "source": "https://github.com/clearpathrobotics/clearpath_simulator/blob/cabc660415ce610de11da702bcb8cf508e3f60bb/clearpath_gz/worlds/warehouse.sdf",
+      "license_url": "https://github.com/clearpathrobotics/clearpath_simulator/blob/cabc660415ce610de11da702bcb8cf508e3f60bb/LICENSE",
+      "maker": "clearpathrobotics",
+      "tags": [
+        "warehouse",
+        "gazebo",
+        "ros"
+      ],
+      "compatibility": [
+        "clearpath-warehouse"
+      ]
+    },
+    {
+      "id": "turtlebot4-sim",
+      "kind": "simulator",
+      "title": "TurtleBot 4 Gazebo launch",
+      "title_zh": "TurtleBot 4 仿真启动入口",
+      "summary": "Nav2 minimal simulation launch file for TurtleBot 4. The package includes a warehouse world.",
+      "license": "Apache-2.0",
+      "version": "0ed2e64865d2e9a9b7e90d61bedd206da556d64a",
+      "source": "https://github.com/ros-navigation/nav2_minimal_turtlebot_simulation/blob/0ed2e64865d2e9a9b7e90d61bedd206da556d64a/nav2_minimal_tb4_sim/launch/simulation.launch.py",
+      "license_url": "https://github.com/ros-navigation/nav2_minimal_turtlebot_simulation/blob/0ed2e64865d2e9a9b7e90d61bedd206da556d64a/LICENSE",
+      "maker": "ros-navigation",
+      "tags": [
+        "gazebo",
+        "ros",
+        "turtlebot"
+      ],
+      "compatibility": [
+        "turtlebot4-sim"
+      ]
+    },
+    {
+      "id": "bitcraze-gz",
+      "kind": "simulator",
+      "title": "Bitcraze Gazebo spawn example",
+      "title_zh": "Bitcraze 室内小型无人机仿真",
+      "summary": "A minimal Gazebo model. Upstream warns of simplified dynamics and inactive maintenance. Separate from the Menagerie aircraft in our aisle experiment.",
+      "license": "MIT",
+      "version": "38388c9da728fa98a2f00f195d55eed484e85d11",
+      "source": "https://github.com/bitcraze/crazyflie-simulation/blob/38388c9da728fa98a2f00f195d55eed484e85d11/crazyflie_ws/src/crazyflie_description/launch/spawn_crazyflie_gz.launch.py",
+      "license_url": "https://github.com/bitcraze/crazyflie-simulation/blob/38388c9da728fa98a2f00f195d55eed484e85d11/LICENSE",
+      "maker": "bitcraze",
+      "tags": [
+        "drone",
+        "gazebo",
+        "ros"
+      ],
+      "compatibility": [
+        "bitcraze-gz"
+      ]
+    },
+    {
+      "id": "aviary-pid",
+      "kind": "architecture",
+      "title": "Gym PyBullet Drones PID example",
+      "title_zh": "PyBullet 室内飞行控制示例",
+      "summary": "A PID control loop in the PyBullet drone environment. This optional example uses a different simulator from the aisle comparison.",
+      "license": "MIT",
+      "version": "cb844bf22426e1ccbc3011a14c61f87e4887978f",
+      "source": "https://github.com/utiasDSL/gym-pybullet-drones/blob/cb844bf22426e1ccbc3011a14c61f87e4887978f/gym_pybullet_drones/examples/pid.py",
+      "license_url": "https://github.com/utiasDSL/gym-pybullet-drones/blob/cb844bf22426e1ccbc3011a14c61f87e4887978f/LICENSE",
+      "maker": "utiasDSL",
+      "tags": [
+        "drone",
+        "pybullet",
+        "control"
+      ],
+      "compatibility": [
+        "aviary-pid"
+      ]
+    },
+    {
+      "id": "rmf-delivery",
+      "kind": "task",
+      "title": "Open-RMF delivery dispatch",
+      "title_zh": "Open-RMF 配送任务调度",
+      "summary": "Inspect how the Python dispatch example requests pickup and drop-off from the fleet system. Requires the separate Open-RMF stack.",
+      "license": "Apache-2.0",
+      "version": "28853320c0288df4462ba018c39e74ef2f253edd",
+      "source": "https://github.com/open-rmf/rmf_demos/blob/28853320c0288df4462ba018c39e74ef2f253edd/rmf_demos_tasks/rmf_demos_tasks/dispatch_delivery.py",
+      "license_url": "https://github.com/open-rmf/rmf_demos/blob/28853320c0288df4462ba018c39e74ef2f253edd/LICENSE",
+      "maker": "open-rmf",
+      "tags": [
+        "fleet",
+        "delivery",
+        "ros"
+      ],
+      "compatibility": [
+        "rmf-delivery"
+      ]
+    },
+    {
+      "id": "nav2-picking",
+      "kind": "task",
+      "title": "Nav2 picking route",
+      "title_zh": "Nav2 拣货路线示例",
+      "summary": "A Nav2 Simple Commander example for moving between picking locations. See the picking_demo_launch.py launch entry in the same package.",
+      "license": "Apache-2.0",
+      "version": "7d8a187fe539ee978d87b5462b31fd50cca1b879",
+      "source": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_simple_commander/nav2_simple_commander/demo_picking.py",
+      "license_url": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_simple_commander/package.xml",
+      "maker": "ros-navigation",
+      "tags": [
+        "warehouse",
+        "navigation",
+        "ros"
+      ],
+      "compatibility": [
+        "nav2-picking"
+      ]
+    },
+    {
+      "id": "nav2-waypoints",
+      "kind": "architecture",
+      "title": "Nav2 waypoint follower",
+      "title_zh": "Nav2 多站点巡航",
+      "summary": "ROS 2 waypoint execution for a sequence of poses. See the waypoint follower package for task executor plugins.",
+      "license": "Apache-2.0",
+      "version": "7d8a187fe539ee978d87b5462b31fd50cca1b879",
+      "source": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_waypoint_follower/src/waypoint_follower.cpp",
+      "license_url": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_waypoint_follower/package.xml",
+      "maker": "ros-navigation",
+      "tags": [
+        "navigation",
+        "ros"
+      ],
+      "compatibility": [
+        "nav2-waypoints"
+      ]
+    },
+    {
+      "id": "nav2-amcl",
+      "kind": "architecture",
+      "title": "Nav2 adaptive Monte Carlo localization",
+      "title_zh": "Nav2 粒子滤波定位",
+      "summary": "Particle-filter localization against a supplied map. Follow the pinned package license for this component.",
+      "license": "LicenseRef-LGPL-2.1-or-later",
+      "version": "7d8a187fe539ee978d87b5462b31fd50cca1b879",
+      "source": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_amcl/src/amcl_node.cpp",
+      "license_url": "https://github.com/ros-navigation/navigation2/blob/7d8a187fe539ee978d87b5462b31fd50cca1b879/nav2_amcl/package.xml",
+      "maker": "ros-navigation",
+      "tags": [
+        "localization",
+        "ros",
+        "map"
+      ],
+      "compatibility": [
+        "nav2-amcl"
+      ]
+    },
+    {
+      "id": "slam-toolbox-mapping",
+      "kind": "architecture",
+      "title": "SLAM Toolbox online mapping",
+      "title_zh": "SLAM Toolbox 在线建图",
+      "summary": "Asynchronous mapping entry point. The package also provides a localization launch file. Check the package and embedded library terms separately.",
+      "license": "LicenseRef-LGPL-2.1",
+      "version": "f84dad92a6579aeff4fe0c2590bbc74d3348e5af",
+      "source": "https://github.com/SteveMacenski/slam_toolbox/blob/f84dad92a6579aeff4fe0c2590bbc74d3348e5af/launch/online_async_launch.py",
+      "license_url": "https://github.com/SteveMacenski/slam_toolbox/blob/f84dad92a6579aeff4fe0c2590bbc74d3348e5af/LICENSE",
+      "maker": "SteveMacenski",
+      "tags": [
+        "slam",
+        "localization",
+        "ros",
+        "map"
+      ],
+      "compatibility": [
+        "slam-toolbox-mapping"
+      ]
+    }
+  ]
+}

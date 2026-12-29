@@ -1,0 +1,40 @@
+{
+  "source": "PandaReach-v3",
+  "episodes": 16,
+  "rows": 355,
+  "lengths": [
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    3,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    2,
+    25
+  ],
+  "max_steps": 25,
+  "action_seeds": "100 + episode seed",
+  "seed_range": [
+    0,
+    15
+  ],
+  "versions": {
+    "numpy": "1.26.4",
+    "gymnasium": "1.1.1",
+    "panda-gym": "3.0.7",
+    "pybullet": "3.2.7",
+    "scipy": "1.15.3",
+    "python": "3.10.12"
+  },
+  "platform": "Linux x86_64",
+  "sha256": "e46a7941b1c127c0f4a04869a645303e51ff166e92dd0f0dc7b664262809f3a3",
+  "repeat_sha256": "e46a7941b1c127c0f4a04869a645303e51ff166e92dd0f0dc7b664262809f3a3"
+}

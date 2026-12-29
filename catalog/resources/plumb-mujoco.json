@@ -1,0 +1,28 @@
+{
+  "status": "tested",
+  "verification": "stepped",
+  "compatibility": [
+    "plumb-mujoco-350"
+  ],
+  "tags": [
+    "mujoco",
+    "cpu",
+    "physics"
+  ],
+  "artifacts": [],
+  "evidence": "examples/upstream_assembly/results.json",
+  "maker": "Google DeepMind",
+  "version": "3.5.0",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/google-deepmind/mujoco/blob/3.5.0/LICENSE",
+  "commands": [],
+  "kind": "simulator",
+  "id": "plumb-mujoco",
+  "engine": true,
+  "title": "MuJoCo 3.5.0 · PLUMB-Bench",
+  "title_zh": "MuJoCo 3.5.0 · PLUMB-Bench 独立环境",
+  "summary": "CPU engine pinned by PLUMB-Bench. Install separately from RoboHatchery's core MuJoCo 3.3.7 environment.",
+  "summary_zh": "PLUMB-Bench 固定使用的 CPU 仿真引擎。独立安装，保留主项目的 MuJoCo 3.3.7。",
+  "source": "https://github.com/google-deepmind/mujoco/releases/tag/3.5.0",
+  "requires": []
+}

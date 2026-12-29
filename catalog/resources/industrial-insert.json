@@ -1,0 +1,34 @@
+{
+  "id": "industrial-insert",
+  "kind": "task",
+  "title": "Insert, hold and extract",
+  "summary": "Insert a 12.675 mm pin into a close-fit bore, hold depth, then extract. Check contact force and motion every physics step. This independent task uses dimensions and a force reference from NIST IR 8198.",
+  "title_zh": "精密销孔插拔",
+  "summary_zh": "插入直径 12.675 毫米的销，保持深度再拔出。逐步检查接触力与运动。参考 NIST IR 8198 的尺寸及载荷判据，自行定义其余工况。",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/tree/main/examples/industrial",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "industrial",
+    "assembly",
+    "contact",
+    "cpu"
+  ],
+  "compatibility": [
+    "industrial-press-v1"
+  ],
+  "requires": [
+    "industrial-press"
+  ],
+  "pins": {
+    "industrial-press": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m examples.industrial --out runs/insert"
+  ],
+  "verification": "evaluated",
+  "evidence": "catalog/results/industrial-fit.json"
+}

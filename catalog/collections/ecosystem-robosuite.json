@@ -1,0 +1,203 @@
+{
+  "defaults": {
+    "kind": "task",
+    "maker": "ARISE Initiative",
+    "license": "MIT",
+    "version": "1.5.2",
+    "status": "upstream",
+    "verification": "source",
+    "license_url": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/LICENSE",
+    "commands": [],
+    "requires": [],
+    "artifacts": []
+  },
+  "resources": [
+    {
+      "id": "robosuite-door",
+      "title": "robosuite · Door",
+      "title_zh": "robosuite · 开门",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/door.py#L425",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "single-arm"
+      ],
+      "summary": "Open past 0.3 rad. Use Door in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为门轴转角大于 0.3 弧度。robosuite.make 的环境名是 Door，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-door"
+      ]
+    },
+    {
+      "id": "robosuite-lift",
+      "title": "robosuite · Lift",
+      "title_zh": "robosuite · 抬起方块",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/lift.py#L433",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "single-arm"
+      ],
+      "summary": "Lift the cube above table height + 0.04 m. Use Lift in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为方块中心超过桌面 4 厘米。robosuite.make 的环境名是 Lift，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-lift"
+      ]
+    },
+    {
+      "id": "robosuite-nut-assembly",
+      "title": "robosuite · NutAssembly",
+      "title_zh": "robosuite · 螺母装配",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/nut_assembly.py#L622",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "single-arm"
+      ],
+      "summary": "Place nuts on pegs and move the gripper away. Use NutAssembly in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为螺母套上销钉且夹爪离开。robosuite.make 的环境名是 NutAssembly，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-nut-assembly"
+      ]
+    },
+    {
+      "id": "robosuite-pick-place",
+      "title": "robosuite · PickPlace",
+      "title_zh": "robosuite · 分拣放置",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/pick_place.py#L737",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "single-arm"
+      ],
+      "summary": "Sort objects into bins and withdraw. Use PickPlace in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为物件进入各自分区且夹爪离开。robosuite.make 的环境名是 PickPlace，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-pick-place"
+      ]
+    },
+    {
+      "id": "robosuite-stack",
+      "title": "robosuite · Stack",
+      "title_zh": "robosuite · 方块堆叠",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/stack.py#L485",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "single-arm"
+      ],
+      "summary": "Reach positive stacking-stage reward. Use Stack in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为堆叠阶段奖励为正。robosuite.make 的环境名是 Stack，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-stack"
+      ]
+    },
+    {
+      "id": "robosuite-tool-hang",
+      "title": "robosuite · ToolHang",
+      "title_zh": "robosuite · 悬挂工具",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/tool_hang.py#L597",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "single-arm"
+      ],
+      "summary": "Assemble the frame and hang the tool. Use ToolHang in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为支架装配和工具悬挂均通过。robosuite.make 的环境名是 ToolHang，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-tool-hang"
+      ]
+    },
+    {
+      "id": "robosuite-two-arm-handover",
+      "title": "robosuite · TwoArmHandover",
+      "title_zh": "robosuite · 双臂交接",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/two_arm_handover.py#L545",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "two-arm"
+      ],
+      "summary": "Transfer the raised hammer by its handle. Use TwoArmHandover in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为接收臂握柄，递出臂松手且锤子保持抬起。robosuite.make 的环境名是 TwoArmHandover，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-two-arm-handover"
+      ]
+    },
+    {
+      "id": "robosuite-two-arm-lift",
+      "title": "robosuite · TwoArmLift",
+      "title_zh": "robosuite · 双臂抬锅",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/two_arm_lift.py#L490",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "two-arm"
+      ],
+      "summary": "Raise the pot bottom over 0.1 m above the table. Use TwoArmLift in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为锅底高于桌面 10 厘米。robosuite.make 的环境名是 TwoArmLift，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-two-arm-lift"
+      ]
+    },
+    {
+      "id": "robosuite-two-arm-peg-in-hole",
+      "title": "robosuite · TwoArmPegInHole",
+      "title_zh": "robosuite · 双臂插销",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/two_arm_peg_in_hole.py#L488",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "two-arm"
+      ],
+      "summary": "Require d < 0.06, -0.12 <= t <= 0.14 and cos > 0.95. Use TwoArmPegInHole in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为同时满足 d < 0.06、-0.12 ≤ t ≤ 0.14 和 cos > 0.95。robosuite.make 的环境名是 TwoArmPegInHole，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-two-arm-peg-in-hole"
+      ]
+    },
+    {
+      "id": "robosuite-two-arm-transport",
+      "title": "robosuite · TwoArmTransport",
+      "title_zh": "robosuite · 双臂转运",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/two_arm_transport.py#L596",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "two-arm"
+      ],
+      "summary": "Sort payload and trash into separate target bins. Use TwoArmTransport in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为载荷和废料各自入箱。robosuite.make 的环境名是 TwoArmTransport，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-two-arm-transport"
+      ]
+    },
+    {
+      "id": "robosuite-wipe",
+      "title": "robosuite · Wipe",
+      "title_zh": "robosuite · 擦拭桌面",
+      "source": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/robosuite/environments/manipulation/wipe.py#L698",
+      "tags": [
+        "robosuite",
+        "mujoco",
+        "manipulation",
+        "single-arm"
+      ],
+      "summary": "Wipe every marked spot. Use Wipe in robosuite.make. Defaults to 20 Hz and 1000 steps. Source only. Check model and asset terms separately.",
+      "summary_zh": "成功条件为所有标记点均擦净。robosuite.make 的环境名是 Wipe，默认控制频率 20 Hz，上限 1000 步。仅收录任务源码，模型和资产许可另核。",
+      "compatibility": [
+        "robosuite-wipe"
+      ]
+    }
+  ]
+}

@@ -69,6 +69,57 @@ for the same case. Add your result there or
 Paste the JSON printed by `compare`.
 If you changed anything, say exactly what. Omit private paths and credentials.
 
+## Challenge to recover the placement without losing clean runs
+
+Can you fix the failed placement at seed 900 with the same eight
+demonstrations? First [record the demonstrations and run the baseline](#reproduce-one-failure). Save the
+following as `probe.py` at the checkout root. It compares two controllers
+on eight level 2 layouts, each with and without the heavier gripper and
+mirrored pads.
+
+```python
+import json
+from pathlib import Path
+import numpy as np
+from examples.community.transfer import COLUMNS, TRAIN, Nearest, episode
+from robotfoundry.policy import Policy
+from robotfoundry.sim import run
+
+folder = Path("runs/community")
+demos = []
+for seed in TRAIN:
+    with np.load(folder / f"{seed}.npz", allow_pickle=False) as data:
+        demos.append(tuple(data[k] for k in COLUMNS))
+rows = tuple(np.concatenate(parts) for parts in zip(*demos))
+policies = {"nearest": Nearest(*rows), "joint": Policy.fit(*rows)}
+# Add a third entry here, for example policies["mine"] = MyPolicy(*rows)
+for seed in range(900, 908):
+    for name, policy in policies.items():
+        for condition, simulate in (("changed", episode), ("clean", run)):
+            args = (seed,) if condition == "changed" else (seed, 2)
+            result, _ = simulate(*args, pick=policy, place=policy)
+            print(json.dumps([seed, name, condition, result["success"], result["failure"]]))
+```
+
+Run `python probe.py`. The reference run scored 0/8 in each condition for
+`nearest` and 8/8 in each for `joint`. Try a different retrieval rule.
+Can it recover seed 900, beat `nearest` on the changed layouts and keep
+all eight clean successes of `joint`?
+
+Add a third controller to the dictionary. Give each controller the same
+4,192 rows, the same observations, one fit and no extra training rollouts.
+Keep the simulator, control rate and scoring fixed. Reset any controller
+state between episodes. These are public development cases. If you tune
+on them, say which cases you used.
+
+Report successes out of eight for each condition and controller. List
+the seeds you recovered and any new failures, including clean runs.
+Reproductions and negative results are useful. In a [rollout report](https://github.com/SatoriYoukai/RoboHatchery/issues/new?template=reproduction.md)
+or pull request, include your public handle, what you changed, the commit,
+commands, versions and all 16 results per controller. Credit the original
+authors and link to the sources and licenses of reused code and data.
+Share only files you can distribute.
+
 ## Change one component
 
 Keep the other inputs fixed. The example uses ordinary Python functions,

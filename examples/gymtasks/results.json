@@ -1,0 +1,1949 @@
+{
+  "versions": {
+    "gymnasium-robotics": "1.4.3",
+    "gymnasium": "1.4.0",
+    "mujoco": "3.3.7",
+    "numpy": "2.2.6"
+  },
+  "seeds": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "records": {
+    "fetch-reach": {
+      "environment": "FetchReach-v4",
+      "horizon": 50,
+      "observation": {
+        "achieved_goal": [
+          3
+        ],
+        "desired_goal": [
+          3
+        ],
+        "observation": [
+          10
+        ]
+      },
+      "action": [
+        4
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.257637
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.274822
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.486582
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.376323
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.271013
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -48.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 4,
+            "final_success": false,
+            "final_goal_distance": 0.195687
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.322038
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.45597
+          }
+        ]
+      },
+      "feedback": {
+        "successes": 8,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -2.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 3,
+            "final_success": true,
+            "final_goal_distance": 0.000177
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -1.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 2,
+            "final_success": true,
+            "final_goal_distance": 0.000183
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -1.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 2,
+            "final_success": true,
+            "final_goal_distance": 0.000179
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -2.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 3,
+            "final_success": true,
+            "final_goal_distance": 0.000202
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -2.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 3,
+            "final_success": true,
+            "final_goal_distance": 0.000149
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -1.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 2,
+            "final_success": true,
+            "final_goal_distance": 0.000178
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": -3.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 4,
+            "final_success": true,
+            "final_goal_distance": 0.014111
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -2.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 3,
+            "final_success": true,
+            "final_goal_distance": 0.000237
+          }
+        ]
+      }
+    },
+    "fetch-push": {
+      "environment": "FetchPush-v4",
+      "horizon": 50,
+      "observation": {
+        "achieved_goal": [
+          3
+        ],
+        "desired_goal": [
+          3
+        ],
+        "observation": [
+          25
+        ]
+      },
+      "action": [
+        4
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 1,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.25448
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.094064
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.13471
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.144025
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.056318
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.239977
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 1,
+            "final_success": true,
+            "final_goal_distance": 0.02118
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.221817
+          }
+        ]
+      },
+      "feedback": {
+        "successes": 8,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -27.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 28,
+            "final_success": true,
+            "final_goal_distance": 0.019467
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -19.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 20,
+            "final_success": true,
+            "final_goal_distance": 0.012598
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -23.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 24,
+            "final_success": true,
+            "final_goal_distance": 0.001875
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -23.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 24,
+            "final_success": true,
+            "final_goal_distance": 0.007327
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -18.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 19,
+            "final_success": true,
+            "final_goal_distance": 0.003039
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -23.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 24,
+            "final_success": true,
+            "final_goal_distance": 0.012563
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 1,
+            "final_success": true,
+            "final_goal_distance": 0.011004
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -26.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 27,
+            "final_success": true,
+            "final_goal_distance": 0.006609
+          }
+        ]
+      }
+    },
+    "fetch-pick": {
+      "environment": "FetchPickAndPlace-v4",
+      "horizon": 50,
+      "observation": {
+        "achieved_goal": [
+          3
+        ],
+        "desired_goal": [
+          3
+        ],
+        "observation": [
+          25
+        ]
+      },
+      "action": [
+        4
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.25448
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.134628
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.13471
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.144025
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.056318
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.167487
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.368209
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.221817
+          }
+        ]
+      },
+      "feedback": {
+        "successes": 7,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -28.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 29,
+            "final_success": true,
+            "final_goal_distance": 0.006294
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -24.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 25,
+            "final_success": true,
+            "final_goal_distance": 0.004343
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -26.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 27,
+            "final_success": true,
+            "final_goal_distance": 0.0037
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -26.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 27,
+            "final_success": true,
+            "final_goal_distance": 0.003566
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -24.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 25,
+            "final_success": true,
+            "final_goal_distance": 0.002445
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -26.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 27,
+            "final_success": true,
+            "final_goal_distance": 0.004277
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.368228
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -28.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 29,
+            "final_success": true,
+            "final_goal_distance": 0.00433
+          }
+        ]
+      }
+    },
+    "fetch-slide": {
+      "environment": "FetchSlide-v4",
+      "horizon": 50,
+      "observation": {
+        "achieved_goal": [
+          3
+        ],
+        "desired_goal": [
+          3
+        ],
+        "observation": [
+          25
+        ]
+      },
+      "action": [
+        4
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.250927
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.652089
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.676824
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.41481
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.450079
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.596809
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.306536
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.471949
+          }
+        ]
+      },
+      "feedback": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -47.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 24,
+            "final_success": false,
+            "final_goal_distance": 0.547831
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.076237
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.155236
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.318342
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.330748
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 0.150216
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": -47.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 26,
+            "final_success": false,
+            "final_goal_distance": 0.587908
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -47.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": 31,
+            "final_success": false,
+            "final_goal_distance": 0.326126
+          }
+        ]
+      }
+    },
+    "shadow-reach": {
+      "environment": "HandReach-v3",
+      "horizon": 50,
+      "observation": {
+        "achieved_goal": [
+          15
+        ],
+        "desired_goal": [
+          15
+        ],
+        "observation": [
+          63
+        ]
+      },
+      "action": [
+        20
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 50,
+            "return": -50.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "shadow-block": {
+      "environment": "HandManipulateBlock_ContinuousTouchSensors-v1",
+      "horizon": 100,
+      "observation": {
+        "achieved_goal": [
+          7
+        ],
+        "desired_goal": [
+          7
+        ],
+        "observation": [
+          153
+        ]
+      },
+      "action": [
+        20
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "shadow-egg": {
+      "environment": "HandManipulateEgg-v1",
+      "horizon": 100,
+      "observation": {
+        "achieved_goal": [
+          7
+        ],
+        "desired_goal": [
+          7
+        ],
+        "observation": [
+          61
+        ]
+      },
+      "action": [
+        20
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "shadow-pen": {
+      "environment": "HandManipulatePen-v1",
+      "horizon": 100,
+      "observation": {
+        "achieved_goal": [
+          7
+        ],
+        "desired_goal": [
+          7
+        ],
+        "observation": [
+          61
+        ]
+      },
+      "action": [
+        20
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 100,
+            "return": -100.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "adroit-door": {
+      "environment": "AdroitHandDoor-v2",
+      "horizon": 200,
+      "observation": [
+        39
+      ],
+      "action": [
+        28
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 200,
+            "return": -56.296287,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 200,
+            "return": -56.441871,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 200,
+            "return": -55.589153,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 200,
+            "return": -57.54025,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 200,
+            "return": -57.208202,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 200,
+            "return": -55.724684,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 200,
+            "return": -56.216837,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 200,
+            "return": -55.992275,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "adroit-hammer": {
+      "environment": "AdroitHandHammer-v2",
+      "horizon": 200,
+      "observation": [
+        46
+      ],
+      "action": [
+        26
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 200,
+            "return": -280.833621,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 200,
+            "return": -276.111821,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 200,
+            "return": -281.225953,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 200,
+            "return": -277.591312,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 200,
+            "return": -280.909288,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 200,
+            "return": -281.350787,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 200,
+            "return": -266.265024,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 200,
+            "return": -268.420098,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "adroit-pen": {
+      "environment": "AdroitHandPen-v2",
+      "horizon": 200,
+      "observation": [
+        45
+      ],
+      "action": [
+        24
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 200,
+            "return": -173.038501,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 200,
+            "return": -756.374302,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 200,
+            "return": -822.77442,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 200,
+            "return": -703.758737,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 200,
+            "return": -887.970389,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 200,
+            "return": -664.150221,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 200,
+            "return": -1017.790821,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 200,
+            "return": -150.784011,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "adroit-relocate": {
+      "environment": "AdroitHandRelocate-v2",
+      "horizon": 200,
+      "observation": [
+        39
+      ],
+      "action": [
+        30
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 200,
+            "return": -15.576279,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 121,
+            "steps": 200,
+            "return": 2.225144,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 122,
+            "steps": 200,
+            "return": -6.381285,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 123,
+            "steps": 200,
+            "return": -5.907613,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 124,
+            "steps": 200,
+            "return": -6.177098,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 125,
+            "steps": 200,
+            "return": -6.098605,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 126,
+            "steps": 200,
+            "return": -8.830374,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          },
+          {
+            "seed": 127,
+            "steps": 200,
+            "return": -5.446746,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false
+          }
+        ]
+      }
+    },
+    "franka-kitchen": {
+      "environment": "FrankaKitchen-v1",
+      "horizon": 280,
+      "observation": {
+        "achieved_goal": {
+          "bottom burner": [
+            2
+          ],
+          "hinge cabinet": [
+            2
+          ],
+          "kettle": [
+            7
+          ],
+          "light switch": [
+            2
+          ],
+          "microwave": [
+            1
+          ],
+          "slide cabinet": [
+            1
+          ],
+          "top burner": [
+            2
+          ]
+        },
+        "desired_goal": {
+          "bottom burner": [
+            2
+          ],
+          "hinge cabinet": [
+            2
+          ],
+          "kettle": [
+            7
+          ],
+          "light switch": [
+            2
+          ],
+          "microwave": [
+            1
+          ],
+          "slide cabinet": [
+            1
+          ],
+          "top burner": [
+            2
+          ]
+        },
+        "observation": [
+          59
+        ]
+      },
+      "action": [
+        9
+      ],
+      "dtype": "float64",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          },
+          {
+            "seed": 121,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          },
+          {
+            "seed": 122,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          },
+          {
+            "seed": 123,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          },
+          {
+            "seed": 124,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          },
+          {
+            "seed": 125,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          },
+          {
+            "seed": 126,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          },
+          {
+            "seed": 127,
+            "steps": 280,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "completed": []
+          }
+        ]
+      }
+    },
+    "point-maze": {
+      "environment": "PointMaze_UMaze-v3",
+      "horizon": 300,
+      "observation": {
+        "achieved_goal": [
+          2
+        ],
+        "desired_goal": [
+          2
+        ],
+        "observation": [
+          4
+        ]
+      },
+      "action": [
+        2
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 3,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 300,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 2.961338
+          },
+          {
+            "seed": 121,
+            "steps": 300,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 2.52949
+          },
+          {
+            "seed": 122,
+            "steps": 161,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 161,
+            "final_success": true,
+            "final_goal_distance": 0.447344
+          },
+          {
+            "seed": 123,
+            "steps": 300,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 3.110801
+          },
+          {
+            "seed": 124,
+            "steps": 300,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 1.393064
+          },
+          {
+            "seed": 125,
+            "steps": 206,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 206,
+            "final_success": true,
+            "final_goal_distance": 0.42904
+          },
+          {
+            "seed": 126,
+            "steps": 300,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 2.113025
+          },
+          {
+            "seed": 127,
+            "steps": 133,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 133,
+            "final_success": true,
+            "final_goal_distance": 0.438329
+          }
+        ]
+      },
+      "feedback": {
+        "successes": 8,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 88,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 88,
+            "final_success": true,
+            "final_goal_distance": 0.448858
+          },
+          {
+            "seed": 121,
+            "steps": 155,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 155,
+            "final_success": true,
+            "final_goal_distance": 0.431978
+          },
+          {
+            "seed": 122,
+            "steps": 29,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 29,
+            "final_success": true,
+            "final_goal_distance": 0.435192
+          },
+          {
+            "seed": 123,
+            "steps": 178,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 178,
+            "final_success": true,
+            "final_goal_distance": 0.42598
+          },
+          {
+            "seed": 124,
+            "steps": 29,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 29,
+            "final_success": true,
+            "final_goal_distance": 0.449113
+          },
+          {
+            "seed": 125,
+            "steps": 74,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 74,
+            "final_success": true,
+            "final_goal_distance": 0.444971
+          },
+          {
+            "seed": 126,
+            "steps": 48,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 48,
+            "final_success": true,
+            "final_goal_distance": 0.432114
+          },
+          {
+            "seed": 127,
+            "steps": 94,
+            "return": 1.0,
+            "terminated": true,
+            "truncated": false,
+            "first_hit_step": 94,
+            "final_success": true,
+            "final_goal_distance": 0.445787
+          }
+        ]
+      }
+    },
+    "ant-maze": {
+      "environment": "AntMaze_UMaze-v5",
+      "horizon": 700,
+      "observation": {
+        "achieved_goal": [
+          2
+        ],
+        "desired_goal": [
+          2
+        ],
+        "observation": [
+          105
+        ]
+      },
+      "action": [
+        8
+      ],
+      "dtype": "float32",
+      "random": {
+        "successes": 0,
+        "episodes": [
+          {
+            "seed": 120,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 8.690291
+          },
+          {
+            "seed": 121,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 8.285963
+          },
+          {
+            "seed": 122,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 4.531765
+          },
+          {
+            "seed": 123,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 8.315665
+          },
+          {
+            "seed": 124,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 4.708972
+          },
+          {
+            "seed": 125,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 6.226196
+          },
+          {
+            "seed": 126,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 3.946277
+          },
+          {
+            "seed": 127,
+            "steps": 700,
+            "return": 0.0,
+            "terminated": false,
+            "truncated": true,
+            "first_hit_step": null,
+            "final_success": false,
+            "final_goal_distance": 9.038959
+          }
+        ]
+      }
+    }
+  }
+}

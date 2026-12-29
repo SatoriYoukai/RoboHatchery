@@ -1,0 +1,183 @@
+{
+  "defaults": {
+    "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/experience/__main__.py",
+    "maker": "RoboHatchery",
+    "version": "0.1.0",
+    "license": "MIT",
+    "license_url": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/LICENSE",
+    "status": "tested",
+    "verification": "evaluated",
+    "compatibility": [
+      "panda-to-fetch-xyz"
+    ],
+    "artifacts": [],
+    "evidence": "examples/experience/report.json"
+  },
+  "resources": [
+    {
+      "id": "pybullet-physics",
+      "kind": "simulator",
+      "engine": true,
+      "compatibility": ["pybullet-3"],
+      "title": "PyBullet 3.2.7",
+      "title_zh": "PyBullet 3.2.7 物理引擎",
+      "summary": "CPU physics for Panda exploration. Tested on Linux x86-64 with Python 3.10. The license refers to the engine. Asset terms vary.",
+      "summary_zh": "用于 Panda 随机探索的物理引擎。在 Linux x86-64、Python 3.10 上实测。许可指引擎本身，素材条款另查。",
+      "tags": [
+        "pybullet",
+        "physics",
+        "cpu"
+      ],
+      "requires": [],
+      "pins": {},
+      "commands": [
+        "python -m examples.experience collect --assets runs/new-panda"
+      ],
+      "maker": "Bullet Physics",
+      "version": "3.2.7",
+      "source": "https://pypi.org/project/pybullet/3.2.7/",
+      "license": "Zlib",
+      "license_url": "https://github.com/bulletphysics/bullet3/blob/master/LICENSE.txt",
+      "verification": "stepped",
+      "evidence": "examples/experience/collection.json"
+    },
+    {
+      "id": "panda-reach",
+      "kind": "task",
+      "title": "Panda · Reach in PyBullet",
+      "title_zh": "Panda · 在 PyBullet 中移动末端",
+      "summary": "PandaReach-v3 supplied random exploration trajectories. The experience recipe converts XYZ steps into examples for Fetch. Use a separate Panda environment to collect new data.",
+      "summary_zh": "PandaReach-v3 提供随机探索轨迹。迁移配方从三维位移中提取 Fetch 可用的经验。重新采集需要独立的 Panda 环境。",
+      "tags": [
+        "panda",
+        "reach",
+        "pybullet"
+      ],
+      "requires": [
+        "pybullet-physics"
+      ],
+      "pins": {
+        "pybullet-physics": "3.2.7"
+      },
+      "commands": [
+        "python -m examples.experience collect --assets runs/new-panda"
+      ],
+      "maker": "Quentin Gallouédec",
+      "source": "https://github.com/qgallouedec/panda-gym/blob/14d944120037a5bb637e629965f88bb9e13dba3b/panda_gym/envs/tasks/reach.py",
+      "license_url": "https://github.com/qgallouedec/panda-gym/blob/14d944120037a5bb637e629965f88bb9e13dba3b/LICENSE",
+      "version": "3.0.7",
+      "verification": "stepped",
+      "evidence": "examples/experience/collection.json"
+    },
+    {
+      "id": "panda-exploration",
+      "kind": "dataset",
+      "title": "Panda · 355 random movements",
+      "title_zh": "Panda · 355 条随机动作记录",
+      "summary": "Before and after positions in metres paired with XYZ actions from 16 simulated Panda episodes. Includes incomplete reaches. No target robot data.",
+      "summary_zh": "16 个仿真场景中每步的三维指令与执行前后的位置，单位为米。保留未到达目标的动作，不含 Fetch 数据。",
+      "tags": [
+        "panda",
+        "exploration",
+        "npz"
+      ],
+      "requires": [
+        "panda-reach"
+      ],
+      "pins": {
+        "panda-reach": "3.0.7"
+      },
+      "commands": [
+        "python -m catalog fetch panda-exploration --out runs/panda"
+      ],
+      "artifacts": [
+        {
+          "path": "catalog/assets/experience/panda-steps.npz",
+          "bytes": 12918,
+          "sha256": "e46a7941b1c127c0f4a04869a645303e51ff166e92dd0f0dc7b664262809f3a3"
+        }
+      ],
+      "evidence": "examples/experience/collection.json",
+      "verification": "loaded"
+    },
+    {
+      "id": "reach-inverse",
+      "kind": "architecture",
+      "title": "XYZ inverse map",
+      "title_zh": "三维位移逆映射",
+      "summary": "Fit commands from measured displacement with nine least-squares coefficients. A hand-written loop feeds back the remaining goal error.",
+      "summary_zh": "用最小二乘从实际位移反推控制指令，共九个系数。手写反馈环节提供当前目标误差。",
+      "tags": [
+        "linear",
+        "reach",
+        "cpu"
+      ],
+      "requires": [
+        "panda-exploration"
+      ],
+      "pins": {
+        "panda-exploration": "0.1.0"
+      },
+      "commands": [
+        "python -m catalog fetch panda-exploration --out runs/panda",
+        "python -m examples.experience fit --assets runs/panda"
+      ]
+    },
+    {
+      "id": "panda-inverse-weights",
+      "kind": "weights",
+      "title": "Panda · Inverse map weights",
+      "title_zh": "Panda · 逆映射权重",
+      "summary": "Three-by-three matrix fitted on Panda only. Evaluating it on Fetch requires an adapter for the fourth action channel.",
+      "summary_zh": "仅由 Panda 经验拟合的 3×3 矩阵。迁移到 Fetch 时由适配代码补上第四个动作分量。",
+      "tags": [
+        "panda",
+        "reach",
+        "npz"
+      ],
+      "requires": [
+        "reach-inverse"
+      ],
+      "pins": {
+        "reach-inverse": "0.1.0"
+      },
+      "commands": [
+        "python -m catalog fetch panda-inverse-weights --out runs/pretrained"
+      ],
+      "artifacts": [
+        {
+          "path": "catalog/assets/experience/panda-inverse.npz",
+          "bytes": 286,
+          "sha256": "f08b2c502828fa2f2d928d5c7e0641ce28e01a857057c0ee6be515e5768fc3be"
+        }
+      ]
+    },
+    {
+      "id": "panda-to-fetch",
+      "kind": "recipe",
+      "title": "Panda to Fetch · Cross-simulator reach",
+      "title_zh": "从 Panda 到 Fetch · 跨仿真器到点",
+      "summary": "Fit on PyBullet exploration, test in MuJoCo. On 32 Fetch goals the frozen map and hand-coded control both reached 32. Shuffling action pairs reached zero at the final step. Run with the gymtasks extra.",
+      "summary_zh": "用 PyBullet 随机探索数据拟合控制器，在 MuJoCo 里评测。迁移策略和手写规则均通过 32/32，打乱配对后最终通过 0/32。复测只需 gymtasks 扩展。",
+      "tags": [
+        "transfer",
+        "pybullet",
+        "mujoco",
+        "panda",
+        "fetch"
+      ],
+      "requires": [
+        "panda-inverse-weights",
+        "fetch-reach"
+      ],
+      "pins": {
+        "panda-inverse-weights": "0.1.0",
+        "fetch-reach": "1.4.3"
+      },
+      "commands": [
+        "python -m examples.experience evaluate --out runs/transfer"
+      ],
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/experience/README.md"
+    }
+  ]
+}

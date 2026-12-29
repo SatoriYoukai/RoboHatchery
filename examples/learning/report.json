@@ -1,0 +1,2845 @@
+{
+  "records": {
+    "policy-act-aloha-sim-insertion-human": {
+      "repo": "lerobot/act_aloha_sim_insertion_human",
+      "card_sha256": "ac512275a643bcdabb6980a45de8532ffca4b571b081c78a7a1edc5ea56870cc",
+      "schema_sha256": "e4433428c1422c5a52049ade233d7d5e179545e6f0dfa7c381de88a047bf3e69",
+      "architecture": "act",
+      "inputs": {
+        "observation.images.top": [
+          3,
+          480,
+          640
+        ],
+        "observation.state": [
+          14
+        ]
+      },
+      "action": [
+        14
+      ],
+      "declared_datasets": [
+        "lerobot/aloha_sim_insertion_human"
+      ],
+      "header_sha256": "4e61727e3f41dc03690aab4a041fc372e2b83ee8781c036391d697465da21ed6",
+      "tensors": 234,
+      "tensor_elements": 51685006
+    },
+    "policy-act-aloha-sim-transfer-cube-human": {
+      "repo": "lerobot/act_aloha_sim_transfer_cube_human",
+      "card_sha256": "4a777f57b0ed54f31f42168dd0715cb6ed2c10af2f3f1b83e098378c16d7f03e",
+      "schema_sha256": "e4433428c1422c5a52049ade233d7d5e179545e6f0dfa7c381de88a047bf3e69",
+      "architecture": "act",
+      "inputs": {
+        "observation.images.top": [
+          3,
+          480,
+          640
+        ],
+        "observation.state": [
+          14
+        ]
+      },
+      "action": [
+        14
+      ],
+      "declared_datasets": [
+        "lerobot/aloha_sim_transfer_cube_human"
+      ],
+      "header_sha256": "4e61727e3f41dc03690aab4a041fc372e2b83ee8781c036391d697465da21ed6",
+      "tensors": 234,
+      "tensor_elements": 51685006
+    },
+    "demos-aloha-mobile-cabinet": {
+      "repo": "lerobot/aloha_mobile_cabinet",
+      "card_sha256": "e10aecfc8b0ca9c62a3879b8e8e35d7b5b81ecabca0352bdf27a6e38ff6e788e",
+      "schema_sha256": "871e09f17cd510dfc71c1d7324ae2d693d6f5e8733a6e80912aeac9a95a483f3",
+      "format": "v3.0",
+      "episodes": 85,
+      "frames": 127500,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ]
+    },
+    "demos-aloha-mobile-chair": {
+      "repo": "lerobot/aloha_mobile_chair",
+      "card_sha256": "66f06c4f34b479c19174c8e4eaaaab183fd4b0cd8600934b37d1dd4db1c066bd",
+      "schema_sha256": "031398f7272339a80f4a043fc377b10f6b7b21cf412a6c1dc34fbf18fa770f52",
+      "format": "v3.0",
+      "episodes": 55,
+      "frames": 110000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ]
+    },
+    "demos-aloha-mobile-elevator": {
+      "repo": "lerobot/aloha_mobile_elevator",
+      "card_sha256": "708301e08c2d1cf3f73bf966b6e9bccb242e046f9fa04183b206360c8c3704e2",
+      "schema_sha256": "967bae8cc172addca461bbd516d828a85f43067ca8a6e5ca3ec31e82e58e4874",
+      "format": "v3.0",
+      "episodes": 20,
+      "frames": 45000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 45000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 20,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-mobile-shrimp": {
+      "repo": "lerobot/aloha_mobile_shrimp",
+      "card_sha256": "aeaae883663921a4528741ae229bacd41f4bc10b88b8caead2d93ef4d6981790",
+      "schema_sha256": "295df6e97d78c855c1aa68178ff950120edacbeba7d8c93474fc74ecabf04baa",
+      "format": "v3.0",
+      "episodes": 18,
+      "frames": 67500,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ]
+    },
+    "demos-aloha-mobile-wash-pan": {
+      "repo": "lerobot/aloha_mobile_wash_pan",
+      "card_sha256": "13cdf50823aabe8d9e19264337682dd0910e4cdc4734afc3594e97a8267e96f1",
+      "schema_sha256": "eea51e0a0fa0f67d9da1acd531344a91c9a44381cf93ba832bf632db2f856266",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 55000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 55000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-mobile-wipe-wine": {
+      "repo": "lerobot/aloha_mobile_wipe_wine",
+      "card_sha256": "7d860b756ec51fc0d3b764c9b399eb4e3d3510e2a555dd275f4895409c115efe",
+      "schema_sha256": "bc1eef2d4349173ea921a375b0a0b76d7d290d8cb76121f72b29a499b2cbcf31",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 65000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 65000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-sim-insertion-human": {
+      "repo": "lerobot/aloha_sim_insertion_human",
+      "card_sha256": "f004390502a361d7c0b0f1159d4450b4f609733954598085ec793eab558eefc0",
+      "schema_sha256": "e4b2acb5cca409211b4b3b92c5abdadd833e459dcfa3d1bbdfa682fc09d99265",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 25000,
+      "fps": 50,
+      "shards": 4,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 7500,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 15,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-sim-insertion-scripted": {
+      "repo": "lerobot/aloha_sim_insertion_scripted",
+      "card_sha256": "f02f2ae38c9b2bbfa181e2df133fb4500dac87a90d75346d7cbce7d5affccd9e",
+      "schema_sha256": "3fbcb7c176bed7cb429bc739d9d7451d1611551e7cb714e19b61a6453feedd85",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 20000,
+      "fps": 50,
+      "shards": 3,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 7200,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 18,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-sim-transfer-cube-human": {
+      "repo": "lerobot/aloha_sim_transfer_cube_human",
+      "card_sha256": "f02f2ae38c9b2bbfa181e2df133fb4500dac87a90d75346d7cbce7d5affccd9e",
+      "schema_sha256": "3fbcb7c176bed7cb429bc739d9d7451d1611551e7cb714e19b61a6453feedd85",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 20000,
+      "fps": 50,
+      "shards": 3,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 9200,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 23,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-sim-transfer-cube-scripted": {
+      "repo": "lerobot/aloha_sim_transfer_cube_scripted",
+      "card_sha256": "ad6cc40616baf590d095830cf0351d92dd5c8b9c7879e743a55588df19e577ff",
+      "schema_sha256": "18de12c3529c1d6dcde6fe191891a5c34e4bc8168a22a7bb007c05e4014b6ea7",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 20000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 20000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-battery": {
+      "repo": "lerobot/aloha_static_battery",
+      "card_sha256": "601ce8d5f3ef4a6e13517bbde920bc2b9d5e106d72ca6c1e46ea14c15f5b9128",
+      "schema_sha256": "7731c3266c8167657303e6d25e824b5a20076ddc800c2f7d9a4eb8704a142a42",
+      "format": "v3.0",
+      "episodes": 49,
+      "frames": 29400,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 29400,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 49,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-candy": {
+      "repo": "lerobot/aloha_static_candy",
+      "card_sha256": "83e6eacf79cd9ed5d593557682163f33bcc23893ddda3703fbd3b3f7863e229c",
+      "schema_sha256": "38298d48c35faa24571f76548b95ebbc83da5ffa5732d504d75feb854a75e242",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 35000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 35000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-coffee": {
+      "repo": "lerobot/aloha_static_coffee",
+      "card_sha256": "da783ef780c38b7a85c85db2a03dad304adfcd1de48b69b0618cf1eeab4024c8",
+      "schema_sha256": "b01266672ae75793cfc0ad4d769ae8601a194ec009b0cac4b443df70b517757e",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 55000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 55000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-cups-open": {
+      "repo": "lerobot/aloha_static_cups_open",
+      "card_sha256": "867fc9e411134bd23c9b4f5ebab563f8b0b7ee9050f4d0f4a80ccc9a11fc974d",
+      "schema_sha256": "be87ae6b467494da61ccc14a10118e7918237a8b4b88c5451ada29c7d4062263",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 20000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 20000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-fork-pick-up": {
+      "repo": "lerobot/aloha_static_fork_pick_up",
+      "card_sha256": "45ed084e133066a50bd8f1fd3a0aeb19a9e4705a9be531f83134246677cfa143",
+      "schema_sha256": "7490ad0906115580608e34c0b60e0e948a6b1d9f93312c3ab1aade417111d713",
+      "format": "v3.0",
+      "episodes": 100,
+      "frames": 60000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 60000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 100,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-pingpong-test": {
+      "repo": "lerobot/aloha_static_pingpong_test",
+      "card_sha256": "3cc9b93d0beb13cf7a5c415f1c88f586866d0569c2b6754f5554bf1cc8eb3d7c",
+      "schema_sha256": "13be04c8ea6cfcd8dfc81e5b676c5347d0d026ee7336f4c7d4ec5d1496e104ea",
+      "format": "v3.0",
+      "episodes": 10,
+      "frames": 6000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 6000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 10,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-pro-pencil": {
+      "repo": "lerobot/aloha_static_pro_pencil",
+      "card_sha256": "0b87bedda4f17d501dde9a6b3c061fedc3e409e66913a8d4351cecd9935dd05a",
+      "schema_sha256": "c39c4f5850b72436ce37e4b154d2616e8a2bf135dccc710f0ce122231e753b23",
+      "format": "v3.0",
+      "episodes": 25,
+      "frames": 8750,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 8750,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 25,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-screw-driver": {
+      "repo": "lerobot/aloha_static_screw_driver",
+      "card_sha256": "c903c81488fbf841bae370619523c1363ef4e27ecbc9328313b2f6a41965994a",
+      "schema_sha256": "86233932f5ee1015a2dfd14b457eb66fb172b2d894c7d7838c609fcbc6f6534f",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 20000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 20000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-tape": {
+      "repo": "lerobot/aloha_static_tape",
+      "card_sha256": "f7c4f36a8de4acad003359814c00c80ef4ad2bc91b9451ae5b26f0461d1c6acd",
+      "schema_sha256": "894bf85fce63b0b97daa98de46e1be0d0d5b9324b33ba4eab1c5425bac308f02",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 35000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 35000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-thread-velcro": {
+      "repo": "lerobot/aloha_static_thread_velcro",
+      "card_sha256": "60ec909108ce5bff9658ea316c371d1df7a46d5ddf9b7ab6003ad60d47767708",
+      "schema_sha256": "6bc32b40e59a6e10df7d45258be8791baad636d9fe318fe340a15cfe9e1da4e2",
+      "format": "v3.0",
+      "episodes": 49,
+      "frames": 34300,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 34300,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 49,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-towel": {
+      "repo": "lerobot/aloha_static_towel",
+      "card_sha256": "fe1b00ab0442b33cae3edbec30f0fb46a2d2d215e95d3ac8a36106d4e117de7c",
+      "schema_sha256": "15b1b4354007f673ae200b9013940d11469661140cdd69a804bf67e94455d5ea",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 25000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 25000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-vinh-cup": {
+      "repo": "lerobot/aloha_static_vinh_cup",
+      "card_sha256": "216322c759ff79907cc663270e10b0bfc5f5c91f19c356e3aaa9ff8af49d4be1",
+      "schema_sha256": "3fefd04b01699b2c8fc10ebd1cc6be6a2c62c71d7afd2e1f50d5aeefbdc8bc76",
+      "format": "v3.0",
+      "episodes": 101,
+      "frames": 45500,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 45500,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 101,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-vinh-cup-left": {
+      "repo": "lerobot/aloha_static_vinh_cup_left",
+      "card_sha256": "eea0aaf1db002a3292d310f819df3736b8a397bb7a6aeb7a4a4f559d1550a9ca",
+      "schema_sha256": "c50b672ec5cf46d675203e01c4ab078c38181d53519a001c1f6aa150263d6ca6",
+      "format": "v3.0",
+      "episodes": 100,
+      "frames": 50000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 50000,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 100,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-aloha-static-ziploc-slide": {
+      "repo": "lerobot/aloha_static_ziploc_slide",
+      "card_sha256": "c5489c1d6ab59221d01e4705cd6fafec09ce222633a60f9660252b4a7ee2c3d9",
+      "schema_sha256": "789762efbf1037ff6c17a4af5bed76b7ebef1591794f75bd193915c4e540b1a3",
+      "format": "v3.0",
+      "episodes": 56,
+      "frames": 16800,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        14
+      ],
+      "action": [
+        14
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 16800,
+        "widths": {
+          "observation.state": 14,
+          "action": 14
+        },
+        "distinct_episodes": 56,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-asu-table-top": {
+      "repo": "lerobot/asu_table_top",
+      "card_sha256": "c8c34c5977190da50f4287033482ca296c11d684f29a46f53aae092722038820",
+      "schema_sha256": "4777d829d72a8dc6f7c173e09857266b52f805ba3d3ea5404f74b4b213eb0c46",
+      "format": "v3.0",
+      "episodes": 110,
+      "frames": 26113,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        7
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 26113,
+        "widths": {
+          "observation.state": 7,
+          "action": 7
+        },
+        "distinct_episodes": 110,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-austin-buds-dataset": {
+      "repo": "lerobot/austin_buds_dataset",
+      "card_sha256": "addbc89ba879ebb5b5d035e2eb2c88bf0f008ee129591977f48011fcacd6531c",
+      "schema_sha256": "a6e717887b286278441a2cd8bf26ad1ab1df972957a1d5f0485065ae8aba79f1",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 34112,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        24
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-austin-sailor-dataset": {
+      "repo": "lerobot/austin_sailor_dataset",
+      "card_sha256": "91715f14d49cbf06ba47bf2c150b7849e1c1487e0045f8dd8110d590e20fac4e",
+      "schema_sha256": "ca4a0e8af862a5f374a47860df4412980fe6ba7c971addd6e55fc67a6ef9149c",
+      "format": "v3.0",
+      "episodes": 240,
+      "frames": 353094,
+      "fps": 20,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-austin-sirius-dataset": {
+      "repo": "lerobot/austin_sirius_dataset",
+      "card_sha256": "30d631c162f027956531fee56b6bd6d71eb05b5d9bb5c77cdaacf87267646435",
+      "schema_sha256": "b3b5656e25918ba56239db9dafccc4978e7b64f540be18e61e023910d7784205",
+      "format": "v3.0",
+      "episodes": 559,
+      "frames": 279939,
+      "fps": 20,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-berkeley-autolab-ur5": {
+      "repo": "lerobot/berkeley_autolab_ur5",
+      "card_sha256": "24b57f8aca0fa9f946ecab5d35de38414cd15719fa9b954c63fde5587a5660e2",
+      "schema_sha256": "4df0741c5bd3800bb54cd1bcad634e0bc0a0618031a9c6609c032a011475fb3f",
+      "format": "v3.0",
+      "episodes": 1000,
+      "frames": 97939,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-berkeley-cable-routing": {
+      "repo": "lerobot/berkeley_cable_routing",
+      "card_sha256": "5e7c238aba09654b57af7300cca85570c4cb21f161684023671321913a207f8e",
+      "schema_sha256": "91a39848b034a01a26baabb40641bdd32fe95c4238155ae8ee38d9c62f2519ba",
+      "format": "v3.0",
+      "episodes": 1647,
+      "frames": 42328,
+      "fps": 10,
+      "shards": 1001,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-berkeley-fanuc-manipulation": {
+      "repo": "lerobot/berkeley_fanuc_manipulation",
+      "card_sha256": "2764cf7459ab93f837619bef2916fc47f2ddc5cd60de7d61ed6b372c1c42f28e",
+      "schema_sha256": "4eeb675ebd69d6cdc404a5c11085bd27d758dfe9ff06cb03aac968930acbfa1b",
+      "format": "v3.0",
+      "episodes": 415,
+      "frames": 62613,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-berkeley-gnm-cory-hall": {
+      "repo": "lerobot/berkeley_gnm_cory_hall",
+      "card_sha256": "2bb786fd85feec6ccee91d727dcc548e65c004ae38ce1d19e51a091bc18b5009",
+      "schema_sha256": "3679c65c410f0f4f479800655796609eef26f0d6d748ec2e5b9a31b0b9484178",
+      "format": "v3.0",
+      "episodes": 7331,
+      "frames": 156012,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        9
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-berkeley-gnm-recon": {
+      "repo": "lerobot/berkeley_gnm_recon",
+      "card_sha256": "3faf23b9ee70ec3729e4d3d51b08de5dd95042b01d0c799d8ba00faa03614e56",
+      "schema_sha256": "e4376c2eaedb582342dee03c47ce88775d368ba86393d92a0d7ac432f27af2ae",
+      "format": "v3.0",
+      "episodes": 11834,
+      "frames": 610907,
+      "fps": 3,
+      "shards": 1001,
+      "state": [
+        9
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-berkeley-gnm-sac-son": {
+      "repo": "lerobot/berkeley_gnm_sac_son",
+      "card_sha256": "2464148b306ebe9b1c1597e7c09a283d5ab3e86bc9a6313b91db2d17b7ff8416",
+      "schema_sha256": "cd3fa2f115ee3b16953f5b8a1a8e5d191af9a315fe20853555768be81ad921e7",
+      "format": "v3.0",
+      "episodes": 2955,
+      "frames": 241059,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-berkeley-mvp": {
+      "repo": "lerobot/berkeley_mvp",
+      "card_sha256": "145d4b67d6225a84b3ebc3d368f5e87f5de6e372cef7964309577fa962e1709d",
+      "schema_sha256": "5dcec2d47894c0b5cc75e2b774acf95a331b92b212e8d0c3ad772f01e3f8ef0e",
+      "format": "v3.0",
+      "episodes": 480,
+      "frames": 45308,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        15
+      ],
+      "action": [
+        8
+      ]
+    },
+    "demos-berkeley-rpt": {
+      "repo": "lerobot/berkeley_rpt",
+      "card_sha256": "a50c72cc8691b036bf92eff9dab5a64e6c4417979244935f0dd8a6c84a8250eb",
+      "schema_sha256": "4a99e1634b07e65cd805184c90940d118f8c82780cd29a71ecd150c1db97104a",
+      "format": "v3.0",
+      "episodes": 908,
+      "frames": 392578,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        8
+      ]
+    },
+    "demos-cmu-franka-exploration-dataset": {
+      "repo": "lerobot/cmu_franka_exploration_dataset",
+      "card_sha256": "91d9c1a204f7dc38c3509b679b52ae0dbc4582cd0b71b87f70a49aace838c978",
+      "schema_sha256": "768ba5723abf011d9ff3f47db2739ffc9dca509ebb7025706b19a755d2be9364",
+      "format": "v3.0",
+      "episodes": 199,
+      "frames": 1990,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-cmu-play-fusion": {
+      "repo": "lerobot/cmu_play_fusion",
+      "card_sha256": "015c8404291013674cd5e59e480415606c9e1ba8ca070c23d4870ce3e7ce251b",
+      "schema_sha256": "791fe3e8135e9f31ffe2430e92730eb532d4a5eeb3568efd60ce81405904cf7e",
+      "format": "v3.0",
+      "episodes": 576,
+      "frames": 235922,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-cmu-stretch": {
+      "repo": "lerobot/cmu_stretch",
+      "card_sha256": "cb0a9f3d5726f2f08e63e3a02052dfb09b3bdb8df76f8f968b4d29cd6a1f6c65",
+      "schema_sha256": "01370e7fa38378159fd98907b8a226c5e09458dc7df082f9e18ec125a7d5c2b8",
+      "format": "v3.0",
+      "episodes": 135,
+      "frames": 25016,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        4
+      ],
+      "action": [
+        8
+      ]
+    },
+    "demos-columbia-cairlab-pusht-real": {
+      "repo": "lerobot/columbia_cairlab_pusht_real",
+      "card_sha256": "1f9e3d52384dcd6bd55e30f84faf4258256775d9b30a3f3a767203d13f00f66d",
+      "schema_sha256": "cf5f9e11f1cf60de22fe9e01aa96e6a6cac915c3de649bf3db75e7a523f810ad",
+      "format": "v3.0",
+      "episodes": 136,
+      "frames": 27808,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-conq-hose-manipulation": {
+      "repo": "lerobot/conq_hose_manipulation",
+      "card_sha256": "4030ca6cf268cb7b30a4958a9297ee696a269c12f15601f62c9f927f078578f8",
+      "schema_sha256": "5e781b97b806ce9d242ba332cc44eef8d44a9c56c82ae2fe97ba8f85edbfedee",
+      "format": "v3.0",
+      "episodes": 139,
+      "frames": 8277,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        68
+      ],
+      "action": [
+        7
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 8277,
+        "widths": {
+          "observation.state": 68,
+          "action": 7
+        },
+        "distinct_episodes": 139,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "policy-diffusion-pusht": {
+      "repo": "lerobot/diffusion_pusht",
+      "card_sha256": "3187bc2677a438100560f7c54b02cc0df154af2c9cdd940895cb84e21266c9e8",
+      "schema_sha256": "e6f65a1855a6b9342312f82c0d6727a68c1e7e474511c570c00007b0268c57ba",
+      "architecture": "diffusion",
+      "inputs": {
+        "observation.image": [
+          3,
+          96,
+          96
+        ],
+        "observation.state": [
+          2
+        ]
+      },
+      "action": [
+        2
+      ],
+      "declared_datasets": [
+        "lerobot/pusht"
+      ],
+      "header_sha256": "9d5f40af4e4777d22353da2fa851e60b3ebb6d616a504601d9396f574ece9a2b",
+      "tensors": 213,
+      "tensor_elements": 262709044
+    },
+    "policy-diffusion-pusht-keypoints": {
+      "repo": "lerobot/diffusion_pusht_keypoints",
+      "card_sha256": "91b715a1def86b1da2ae01fedee05291d9c8328692223f2e446dad6534ab4d41",
+      "schema_sha256": "0958ab1133cd5da9c7653364363999b4596c7efde32e85e57093f1b0534c5aa8",
+      "architecture": "diffusion",
+      "inputs": {
+        "observation.environment_state": [
+          16
+        ],
+        "observation.state": [
+          2
+        ]
+      },
+      "action": [
+        2
+      ],
+      "declared_datasets": [
+        "lerobot/pusht_keypoints"
+      ],
+      "header_sha256": "7021a8a048c6085da202a8239151ca2e5dbc16f014bbed0d83bf3077c8e6aa01",
+      "tensors": 148,
+      "tensor_elements": 248759426
+    },
+    "demos-dlr-edan-shared-control": {
+      "repo": "lerobot/dlr_edan_shared_control",
+      "card_sha256": "b6d9bad0d5ad6828c377e006e3eb557f9436303593e1052c1ae2b5f9fc392e5e",
+      "schema_sha256": "d1c5e7c110aff780960b713c81844dca350170f70c5c11b6dfec4ba243758098",
+      "format": "v3.0",
+      "episodes": 104,
+      "frames": 8928,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-dlr-sara-grid-clamp": {
+      "repo": "lerobot/dlr_sara_grid_clamp",
+      "card_sha256": "b7acf5e7287a73a462ea7e30afe4fea1faa1d338a1dba2aa59e285aab3701eaa",
+      "schema_sha256": "c6426cf0c27f01af2e2fa309299e338b0dd814e01b8037a1cdddc13f8aabcab1",
+      "format": "v3.0",
+      "episodes": 107,
+      "frames": 7622,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        12
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-dlr-sara-pour": {
+      "repo": "lerobot/dlr_sara_pour",
+      "card_sha256": "bb334f201cfa63687db5a873586a4f401a08b35a71bf870971244c40120b6f04",
+      "schema_sha256": "19006af0ac87f3c14cba3b2c980d8182cdd9387a4a4c41c7063d7c09d5b4848d",
+      "format": "v3.0",
+      "episodes": 100,
+      "frames": 12971,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-example-hil-serl-dataset": {
+      "repo": "lerobot/example_hil_serl_dataset",
+      "card_sha256": "ef9737dc6f598aed4efa9c26470b7b0a69319d2cd4f8db7ae9c3be62dedddd97",
+      "schema_sha256": "092ef8bdc010e0f90fe92afcbb0ebaed3a9efc2e06650f03a2f84e0d347117d1",
+      "format": "v3.0",
+      "episodes": 15,
+      "frames": 608,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        18
+      ],
+      "action": [
+        4
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 608,
+        "widths": {
+          "observation.state": 18,
+          "action": 4
+        },
+        "distinct_episodes": 15,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "policy-fastwam-base": {
+      "repo": "lerobot/fastwam_base",
+      "card_sha256": "fa211239a9fbed2f665f5bcf5765384aceb290f8d6927a7e76147e4daa217a54",
+      "schema_sha256": "75806588efd8b7f5547809cfc47c175e2d8e817330158beed4e1db820126bf2c",
+      "architecture": "fastwam",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          224,
+          224
+        ],
+        "observation.images.image2": [
+          3,
+          224,
+          224
+        ],
+        "observation.state": [
+          8
+        ]
+      },
+      "action": [
+        7
+      ],
+      "declared_datasets": [],
+      "header_sha256": "6a47a9ff83143acc6de9014f52dd331fea2676807f11cada8f3186b2588bfef9",
+      "tensors": 1645,
+      "tensor_elements": 6020658368
+    },
+    "demos-fmb": {
+      "repo": "lerobot/fmb",
+      "card_sha256": "aa4da0a1c5882665dfedecfee6ab8d3296a9f520c3f0c9daaa5bbff520821785",
+      "schema_sha256": "f631495eac8fcd0dad09c39c1be3cc49c3360b2042c3e59347098547b8ac4d59",
+      "format": "v3.0",
+      "episodes": 1804,
+      "frames": 338188,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-high-quality-folding": {
+      "repo": "lerobot/high_quality_folding",
+      "card_sha256": "48759cbf44d0ea5534bb2719a57f6ae8cca5ed81ce933304fd6daec6e63534ca",
+      "schema_sha256": "3c25448c61e7660fcb0367081007dd7f02e02f5c2600db1da57739758385f85b",
+      "format": "v3.0",
+      "episodes": 1200,
+      "frames": 3254196,
+      "fps": 30,
+      "shards": 4,
+      "state": [
+        16
+      ],
+      "action": [
+        16
+      ]
+    },
+    "demos-iamlab-cmu-pickup-insert": {
+      "repo": "lerobot/iamlab_cmu_pickup_insert",
+      "card_sha256": "0afe8c36ff5e3ff5d3257c369ddf663f5a520a04f67b37bfdd98420f4a157a7e",
+      "schema_sha256": "03c959ecd20268d7a285f22dbcfa3454a8863b2addea29cf4a3b1ffecb3e2833",
+      "format": "v3.0",
+      "episodes": 631,
+      "frames": 146241,
+      "fps": 20,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-imperialcollege-sawyer-wrist-cam": {
+      "repo": "lerobot/imperialcollege_sawyer_wrist_cam",
+      "card_sha256": "64724e6b66a25b87d8e1526a602b348daaaf618b1a07786fa5b5da9df32062c3",
+      "schema_sha256": "afea894ddc0742f1aa9d1edaad9fb4870def0208e949d8e4f63a09851116e1e1",
+      "format": "v3.0",
+      "episodes": 170,
+      "frames": 7148,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        1
+      ],
+      "action": [
+        8
+      ]
+    },
+    "demos-jaco-play": {
+      "repo": "lerobot/jaco_play",
+      "card_sha256": "320ce6e05ea213e021869d50df73d80c5fbecbc61692a90b1fac51cddfe1ef6e",
+      "schema_sha256": "7fac6213610f99ea549b149c39ab8d0cd7aad62b44a9cb9a012d12678ec321a4",
+      "format": "v3.0",
+      "episodes": 1085,
+      "frames": 77965,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-kaist-nonprehensile": {
+      "repo": "lerobot/kaist_nonprehensile",
+      "card_sha256": "ff5587f8649470adeafbe2169d616fe4f27bf38d4c0069fbcbc265b3165a48d5",
+      "schema_sha256": "e8243bdc070d403c6e97b3103930b6697befebcc05d1fa89fd15fca417af08d8",
+      "format": "v3.0",
+      "episodes": 201,
+      "frames": 32429,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-koch-pick-place-1-lego": {
+      "repo": "lerobot/koch_pick_place_1_lego",
+      "card_sha256": "4cd1051b209189c8db6fb8a409197da13f8ad6ec8a097b3a11e5baaed3b4cf51",
+      "schema_sha256": "43f10a8cc5b3e77d2320e5b331a92aba64248230b6009610315d664cab66aabf",
+      "format": "v3.0",
+      "episodes": 102,
+      "frames": 39693,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 39693,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 102,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-koch-pick-place-1-lego-raph": {
+      "repo": "lerobot/koch_pick_place_1_lego_raph",
+      "card_sha256": "79b1431edf85afe2175a9c4356d97839802a6a9001f7ff977fe6cc7ba1262274",
+      "schema_sha256": "de48967fc20b9fdf0a26c650ac411175050f0b715cac65d009d69431434babe6",
+      "format": "v3.0",
+      "episodes": 100,
+      "frames": 32951,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 32951,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 100,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-koch-pick-place-5-lego": {
+      "repo": "lerobot/koch_pick_place_5_lego",
+      "card_sha256": "669af52b33812bfcdc7a8a95e2ca325a34edbe0cf859ce0d7de54a6e6feecaef",
+      "schema_sha256": "4f70d5f3dd9197b10fcb79a20c7447a00635a1e149e99012ea0dfa7bc9192f05",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 37972,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 37972,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-koch-pick-place-5-lego-random-pose": {
+      "repo": "lerobot/koch_pick_place_5_lego_random_pose",
+      "card_sha256": "aa6284b468c8b0c85944d66fd793082aa2d4cf2873574485511e75893bbc9210",
+      "schema_sha256": "6c75a9dadeec5a8f14ca1d7df14b3f0996178a8b805a772f8128d5ee4a5ece65",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 36013,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 36013,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-libero": {
+      "repo": "lerobot/libero",
+      "card_sha256": "5a76b1cdc8b0012a048eea96bce7e0a4367537aa3c1acac3a19aae722c1debe6",
+      "schema_sha256": "630630a1a4f07fc9fc1f1b2b7987ed3bd034bd8cffaaf8a0e6939ae9c468445d",
+      "format": "v3.0",
+      "episodes": 1693,
+      "frames": 273465,
+      "fps": 10.0,
+      "shards": 377,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 843,
+        "widths": {
+          "observation.state": 8,
+          "action": 7
+        },
+        "distinct_episodes": 3,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-libero-10": {
+      "repo": "lerobot/libero_10",
+      "card_sha256": "dbf0f673be85b57c7e2532ab5e1fd82b63d228087be4e19e453206637d1238b5",
+      "schema_sha256": "23aec8092d2b118817ccbdd94dc1796b716b00023af68ca36c936134c1e4659c",
+      "format": "v3.0",
+      "episodes": 379,
+      "frames": 101469,
+      "fps": 10,
+      "shards": 147,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 843,
+        "widths": {
+          "observation.state": 8,
+          "action": 7
+        },
+        "distinct_episodes": 3,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "policy-lingbot-va-base": {
+      "repo": "lerobot/lingbot_va_base",
+      "card_sha256": "bc8425164d52706cf7b9b335621760a3ffa7cfe648efd7a0d55b431e0a6f984b",
+      "schema_sha256": "db73be4ee883404e57185978ef4685e487277c99bfd6b72a139c8ff8445659c6",
+      "architecture": "lingbot-va",
+      "inputs": {
+        "observation.images.cam_high": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.cam_left_wrist": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.cam_right_wrist": [
+          3,
+          256,
+          256
+        ]
+      },
+      "action": [
+        14
+      ],
+      "declared_datasets": [],
+      "header_sha256": "d69c28a249b2ac132d91a8145f2bb0d0dedaa89bd65acb53c5e973cb53882884",
+      "tensors": 839,
+      "tensor_elements": 5088872670
+    },
+    "policy-lingbot-va-libero-long": {
+      "repo": "lerobot/lingbot_va_libero_long",
+      "card_sha256": "9f86ba133a1362b22c4c29a366b06eb1f0d1edecc6c8c78b4f4294b783eccdd1",
+      "schema_sha256": "58ea4f711122c207242605b18b22d1190ef52c3a5bcde138ee9b82296e16f43e",
+      "architecture": "lingbot-va",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.image2": [
+          3,
+          256,
+          256
+        ]
+      },
+      "action": [
+        7
+      ],
+      "declared_datasets": [],
+      "header_sha256": "d69c28a249b2ac132d91a8145f2bb0d0dedaa89bd65acb53c5e973cb53882884",
+      "tensors": 839,
+      "tensor_elements": 5088872670
+    },
+    "policy-lingbot-va-robotwin": {
+      "repo": "lerobot/lingbot_va_robotwin",
+      "card_sha256": "592f7ad4a87f1475b39946c97558099c1ce8f12d99eb829fc3fd0ebeb119424d",
+      "schema_sha256": "10ab5b231cecdc3f13e745ffec2dea13ecc618ae373ee0506b8bed6c3f41a30c",
+      "architecture": "lingbot-va",
+      "inputs": {
+        "observation.images.head_camera": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.left_camera": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.right_camera": [
+          3,
+          256,
+          256
+        ]
+      },
+      "action": [
+        16
+      ],
+      "declared_datasets": [],
+      "header_sha256": "d69c28a249b2ac132d91a8145f2bb0d0dedaa89bd65acb53c5e973cb53882884",
+      "tensors": 839,
+      "tensor_elements": 5088872670
+    },
+    "policy-lingbot-vla-v2-base": {
+      "repo": "lerobot/lingbot_vla_v2_base",
+      "card_sha256": "e842dc4143e17c6d98dec83b43dbdb421aa89bffde2a640134e31d6d1cf4fe94",
+      "schema_sha256": "af958fb599e7702a6ea0bb08a06287dfdd97d986bf6612826fa564f88c8682c9",
+      "architecture": "lingbot-vla-v2",
+      "inputs": {
+        "observation.state": [
+          55
+        ],
+        "observation.images.camera_top": [
+          3,
+          224,
+          224
+        ],
+        "observation.images.camera_wrist_left": [
+          3,
+          224,
+          224
+        ],
+        "observation.images.camera_wrist_right": [
+          3,
+          224,
+          224
+        ]
+      },
+      "action": [
+        55
+      ],
+      "declared_datasets": [],
+      "header_sha256": "314d5c244b3371a091e8d879633be1299864ffc4e7c8cd60c2fe0737ba02d83b",
+      "tensors": 1708,
+      "tensor_elements": 6375907511
+    },
+    "policy-lingbot-vla-v2-robotwin": {
+      "repo": "lerobot/lingbot_vla_v2_robotwin",
+      "card_sha256": "95dd09f193b5fba537a66f19a0040a9ee6b8e2bfb237076111e6fd78c2a2c3af",
+      "schema_sha256": "299414762bc7068518286184f1daecdd29e573f379660f4836b8d5cd480830c8",
+      "architecture": "lingbot-vla-v2",
+      "inputs": {
+        "observation.state": [
+          14
+        ],
+        "observation.images.cam_high": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.cam_left_wrist": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.cam_right_wrist": [
+          3,
+          256,
+          256
+        ]
+      },
+      "action": [
+        14
+      ],
+      "declared_datasets": [],
+      "header_sha256": "314d5c244b3371a091e8d879633be1299864ffc4e7c8cd60c2fe0737ba02d83b",
+      "tensors": 1708,
+      "tensor_elements": 6375907511
+    },
+    "demos-metaworld-mt50": {
+      "repo": "lerobot/metaworld_mt50",
+      "card_sha256": "122c08f083d6d5291018db92f8c33ee6e8d8252b086349e6fa8d1861c3c1a326",
+      "schema_sha256": "75bb576147cf85f68aef5c16f14b20cabb0b85828f501a7fe2bd45f6a2f46be5",
+      "format": "v3.0",
+      "episodes": 2500,
+      "frames": 204806,
+      "fps": 80,
+      "shards": 492,
+      "state": [
+        4
+      ],
+      "action": [
+        4
+      ]
+    },
+    "demos-nyu-door-opening-surprising-effectiveness": {
+      "repo": "lerobot/nyu_door_opening_surprising_effectiveness",
+      "card_sha256": "3f7f6c54c2ed721180bc3e4aae128a7abd5a2bd7b543b98a3d3940b3fe41e6bc",
+      "schema_sha256": "6e019a292481a1724c6e424597af63da5bc340977cfc3f3efdea0c1bc0ce3a41",
+      "format": "v3.0",
+      "episodes": 484,
+      "frames": 20405,
+      "fps": 3,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-nyu-franka-play-dataset": {
+      "repo": "lerobot/nyu_franka_play_dataset",
+      "card_sha256": "e8cb841300061ff8f9127b4061e08d118dfef9d8e8c695b94e81ae3cb25a60af",
+      "schema_sha256": "12e006b16037b36659364f21d3cf8217a4d47f914735b7fc7ee49969f84a096c",
+      "format": "v3.0",
+      "episodes": 456,
+      "frames": 44875,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        13
+      ],
+      "action": [
+        15
+      ]
+    },
+    "demos-nyu-rot-dataset": {
+      "repo": "lerobot/nyu_rot_dataset",
+      "card_sha256": "979b2259449eef49ea2e593f20951fde5aa8e8f636a7c08dacfed5101dcf5554",
+      "schema_sha256": "aa84215b62a30fdb071e14603dd0f91b0ccadc94a38e61b6199b54d9b064dc74",
+      "format": "v3.0",
+      "episodes": 14,
+      "frames": 440,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-pusht": {
+      "repo": "lerobot/pusht",
+      "card_sha256": "246e94b68f204bfcd05bb32e23631c3316b8de6152d7a85e693d4455540ef72f",
+      "schema_sha256": "0b46becc21ad92b117da1e95daf44110bb21d0bde75638b4ad167c8ccd959d38",
+      "format": "v3.0",
+      "episodes": 206,
+      "frames": 25650,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        2
+      ],
+      "action": [
+        2
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 25650,
+        "widths": {
+          "observation.state": 2,
+          "action": 2
+        },
+        "distinct_episodes": 206,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-pusht-keypoints": {
+      "repo": "lerobot/pusht_keypoints",
+      "card_sha256": "8b609dad7a3b7221b2f70a535b1476edc30acd3b63c80ea482380471afd5be6f",
+      "schema_sha256": "3a6d3d438106d5771b811802a51f9ceeba8b13e83297b01bc467456e2fcdc2e3",
+      "format": "v3.0",
+      "episodes": 206,
+      "frames": 25650,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        2
+      ],
+      "action": [
+        2
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 25650,
+        "widths": {
+          "observation.state": 2,
+          "action": 2
+        },
+        "distinct_episodes": 206,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-robocasa-target-human-unified": {
+      "repo": "lerobot/robocasa_target_human_unified",
+      "card_sha256": "222d1a5751c04bf7fd7a36902c6eab80d01ec717cd2e9c366945db02e4cb5b96",
+      "schema_sha256": "0c59862abfa755590660c3873e0c4e260bb2b652a263b74f58b9eeda226368b3",
+      "format": "v3.0",
+      "episodes": 25307,
+      "frames": 14957899,
+      "fps": 20,
+      "shards": 20,
+      "state": [
+        16
+      ],
+      "action": [
+        12
+      ]
+    },
+    "demos-roboturk": {
+      "repo": "lerobot/roboturk",
+      "card_sha256": "f37e4f6262f49c7e2068e6d51abd22761765d881ab2442b3942297d92aa42c3a",
+      "schema_sha256": "4601f8f8f243c1b45d708b571bad150c421dd0235481bd3fb03b4712f334a6ca",
+      "format": "v3.0",
+      "episodes": 1995,
+      "frames": 187507,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "policy-smolvla-base": {
+      "repo": "lerobot/smolvla_base",
+      "card_sha256": "1c4eab155e159a5fd3fd6c4d5f770c43f056665d73e11c0584e47f8b824d3c98",
+      "schema_sha256": "650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          6
+        ],
+        "observation.images.camera1": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera2": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera3": [
+          3,
+          256,
+          256
+        ]
+      },
+      "action": [
+        6
+      ],
+      "declared_datasets": [],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-libero": {
+      "repo": "lerobot/smolvla_libero",
+      "card_sha256": "a20b9db396342b7c37a07125c619266289831ac9fa7b3c759ff7239d2b4362a6",
+      "schema_sha256": "44ad85cc2dd848a2bfa57fbc827bf28947dd0b9fe77f2676ff69c688bc259084",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          8
+        ],
+        "observation.images.camera1": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera2": [
+          3,
+          256,
+          256
+        ]
+      },
+      "action": [
+        7
+      ],
+      "declared_datasets": [
+        "lerobot/libero"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-libero-plus": {
+      "repo": "lerobot/smolvla_libero_plus",
+      "card_sha256": "34dd6be518cc993c5279bfbc45482cfeaba8c1693f629ca2f8d23aaeb0b21a86",
+      "schema_sha256": "115fd566c7c30af3e0339b16d0ff39d4daca51a5ba28fec4d4fb874ac4d1b6d5",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          8
+        ],
+        "observation.images.camera1": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera2": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.empty_camera_0": [
+          3,
+          480,
+          640
+        ],
+        "observation.images.empty_camera_1": [
+          3,
+          480,
+          640
+        ]
+      },
+      "action": [
+        7
+      ],
+      "declared_datasets": [
+        "pepijn223/libero_plus_lerobot"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-metaworld": {
+      "repo": "lerobot/smolvla_metaworld",
+      "card_sha256": "d74879c230d10cf9764bbcdc82f2193b219484c610cb8ff55abde5377be8bf80",
+      "schema_sha256": "e6cb7a587d91dd953b4d67d5debed0ca7449450c32453fe141b537404cb2d016",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          4
+        ],
+        "observation.images.camera1": [
+          3,
+          480,
+          480
+        ]
+      },
+      "action": [
+        4
+      ],
+      "declared_datasets": [
+        "lerobot/metaworld_mt50"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-robocasa": {
+      "repo": "lerobot/smolvla_robocasa",
+      "card_sha256": "5648a181a998bbf076d8de01b8f2dea3e27d3bed2ef301980d1484293f92fb15",
+      "schema_sha256": "41a541934fb7f46b3558926bb3b918e98c9390dddcaa290129959b7e6fe91985",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          16
+        ],
+        "observation.images.camera1": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera2": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera3": [
+          3,
+          256,
+          256
+        ]
+      },
+      "action": [
+        12
+      ],
+      "declared_datasets": [
+        "lerobot/robocasa_target_human_unified"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-robocerebra": {
+      "repo": "lerobot/smolvla_robocerebra",
+      "card_sha256": "282b2cca2547613fe4795f74b38ce4815b4b3473421cd59464f68a67dea39856",
+      "schema_sha256": "ef68d31cdf20a6db1b5c9c68ead620fc66cb2f900e0ef619738edffee0c78a5d",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          8
+        ],
+        "observation.images.camera1": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera2": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.empty_camera_0": [
+          3,
+          480,
+          640
+        ]
+      },
+      "action": [
+        7
+      ],
+      "declared_datasets": [
+        "pepijn223/robocerebra_unified_v3"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-robomme": {
+      "repo": "lerobot/smolvla_robomme",
+      "card_sha256": "02a60c91eb786cc06b14aaa97452b8542c0b88449de2695fe9a4af7ec8c18d48",
+      "schema_sha256": "94e00e3bea1ee2fe0a413c8024f34a3520f05f805b801cf0798c0b33d6478070",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          8
+        ],
+        "observation.images.camera1": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.camera2": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.empty_camera_0": [
+          3,
+          480,
+          640
+        ],
+        "observation.images.empty_camera_1": [
+          3,
+          480,
+          640
+        ]
+      },
+      "action": [
+        8
+      ],
+      "declared_datasets": [
+        "pepijn223/robomme_data_lerobot_video"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-robotwin": {
+      "repo": "lerobot/smolvla_robotwin",
+      "card_sha256": "9df72435441fecf591d4b41cee8169f5de565a12a03ed921345b24ff052abf85",
+      "schema_sha256": "c65e09ff1caaddd0e50036f46f9fad586048fb184db2625722cb719a8a87df34",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          14
+        ],
+        "observation.images.camera1": [
+          3,
+          480,
+          640
+        ],
+        "observation.images.camera2": [
+          3,
+          480,
+          640
+        ],
+        "observation.images.camera3": [
+          3,
+          480,
+          640
+        ]
+      },
+      "action": [
+        14
+      ],
+      "declared_datasets": [
+        "pepijn223/robotwin_unified_v3"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "policy-smolvla-vlabench": {
+      "repo": "lerobot/smolvla_vlabench",
+      "card_sha256": "75127a8820859664f26d69d1e54ddc0ee0a7992dbf14c1ce6868ae48c518c9fe",
+      "schema_sha256": "8afe746faa599a1a25901582517cb10b97c9038d751d56f19ba69173c8389263",
+      "architecture": "smolvla",
+      "inputs": {
+        "observation.state": [
+          7
+        ],
+        "observation.images.camera1": [
+          3,
+          224,
+          224
+        ],
+        "observation.images.camera2": [
+          3,
+          224,
+          224
+        ],
+        "observation.images.camera3": [
+          3,
+          224,
+          224
+        ]
+      },
+      "action": [
+        7
+      ],
+      "declared_datasets": [
+        "lerobot/vlabench_unified"
+      ],
+      "header_sha256": "feb6d6b9e0518e98c8250931bca7388a02a2fa3d3b885938146d86e7ba753fde",
+      "tensors": 500,
+      "tensor_elements": 450046176
+    },
+    "demos-so101-sim-blue-cube": {
+      "repo": "lerobot/so101_sim_blue_cube",
+      "card_sha256": "3dbef3f86a5a0e84ab8b3d79cf90f2306d55ec422428a323ddc312f14c02e578",
+      "schema_sha256": "e05619dd05679bbd34529e62d99c6c0f32914fe6ce0db8b4ffe99a0218f4096f",
+      "format": "v3.0",
+      "episodes": 200,
+      "frames": 61339,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ]
+    },
+    "demos-stanford-hydra-dataset": {
+      "repo": "lerobot/stanford_hydra_dataset",
+      "card_sha256": "fb71c6f20843000c236b68afb849670fb02e221c12e184c0f46ddca14e2e16fb",
+      "schema_sha256": "520be1cefdb18127bd27db136e3165319d6e2392b3986d11a4c1366b70f227d2",
+      "format": "v3.0",
+      "episodes": 570,
+      "frames": 358234,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-stanford-kuka-multimodal-dataset": {
+      "repo": "lerobot/stanford_kuka_multimodal_dataset",
+      "card_sha256": "c94e594c86acd689f04ee6d948b8ca5fac77f58bbb34f5a5f160d8274571c64a",
+      "schema_sha256": "c4efd94fb6f0cbeec3eb054ec33549f560b5f0afeef000b8f39a0f3e5c6482dc",
+      "format": "v3.0",
+      "episodes": 3000,
+      "frames": 149985,
+      "fps": 20,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-stanford-robocook": {
+      "repo": "lerobot/stanford_robocook",
+      "card_sha256": "c391a8f2899a7e9d51ea5757527ba97b5ac724ce51f231aba182c229da3bd7ed",
+      "schema_sha256": "fae47acbd2408d52ecdf36914905f87ed5a09769a2a9a9b090d11563747a5151",
+      "format": "v3.0",
+      "episodes": 2460,
+      "frames": 112980,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-svla-so100-pickplace": {
+      "repo": "lerobot/svla_so100_pickplace",
+      "card_sha256": "923e4c260c7dce15f1d3ccccd06e1eb30dcb3675258790550fb4c0978e0c50cb",
+      "schema_sha256": "aec8d0c7bd3d2dc693c160bd58f9fb6aabcbb24d4b28e2f09950a3aa6b246eef",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 19631,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 19631,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-svla-so100-sorting": {
+      "repo": "lerobot/svla_so100_sorting",
+      "card_sha256": "a56845a0b01aa8c92e08bcd1c2bc212c60e4c005811ae25b88e9fee8d8689a63",
+      "schema_sha256": "d2ec277ac414f6fdbe47680f431ea820018cb318ee4d9f4b350959a70a579d08",
+      "format": "v3.0",
+      "episodes": 52,
+      "frames": 35713,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 35713,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 52,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-svla-so100-stacking": {
+      "repo": "lerobot/svla_so100_stacking",
+      "card_sha256": "760d54a7ff611e9728e94e7d87bbe56ee249503a275d42700eec8e9ae5cb80da",
+      "schema_sha256": "cab146e1f40c9fdd71b51a5fda817b41644879dd0eef3862bd766b06eb51acaf",
+      "format": "v3.0",
+      "episodes": 56,
+      "frames": 22956,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 22956,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 56,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-svla-so101-pickplace": {
+      "repo": "lerobot/svla_so101_pickplace",
+      "card_sha256": "74a5ac3cf6de11b315eb4d01b1ce0e6250782fa809183f76b56aaa3d26a63d76",
+      "schema_sha256": "254909942a6cbfb4692a239e4d0aa5c68ec8eb16f81b6593985ea7f2bb2823e3",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 11939,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        6
+      ],
+      "action": [
+        6
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 11939,
+        "widths": {
+          "observation.state": 6,
+          "action": 6
+        },
+        "distinct_episodes": 50,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-taco-play": {
+      "repo": "lerobot/taco_play",
+      "card_sha256": "38f678c2a6722d764283c6822cfa7f3904706e93e7340058e84352479d87e678",
+      "schema_sha256": "933451dc831cf299d886309d7e74d029ad2e9599cddec93efe973f45c5bc4ac5",
+      "format": "v3.0",
+      "episodes": 3603,
+      "frames": 237798,
+      "fps": 15,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-tokyo-u-lsmo": {
+      "repo": "lerobot/tokyo_u_lsmo",
+      "card_sha256": "40722cd8958666b7d849849e1bf40a9baeb7c094fc9620d945df74f9141a23c4",
+      "schema_sha256": "545408e5a376bbb38522dbc2a51f9faee10719f57ac4fd3b655f24f3f74dab58",
+      "format": "v3.0",
+      "episodes": 50,
+      "frames": 11925,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        13
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-toto": {
+      "repo": "lerobot/toto",
+      "card_sha256": "273fc68849fe2e34cedbbf9c82da064ccc3e9856a6b7a888efb4b2bf9f1b6dd9",
+      "schema_sha256": "d8c317c93db9ca2e140b0aacfa4813af1d6e4525e6ee4ff37f56efbce61957f3",
+      "format": "v3.0",
+      "episodes": 1003,
+      "frames": 325699,
+      "fps": 30,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-ucsd-kitchen-dataset": {
+      "repo": "lerobot/ucsd_kitchen_dataset",
+      "card_sha256": "f52767ac03c2644fa9d7480e01492240644d7d93313ba3dd04738c89ade0a773",
+      "schema_sha256": "52c337732729b240bfd31791bf7a598d2c21d5a6dee287e6530b71649592d19e",
+      "format": "v3.0",
+      "episodes": 150,
+      "frames": 3970,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        21
+      ],
+      "action": [
+        8
+      ]
+    },
+    "demos-ucsd-pick-and-place-dataset": {
+      "repo": "lerobot/ucsd_pick_and_place_dataset",
+      "card_sha256": "62dc79987aec9b94335965eda4fbfd094b5a6fe8b1f6879c86ae5bb70fa64b37",
+      "schema_sha256": "bb670283db310d53aa427d1796066f1bea1182ca8d8ac875a40d7e8d973f5cca",
+      "format": "v3.0",
+      "episodes": 1355,
+      "frames": 67750,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        4
+      ]
+    },
+    "demos-uiuc-d3field": {
+      "repo": "lerobot/uiuc_d3field",
+      "card_sha256": "362ca04ee7aa9fc4250eedf017954690639285b6416dd7783851d26d9f63d181",
+      "schema_sha256": "7f29a365aa6408d97519d843c43b73b73555e0c310c8d49905203d759774d796",
+      "format": "v3.0",
+      "episodes": 192,
+      "frames": 13384,
+      "fps": 1,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-unitreeh1-fold-clothes": {
+      "repo": "lerobot/unitreeh1_fold_clothes",
+      "card_sha256": "80abeb56a600e10bd2ee215dafe54e67b6d3fcf3cdf9c258df205e2021f7ca1a",
+      "schema_sha256": "2b7145fb7cf9b670756dc1b2da777a1576d96537769274937a30dd6f901e6b3a",
+      "format": "v3.0",
+      "episodes": 38,
+      "frames": 19000,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        19
+      ],
+      "action": [
+        40
+      ]
+    },
+    "demos-unitreeh1-rearrange-objects": {
+      "repo": "lerobot/unitreeh1_rearrange_objects",
+      "card_sha256": "fb4deb9f5cde5e1c39ee1ed52874b3d595b237cafc779f22eaec48934355c975",
+      "schema_sha256": "db80d74369ae8e30eba8063b65932fd3daa524f8233630d17ba91f0d62e7dddb",
+      "format": "v3.0",
+      "episodes": 30,
+      "frames": 7150,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        19
+      ],
+      "action": [
+        40
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 7150,
+        "widths": {
+          "observation.state": 19,
+          "action": 40
+        },
+        "distinct_episodes": 30,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-unitreeh1-two-robot-greeting": {
+      "repo": "lerobot/unitreeh1_two_robot_greeting",
+      "card_sha256": "cd89b3df5543a8b16fe274df1676ef463f450b6d859b5dcc5961c6721262fbc4",
+      "schema_sha256": "2ec3bfbe01df3857b2f211efff47b641980b29047c4e3b0f3d87f7eeba8bc4aa",
+      "format": "v3.0",
+      "episodes": 30,
+      "frames": 3750,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        19
+      ],
+      "action": [
+        40
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 3750,
+        "widths": {
+          "observation.state": 19,
+          "action": 40
+        },
+        "distinct_episodes": 30,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-unitreeh1-warehouse": {
+      "repo": "lerobot/unitreeh1_warehouse",
+      "card_sha256": "067e2c1f7a12845685f16f90b130675ed233f6dc15eaa5738491baaf7624aa59",
+      "schema_sha256": "4644a620b7af5c73606095b0e8f6a3137d0a7082c34648f051176eef1f4ecd0a",
+      "format": "v3.0",
+      "episodes": 24,
+      "frames": 11275,
+      "fps": 50,
+      "shards": 1,
+      "state": [
+        19
+      ],
+      "action": [
+        40
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 11275,
+        "widths": {
+          "observation.state": 19,
+          "action": 40
+        },
+        "distinct_episodes": 24,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-usc-cloth-sim": {
+      "repo": "lerobot/usc_cloth_sim",
+      "card_sha256": "452a5d7df419277d23b1da5e610e8c20f7f38a0de30e1cf06f8deea8a3c92567",
+      "schema_sha256": "1b98fe6a752180b07339a5fa12b446ff1912a09556d7d26a30284918a8d5f0a9",
+      "format": "v3.0",
+      "episodes": 1000,
+      "frames": 100000,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        1
+      ],
+      "action": [
+        4
+      ]
+    },
+    "demos-utaustin-mutex": {
+      "repo": "lerobot/utaustin_mutex",
+      "card_sha256": "3db7fc1c3df84c481682361335fe654d37c5fe65b5904dbd4b6d112888c7be96",
+      "schema_sha256": "1008da388b688fc9891879e2ab480dcba724722e88d1595a2daa18e626eadcee",
+      "format": "v3.0",
+      "episodes": 1500,
+      "frames": 361883,
+      "fps": 20,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-utokyo-pr2-opening-fridge": {
+      "repo": "lerobot/utokyo_pr2_opening_fridge",
+      "card_sha256": "52758e537d772787d3cc6e064674ac1ec337174ceacf6318295dec21504b88a8",
+      "schema_sha256": "4590432c731d91c7f385945f95666bd5408aeb489e29a32619fcf15ccd62853a",
+      "format": "v3.0",
+      "episodes": 80,
+      "frames": 11522,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        8
+      ]
+    },
+    "demos-utokyo-pr2-tabletop-manipulation": {
+      "repo": "lerobot/utokyo_pr2_tabletop_manipulation",
+      "card_sha256": "7ddf0c409d4d865fd60dc5e586108952e62660430af0421df6d951392a39f601",
+      "schema_sha256": "b3b57e68161879712fbc1fe9500959c5cf1ed8c4b309b986dd8ed8b05f01fc21",
+      "format": "v3.0",
+      "episodes": 240,
+      "frames": 32708,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        7
+      ],
+      "action": [
+        8
+      ]
+    },
+    "demos-utokyo-saytap": {
+      "repo": "lerobot/utokyo_saytap",
+      "card_sha256": "cf3141145649dfedf398ddba8fc44c954bb05877c5007c2d7eb019075a93d095",
+      "schema_sha256": "290a49f0bce833d03579cbbac3704ea53f488bc8a3a385d415991c66aaf8192e",
+      "format": "v3.0",
+      "episodes": 20,
+      "frames": 22937,
+      "fps": 5,
+      "shards": 1,
+      "state": [
+        30
+      ],
+      "action": [
+        12
+      ]
+    },
+    "demos-utokyo-xarm-bimanual": {
+      "repo": "lerobot/utokyo_xarm_bimanual",
+      "card_sha256": "e8a39318a17de4b481d9adad66e11623c42126ff5820de167a901f36a365982b",
+      "schema_sha256": "1ddfdbdebaf378f8a0bd621f37104dcb39cb838873e908505dd985b2a1b78780",
+      "format": "v3.0",
+      "episodes": 70,
+      "frames": 1514,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-utokyo-xarm-pick-and-place": {
+      "repo": "lerobot/utokyo_xarm_pick_and_place",
+      "card_sha256": "5dce44b55e9d64a726639654cc08227bdedc9c270ae7c2dffc3d051fad4cca36",
+      "schema_sha256": "1d7025337b511301878f28103f124ffb350cd68b28df1c8c2e2bb42c82b5b864",
+      "format": "v3.0",
+      "episodes": 102,
+      "frames": 7490,
+      "fps": 10,
+      "shards": 1,
+      "state": [
+        8
+      ],
+      "action": [
+        7
+      ]
+    },
+    "demos-vlabench-unified": {
+      "repo": "lerobot/vlabench_unified",
+      "card_sha256": "99a6cffdd8fd49f2d6c0c4a577ce72fb38851386ea76a8936d2971ccc5720129",
+      "schema_sha256": "e4c00fd4edc00cada2892bbd59eeb0052d977fb9ea9b528f1e1c48bb7bb0f845",
+      "format": "v3.0",
+      "episodes": 10977,
+      "frames": 3114872,
+      "fps": 10,
+      "shards": 3,
+      "state": [
+        7
+      ],
+      "action": [
+        7
+      ]
+    },
+    "policy-vqbet-pusht": {
+      "repo": "lerobot/vqbet_pusht",
+      "card_sha256": "4f497dcd2cfb5efe52123c358a658b1650c4e714d6353261d0465668bfcad7ba",
+      "schema_sha256": "3c3b458997f04f94f8df6cbac15937c69f64a534c9c54a28b55261ead6cb8585",
+      "architecture": "vqbet",
+      "inputs": {
+        "observation.image": [
+          3,
+          96,
+          96
+        ],
+        "observation.state": [
+          2
+        ]
+      },
+      "action": [
+        2
+      ],
+      "declared_datasets": [
+        "lerobot/pusht"
+      ],
+      "header_sha256": "94ff8091c1693dcf7c40878758d3e1489100711f892dad45317aeaf965e8105f",
+      "tensors": 207,
+      "tensor_elements": 39532003
+    },
+    "demos-xarm-lift-medium": {
+      "repo": "lerobot/xarm_lift_medium",
+      "card_sha256": "0650cf886bcb149939b686bdd38f0ba5f683076888808481c6b33257f117eb79",
+      "schema_sha256": "2dd3ea80750521bdd4601f4031c1ed425066c1c83ae3b7feabe01c36287dc635",
+      "format": "v3.0",
+      "episodes": 800,
+      "frames": 20000,
+      "fps": 15,
+      "shards": 1,
+      "state": [
+        4
+      ],
+      "action": [
+        4
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 20000,
+        "widths": {
+          "observation.state": 4,
+          "action": 4
+        },
+        "distinct_episodes": 800,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-xarm-lift-medium-replay": {
+      "repo": "lerobot/xarm_lift_medium_replay",
+      "card_sha256": "0650cf886bcb149939b686bdd38f0ba5f683076888808481c6b33257f117eb79",
+      "schema_sha256": "2dd3ea80750521bdd4601f4031c1ed425066c1c83ae3b7feabe01c36287dc635",
+      "format": "v3.0",
+      "episodes": 800,
+      "frames": 20000,
+      "fps": 15,
+      "shards": 1,
+      "state": [
+        4
+      ],
+      "action": [
+        4
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 20000,
+        "widths": {
+          "observation.state": 4,
+          "action": 4
+        },
+        "distinct_episodes": 800,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-xarm-push-medium": {
+      "repo": "lerobot/xarm_push_medium",
+      "card_sha256": "6b91bb5476aa838f8d7f28e7e19515a71c2b26c17bcf6c36f84be3619cc491f8",
+      "schema_sha256": "29cfbed085873e7173b84f03600be0bc9bfd8cf979130d79498f0d781afa00ef",
+      "format": "v3.0",
+      "episodes": 800,
+      "frames": 20000,
+      "fps": 15,
+      "shards": 1,
+      "state": [
+        4
+      ],
+      "action": [
+        3
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 20000,
+        "widths": {
+          "observation.state": 4,
+          "action": 3
+        },
+        "distinct_episodes": 800,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "demos-xarm-push-medium-replay": {
+      "repo": "lerobot/xarm_push_medium_replay",
+      "card_sha256": "6b91bb5476aa838f8d7f28e7e19515a71c2b26c17bcf6c36f84be3619cc491f8",
+      "schema_sha256": "29cfbed085873e7173b84f03600be0bc9bfd8cf979130d79498f0d781afa00ef",
+      "format": "v3.0",
+      "episodes": 800,
+      "frames": 20000,
+      "fps": 15,
+      "shards": 1,
+      "state": [
+        4
+      ],
+      "action": [
+        3
+      ],
+      "first_shard": {
+        "pyarrow": "25.0.1",
+        "rows": 20000,
+        "widths": {
+          "observation.state": 4,
+          "action": 3
+        },
+        "distinct_episodes": 800,
+        "nonconsecutive_frames": 0
+      }
+    },
+    "policy-xvla-agibot-world": {
+      "repo": "lerobot/xvla-agibot-world",
+      "card_sha256": "031a778f36fdd20f8252608c960a65edce884cde3a38cdf2dc8ea88af1f36f80",
+      "schema_sha256": "8e1f87b42b5c8fa26ebc824b28fefa02a26976dc006686605e4259fab89161e4",
+      "architecture": "xvla",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.image2": [
+          3,
+          256,
+          256
+        ],
+        "observation.state": [
+          8
+        ],
+        "observation.images.empty_camera_0": [
+          3,
+          224,
+          224
+        ]
+      },
+      "action": [
+        20
+      ],
+      "declared_datasets": [],
+      "header_sha256": "949905f89bfaa5262cc14404e79b42b4162919c1c48026232e26e4aca7fb97d3",
+      "tensors": 903,
+      "tensor_elements": 879738545
+    },
+    "policy-xvla-base": {
+      "repo": "lerobot/xvla-base",
+      "card_sha256": "16167261608c149b8f40ae42c78878f0b889efd65b2143f227abdf0395f19c2b",
+      "schema_sha256": "f0138e2bfcfecf5d356b6cce6814d6078ce40fce0811613ac753dbb1fced593b",
+      "architecture": "xvla",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.image2": [
+          3,
+          256,
+          256
+        ],
+        "observation.state": [
+          8
+        ],
+        "observation.images.image3": [
+          3,
+          224,
+          224
+        ]
+      },
+      "action": [
+        20
+      ],
+      "declared_datasets": [],
+      "header_sha256": "949905f89bfaa5262cc14404e79b42b4162919c1c48026232e26e4aca7fb97d3",
+      "tensors": 903,
+      "tensor_elements": 879738545
+    },
+    "policy-xvla-folding": {
+      "repo": "lerobot/xvla-folding",
+      "card_sha256": "f02092fd38939590a6900e579d9cc4ad57d8209a3be21ae5e9f827c8816de55f",
+      "schema_sha256": "e7f59b85b5c506d35bf5490f1ed7cd162616bb841d6885adbea0ae7579264189",
+      "architecture": "xvla",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.image2": [
+          3,
+          256,
+          256
+        ],
+        "observation.state": [
+          8
+        ],
+        "observation.images.image3": [
+          3,
+          224,
+          224
+        ]
+      },
+      "action": [
+        20
+      ],
+      "declared_datasets": [],
+      "header_sha256": "949905f89bfaa5262cc14404e79b42b4162919c1c48026232e26e4aca7fb97d3",
+      "tensors": 903,
+      "tensor_elements": 879738545
+    },
+    "policy-xvla-google-robot": {
+      "repo": "lerobot/xvla-google-robot",
+      "card_sha256": "4dddddb7ce1702909dea50b454967a2997bf2f768d279a316dd3efd83e49d691",
+      "schema_sha256": "ad0f9d2f47768c62e26e27c37f3f643c2ed52ae3f26ab539fd5d01f2920f8718",
+      "architecture": "xvla",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.image2": [
+          3,
+          256,
+          256
+        ],
+        "observation.state": [
+          8
+        ],
+        "observation.images.empty_camera_0": [
+          3,
+          224,
+          224
+        ]
+      },
+      "action": [
+        20
+      ],
+      "declared_datasets": [],
+      "header_sha256": "949905f89bfaa5262cc14404e79b42b4162919c1c48026232e26e4aca7fb97d3",
+      "tensors": 903,
+      "tensor_elements": 879738545
+    },
+    "policy-xvla-libero": {
+      "repo": "lerobot/xvla-libero",
+      "card_sha256": "236c6b453d8c54c12ab3ae1ed7dfe4bec98b0e69891b36e120cf3084d9b31fda",
+      "schema_sha256": "2fb7f30bf3892e882997e77af2defdbc29d3c29981c3c4a563820a0178fe0816",
+      "architecture": "xvla",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.image2": [
+          3,
+          256,
+          256
+        ],
+        "observation.state": [
+          9
+        ],
+        "observation.images.empty_camera_0": [
+          3,
+          224,
+          224
+        ]
+      },
+      "action": [
+        20
+      ],
+      "declared_datasets": [
+        "HuggingFaceVLA/libero"
+      ],
+      "header_sha256": "949905f89bfaa5262cc14404e79b42b4162919c1c48026232e26e4aca7fb97d3",
+      "tensors": 903,
+      "tensor_elements": 879738545
+    },
+    "demos-xvla-soft-fold": {
+      "repo": "lerobot/xvla-soft-fold",
+      "card_sha256": "5c19d8135ab9ef2be1a747e07ce1c9353600bbe538c5096fa0d919a226ef1ad8",
+      "schema_sha256": "d2f26c9e46536ae2301f68eeff6263f8089592641275c2deea7d017710d49b2f",
+      "format": "v3.0",
+      "episodes": 1542,
+      "frames": 2852512,
+      "fps": 20,
+      "shards": 13,
+      "state": [
+        96
+      ],
+      "action": [
+        14
+      ]
+    },
+    "policy-xvla-widowx": {
+      "repo": "lerobot/xvla-widowx",
+      "card_sha256": "6a08503284d6c94a4793e6a5faeb765b8d6e2fd5ad69dc22791277e810493c40",
+      "schema_sha256": "38fc1c97c86361f289e9af6a5bb39a309b11a60287fd2a15a3afc6da12bf7d4b",
+      "architecture": "xvla",
+      "inputs": {
+        "observation.images.image": [
+          3,
+          256,
+          256
+        ],
+        "observation.images.image2": [
+          3,
+          256,
+          256
+        ],
+        "observation.state": [
+          8
+        ]
+      },
+      "action": [
+        20
+      ],
+      "declared_datasets": [],
+      "header_sha256": "949905f89bfaa5262cc14404e79b42b4162919c1c48026232e26e4aca7fb97d3",
+      "tensors": 903,
+      "tensor_elements": 879738545
+    },
+    "playground-apollo-policy": {
+      "onnxruntime": "1.23.2",
+      "obs": [
+        1,
+        112
+      ],
+      "continuous_actions": [
+        1,
+        32
+      ],
+      "zero_norm": 2.075974464416504,
+      "change_norm": 1.1816741228103638,
+      "adapter": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/play_apollo_joystick.py"
+    },
+    "playground-bh-policy": {
+      "onnxruntime": "1.23.2",
+      "obs": [
+        1,
+        52
+      ],
+      "continuous_actions": [
+        1,
+        12
+      ],
+      "zero_norm": 0.967856228351593,
+      "change_norm": 0.2821081280708313,
+      "adapter": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/play_bh_joystick.py"
+    },
+    "playground-go1-policy": {
+      "onnxruntime": "1.23.2",
+      "obs": [
+        1,
+        48
+      ],
+      "continuous_actions": [
+        1,
+        12
+      ],
+      "zero_norm": 0.27293774485588074,
+      "change_norm": 0.20390631258487701,
+      "adapter": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/play_go1_joystick.py"
+    },
+    "playground-leap-policy": {
+      "onnxruntime": "1.23.2",
+      "obs": [
+        1,
+        57
+      ],
+      "continuous_actions": [
+        1,
+        16
+      ],
+      "zero_norm": 2.180527687072754,
+      "change_norm": 0.16416791081428528,
+      "adapter": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/play_leap_reorient.py"
+    },
+    "playground-t1-policy": {
+      "onnxruntime": "1.23.2",
+      "obs": [
+        1,
+        85
+      ],
+      "continuous_actions": [
+        1,
+        23
+      ],
+      "zero_norm": 0.6318828463554382,
+      "change_norm": 0.26124292612075806,
+      "adapter": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/play_t1_joystick.py"
+    }
+  }
+}

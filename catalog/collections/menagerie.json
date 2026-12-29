@@ -1,0 +1,1580 @@
+{
+  "defaults": {
+    "kind": "robot",
+    "maker": "MuJoCo Menagerie",
+    "version": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+    "status": "tested",
+    "verification": "stepped",
+    "requires": [
+      "mujoco"
+    ],
+    "pins": {
+      "mujoco": "3.3.7"
+    },
+    "artifacts": [],
+    "evidence": "docs/menagerie.json"
+  },
+  "resources": [
+    {
+      "id": "mj-agilex-piper",
+      "title": "AgileX PiPER",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-agilex-piper"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/agilex_piper",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/agilex_piper/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-agilex-piper --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-agilex-piper.png"
+    },
+    {
+      "id": "mj-agility-cassie",
+      "title": "Agility Cassie",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "biped"
+      ],
+      "compatibility": [
+        "menagerie-agility-cassie"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/agility_cassie",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/agility_cassie/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-agility-cassie --fetch"
+      ],
+      "summary": "Biped with 10 controls. Ran 100 physics steps (0.05 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "双足机器人，10 个控制量。从上游初始状态运行 100 个物理步（0.05 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-agility-cassie.png"
+    },
+    {
+      "id": "mj-aloha",
+      "title": "ALOHA",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "dual-arm"
+      ],
+      "compatibility": [
+        "menagerie-aloha"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/aloha",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/aloha/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-aloha --fetch"
+      ],
+      "summary": "Dual arm with 14 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "双臂机器人，14 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-aloha.png"
+    },
+    {
+      "id": "mj-anybotics-anymal-b",
+      "title": "ANYmal B",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-anybotics-anymal-b"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/anybotics_anymal_b",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/anybotics_anymal_b/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-anybotics-anymal-b --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-anybotics-anymal-b.png"
+    },
+    {
+      "id": "mj-anybotics-anymal-c",
+      "title": "ANYmal C",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-anybotics-anymal-c"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/anybotics_anymal_c",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/anybotics_anymal_c/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-anybotics-anymal-c --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-anybotics-anymal-c.png"
+    },
+    {
+      "id": "mj-apptronik-apollo",
+      "title": "Apptronik Apollo",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-apptronik-apollo"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/apptronik_apollo",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/apptronik_apollo/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-apptronik-apollo --fetch"
+      ],
+      "summary": "Humanoid with 32 controls. Ran 100 physics steps (0.5 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，32 个控制量。从上游初始状态运行 100 个物理步（0.5 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-apptronik-apollo.png"
+    },
+    {
+      "id": "mj-arx-l5",
+      "title": "ARX L5",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-arx-l5"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/arx_l5",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/arx_l5/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-arx-l5 --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-arx-l5.png"
+    },
+    {
+      "id": "mj-berkeley-humanoid",
+      "title": "Berkeley Humanoid",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-berkeley-humanoid"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/berkeley_humanoid",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/berkeley_humanoid/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-berkeley-humanoid --fetch"
+      ],
+      "summary": "Humanoid with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-berkeley-humanoid.png"
+    },
+    {
+      "id": "mj-bitcraze-crazyflie-2",
+      "title": "Bitcraze Crazyflie 2",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "drone"
+      ],
+      "compatibility": [
+        "menagerie-bitcraze-crazyflie-2"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/bitcraze_crazyflie_2",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/bitcraze_crazyflie_2/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-bitcraze-crazyflie-2 --fetch"
+      ],
+      "summary": "Drone with 4 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "无人机，4 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-bitcraze-crazyflie-2.png"
+    },
+    {
+      "id": "mj-booster-t1",
+      "title": "Booster T1",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-booster-t1"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/booster_t1",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/booster_t1/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-booster-t1 --fetch"
+      ],
+      "summary": "Humanoid with 23 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，23 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-booster-t1.png"
+    },
+    {
+      "id": "mj-boston-dynamics-spot",
+      "title": "Boston Dynamics Spot",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-boston-dynamics-spot"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/boston_dynamics_spot",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/boston_dynamics_spot/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-boston-dynamics-spot --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-boston-dynamics-spot.png"
+    },
+    {
+      "id": "mj-dyna-taku",
+      "title": "dyna Taku",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-dyna-taku"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/dyna_taku",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/dyna_taku/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-dyna-taku --fetch"
+      ],
+      "summary": "Mobile manipulator with 31 controls. Ran 100 physics steps (0.1 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，31 个控制量。从上游初始状态运行 100 个物理步（0.1 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-dyna-taku.png"
+    },
+    {
+      "id": "mj-dynamixel-2r",
+      "title": "Dynamixel 2R",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-dynamixel-2r"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/dynamixel_2r",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/dynamixel_2r/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-dynamixel-2r --fetch"
+      ],
+      "summary": "Arm with 2 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，2 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-dynamixel-2r.png"
+    },
+    {
+      "id": "mj-fanuc-crx5ia",
+      "title": "FANUC CRX-5iA",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-fanuc-crx5ia"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/fanuc_crx5ia",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/fanuc_crx5ia/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-fanuc-crx5ia --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-fanuc-crx5ia.png"
+    },
+    {
+      "id": "mj-flexiv-rizon4",
+      "title": "Flexiv Robotics Rizon4",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-flexiv-rizon4"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/flexiv_rizon4",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/flexiv_rizon4/LICENSE",
+      "license": "LicenseRef-Apache-BSD-Notices",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-flexiv-rizon4 --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated. Upstream LICENSE contains Apache 2.0 and a separate three-clause BSD notice. Their scope per file is unspecified.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。 上游同时附 Apache 2.0 和 BSD 三条声明，未逐文件说明适用范围。",
+      "preview": "docs/media/mj-flexiv-rizon4.png"
+    },
+    {
+      "id": "mj-flexiv-rizon4s",
+      "title": "Flexiv Robotics Rizon4S",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-flexiv-rizon4s"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/flexiv_rizon4s",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/flexiv_rizon4s/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-flexiv-rizon4s --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-flexiv-rizon4s.png"
+    },
+    {
+      "id": "mj-fourier-n1",
+      "title": "Fourier N1",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-fourier-n1"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/fourier_n1",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/fourier_n1/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-fourier-n1 --fetch"
+      ],
+      "summary": "Humanoid with 23 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，23 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-fourier-n1.png"
+    },
+    {
+      "id": "mj-franka-emika-panda",
+      "title": "Franka Emika Panda",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-franka-emika-panda"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_emika_panda",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_emika_panda/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-franka-emika-panda --fetch"
+      ],
+      "summary": "Arm with 8 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，8 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-franka-emika-panda.png"
+    },
+    {
+      "id": "mj-franka-emika-panda-hand",
+      "title": "Panda Gripper",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-franka-emika-panda-hand"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_emika_panda",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_emika_panda/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-franka-emika-panda-hand --fetch"
+      ],
+      "summary": "End effector with 1 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，1 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-franka-emika-panda-hand.png"
+    },
+    {
+      "id": "mj-franka-fr3",
+      "title": "Franka Robotics FR3",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-franka-fr3"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_fr3",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_fr3/LICENSE",
+      "license": "LicenseRef-Apache-BSD-Notices",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-franka-fr3 --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated. Upstream LICENSE contains Apache 2.0 and a separate three-clause BSD notice. Their scope per file is unspecified.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。 上游同时附 Apache 2.0 和 BSD 三条声明，未逐文件说明适用范围。",
+      "preview": "docs/media/mj-franka-fr3.png"
+    },
+    {
+      "id": "mj-franka-fr3-duo",
+      "title": "Franka Robotics FR3 Duo",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "dual-arm"
+      ],
+      "compatibility": [
+        "menagerie-franka-fr3-duo"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_fr3_duo",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_fr3_duo/LICENSE",
+      "license": "LicenseRef-Apache-BSD-Notices",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-franka-fr3-duo --fetch"
+      ],
+      "summary": "Dual arm with 14 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated. Upstream LICENSE contains Apache 2.0 and a separate three-clause BSD notice. Their scope per file is unspecified.",
+      "summary_zh": "双臂机器人，14 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。 上游同时附 Apache 2.0 和 BSD 三条声明，未逐文件说明适用范围。",
+      "preview": "docs/media/mj-franka-fr3-duo.png"
+    },
+    {
+      "id": "mj-franka-fr3-v2",
+      "title": "Franka Robotics FR3 v2",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-franka-fr3-v2"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_fr3_v2",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_fr3_v2/LICENSE",
+      "license": "LicenseRef-Apache-BSD-Notices",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-franka-fr3-v2 --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated. Upstream LICENSE contains Apache 2.0 and a separate three-clause BSD notice. Their scope per file is unspecified.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。 上游同时附 Apache 2.0 和 BSD 三条声明，未逐文件说明适用范围。",
+      "preview": "docs/media/mj-franka-fr3-v2.png"
+    },
+    {
+      "id": "mj-google-barkour-v0",
+      "title": "Google Barkour v0",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-google-barkour-v0"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/google_barkour_v0",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/google_barkour_v0/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-google-barkour-v0 --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.1 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.1 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-google-barkour-v0.png"
+    },
+    {
+      "id": "mj-google-barkour-vb",
+      "title": "Google Barkour vB",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-google-barkour-vb"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/google_barkour_vb",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/google_barkour_vb/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-google-barkour-vb --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.1 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.1 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-google-barkour-vb.png"
+    },
+    {
+      "id": "mj-google-robot",
+      "title": "Google Robot",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-google-robot"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/google_robot",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/google_robot/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-google-robot --fetch"
+      ],
+      "summary": "Mobile manipulator with 9 controls. Ran 100 physics steps (0.4 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，9 个控制量。从上游初始状态运行 100 个物理步（0.4 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-google-robot.png"
+    },
+    {
+      "id": "mj-hello-robot-stretch",
+      "title": "Hello Robot Stretch 2",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-hello-robot-stretch"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/hello_robot_stretch",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/hello_robot_stretch/LICENSE",
+      "license": "LicenseRef-BSD-3-Clause-Clear",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-hello-robot-stretch --fetch"
+      ],
+      "summary": "Mobile manipulator with 8 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，8 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。"
+    },
+    {
+      "id": "mj-hello-robot-stretch-3",
+      "title": "Hello Robot Stretch 3",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-hello-robot-stretch-3"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/hello_robot_stretch_3",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/hello_robot_stretch_3/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-hello-robot-stretch-3 --fetch"
+      ],
+      "summary": "Mobile manipulator with 10 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，10 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-hello-robot-stretch-3.png"
+    },
+    {
+      "id": "mj-hiwonder-nexarm",
+      "title": "Hiwonder NexArm",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-hiwonder-nexarm"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/hiwonder_nexarm/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-hiwonder-nexarm --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-hiwonder-nexarm.png"
+    },
+    {
+      "id": "mj-i2rt-yam",
+      "title": "Yet Another Manipulator (YAM)",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-i2rt-yam"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/i2rt_yam",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/i2rt_yam/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-i2rt-yam --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-i2rt-yam.png"
+    },
+    {
+      "id": "mj-iit-softfoot",
+      "title": "IIT SoftFoot",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "robot-foot"
+      ],
+      "compatibility": [
+        "menagerie-iit-softfoot"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/iit_softfoot",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/iit_softfoot/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-iit-softfoot --fetch"
+      ],
+      "summary": "Robot foot with 1 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机器人足部，1 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-iit-softfoot.png"
+    },
+    {
+      "id": "mj-kinova-gen3",
+      "title": "Kinova Gen3",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-kinova-gen3"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/kinova_gen3",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/kinova_gen3/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-kinova-gen3 --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-kinova-gen3.png"
+    },
+    {
+      "id": "mj-kuka-iiwa-14",
+      "title": "KUKA LBR iiwa 14",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-kuka-iiwa-14"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/kuka_iiwa_14",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/kuka_iiwa_14/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-kuka-iiwa-14 --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-kuka-iiwa-14.png"
+    },
+    {
+      "id": "mj-leap-hand",
+      "title": "Leap Hand",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-leap-hand"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/leap_hand",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/leap_hand/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-leap-hand --fetch"
+      ],
+      "summary": "End effector with 16 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，16 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-leap-hand.png"
+    },
+    {
+      "id": "mj-low-cost-robot-arm",
+      "title": "Low-Cost Robot Arm",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-low-cost-robot-arm"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/low_cost_robot_arm",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/low_cost_robot_arm/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-low-cost-robot-arm --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-low-cost-robot-arm.png"
+    },
+    {
+      "id": "mj-pal-talos",
+      "title": "TALOS",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-pal-talos"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/pal_talos",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/pal_talos/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-pal-talos --fetch"
+      ],
+      "summary": "Humanoid with 32 controls. Ran 100 physics steps (0.1 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，32 个控制量。从上游初始状态运行 100 个物理步（0.1 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-pal-talos.png"
+    },
+    {
+      "id": "mj-pal-tiago",
+      "title": "TIAGo",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-pal-tiago"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/pal_tiago",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/pal_tiago/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-pal-tiago --fetch"
+      ],
+      "summary": "Mobile manipulator with 14 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，14 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-pal-tiago.png"
+    },
+    {
+      "id": "mj-pal-tiago-dual",
+      "title": "TIAGo++",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-pal-tiago-dual"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/pal_tiago_dual",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/pal_tiago_dual/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-pal-tiago-dual --fetch"
+      ],
+      "summary": "Mobile manipulator with 25 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，25 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-pal-tiago-dual.png"
+    },
+    {
+      "id": "mj-pndbotics-adam-lite",
+      "title": "PNDbotics Adam_lite",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-pndbotics-adam-lite"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/pndbotics_adam_lite",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/pndbotics_adam_lite/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-pndbotics-adam-lite --fetch"
+      ],
+      "summary": "Humanoid with 25 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，25 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-pndbotics-adam-lite.png"
+    },
+    {
+      "id": "mj-rainbow-robotics-rbq10",
+      "title": "Rainbow Robotics RBQ-10",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-rainbow-robotics-rbq10"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/rainbow_robotics_rbq10",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/rainbow_robotics_rbq10/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-rainbow-robotics-rbq10 --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.1 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.1 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-rainbow-robotics-rbq10.png"
+    },
+    {
+      "id": "mj-rainbow-robotics-rby1",
+      "title": "Rainbow Robotics RBY1",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-rainbow-robotics-rby1"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/rainbow_robotics_rby1",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/rainbow_robotics_rby1/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-rainbow-robotics-rby1 --fetch"
+      ],
+      "summary": "Mobile manipulator with 26 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，26 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-rainbow-robotics-rby1.png"
+    },
+    {
+      "id": "mj-rethink-robotics-sawyer",
+      "title": "Rethink Robotics Sawyer",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-rethink-robotics-sawyer"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/rethink_robotics_sawyer",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/rethink_robotics_sawyer/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-rethink-robotics-sawyer --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-rethink-robotics-sawyer.png"
+    },
+    {
+      "id": "mj-robot-soccer-kit",
+      "title": "Robot soccer kit omnidirectional",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-base"
+      ],
+      "compatibility": [
+        "menagerie-robot-soccer-kit"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/robot_soccer_kit",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/robot_soccer_kit/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-robot-soccer-kit --fetch"
+      ],
+      "summary": "Mobile base with 4 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动底盘，4 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-robot-soccer-kit.png"
+    },
+    {
+      "id": "mj-robotiq-2f85",
+      "title": "Robotiq 2F-85",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-robotiq-2f85"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/robotiq_2f85",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/robotiq_2f85/LICENSE",
+      "license": "BSD-2-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-robotiq-2f85 --fetch"
+      ],
+      "summary": "End effector with 1 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，1 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-robotiq-2f85.png"
+    },
+    {
+      "id": "mj-robotiq-2f85-v4",
+      "title": "Robotiq 2F-85 v4",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-robotiq-2f85-v4"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/robotiq_2f85_v4",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/robotiq_2f85_v4/LICENSE",
+      "license": "BSD-2-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-robotiq-2f85-v4 --fetch"
+      ],
+      "summary": "End effector with 1 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，1 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-robotiq-2f85-v4.png"
+    },
+    {
+      "id": "mj-robotis-omy-3m",
+      "title": "ROBOTIS OMY-3M",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-robotis-omy-3m"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/robotis_omy_3m",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/robotis_omy_3m/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-robotis-omy-3m --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-robotis-omy-3m.png"
+    },
+    {
+      "id": "mj-robotis-op3",
+      "title": "Robotis OP3",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-robotis-op3"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/robotis_op3",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/robotis_op3/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-robotis-op3 --fetch"
+      ],
+      "summary": "Humanoid with 20 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，20 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-robotis-op3.png"
+    },
+    {
+      "id": "mj-robotstudio-so101",
+      "title": "The Robot Studio SO101",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-robotstudio-so101"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/robotstudio_so101",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/robotstudio_so101/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-robotstudio-so101 --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.5 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.5 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-robotstudio-so101.png"
+    },
+    {
+      "id": "mj-seeed-rebot-devarm",
+      "title": "Seeed Studio reBot DevArm",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-seeed-rebot-devarm"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/seeed_rebot_devarm",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/seeed_rebot_devarm/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-seeed-rebot-devarm --fetch"
+      ],
+      "summary": "Arm with 8 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，8 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-seeed-rebot-devarm.png"
+    },
+    {
+      "id": "mj-shadow-dexee",
+      "title": "Shadow DEX-EE Hand",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-shadow-dexee"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/shadow_dexee",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/shadow_dexee/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-shadow-dexee --fetch"
+      ],
+      "summary": "End effector with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-shadow-dexee.png"
+    },
+    {
+      "id": "mj-shadow-hand",
+      "title": "Shadow Hand E3M5",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-shadow-hand"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/shadow_hand",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/shadow_hand/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-shadow-hand --fetch"
+      ],
+      "summary": "End effector with 20 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，20 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-shadow-hand.png"
+    },
+    {
+      "id": "mj-sharpa-wave",
+      "title": "Sharpa Wave",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-sharpa-wave"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/sharpa_wave",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/sharpa_wave/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-sharpa-wave --fetch"
+      ],
+      "summary": "End effector with 22 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，22 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-sharpa-wave.png"
+    },
+    {
+      "id": "mj-skydio-x2",
+      "title": "Skydio X2",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "drone"
+      ],
+      "compatibility": [
+        "menagerie-skydio-x2"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/skydio_x2",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/skydio_x2/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-skydio-x2 --fetch"
+      ],
+      "summary": "Drone with 4 controls. Ran 100 physics steps (1 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "无人机，4 个控制量。从上游初始状态运行 100 个物理步（1 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-skydio-x2.png"
+    },
+    {
+      "id": "mj-stanford-tidybot",
+      "title": "Stanford TidyBot",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "mobile-manipulator"
+      ],
+      "compatibility": [
+        "menagerie-stanford-tidybot"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/stanford_tidybot",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/stanford_tidybot/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-stanford-tidybot --fetch"
+      ],
+      "summary": "Mobile manipulator with 11 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "移动操作机器人，11 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-stanford-tidybot.png"
+    },
+    {
+      "id": "mj-tetheria-aero-hand-open",
+      "title": "Tetheria Aero Hand Open",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-tetheria-aero-hand-open"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/tetheria_aero_hand_open",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/tetheria_aero_hand_open/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-tetheria-aero-hand-open --fetch"
+      ],
+      "summary": "End effector with 7 controls. Ran 100 physics steps (1 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，7 个控制量。从上游初始状态运行 100 个物理步（1 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-tetheria-aero-hand-open.png"
+    },
+    {
+      "id": "mj-toddlerbot-2xc",
+      "title": "ToddlerBot 2XC",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-toddlerbot-2xc"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/toddlerbot_2xc",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/toddlerbot_2xc/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-toddlerbot-2xc --fetch"
+      ],
+      "summary": "Humanoid with 30 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，30 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-toddlerbot-2xc.png"
+    },
+    {
+      "id": "mj-toddlerbot-2xm",
+      "title": "ToddlerBot 2XM",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-toddlerbot-2xm"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/toddlerbot_2xm",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/toddlerbot_2xm/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-toddlerbot-2xm --fetch"
+      ],
+      "summary": "Humanoid with 30 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，30 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-toddlerbot-2xm.png"
+    },
+    {
+      "id": "mj-trossen-vx300s",
+      "title": "ViperX 300 6DOF",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-trossen-vx300s"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/trossen_vx300s",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/trossen_vx300s/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-trossen-vx300s --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-trossen-vx300s.png"
+    },
+    {
+      "id": "mj-trossen-wx250s",
+      "title": "WidowX 250 6DOF",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-trossen-wx250s"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/trossen_wx250s",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/trossen_wx250s/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-trossen-wx250s --fetch"
+      ],
+      "summary": "Arm with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-trossen-wx250s.png"
+    },
+    {
+      "id": "mj-trossen-wxai",
+      "title": "Trossen WXAI",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-trossen-wxai"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/trossen_wxai",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/trossen_wxai/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-trossen-wxai --fetch"
+      ],
+      "summary": "Arm with 14 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，14 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-trossen-wxai.png"
+    },
+    {
+      "id": "mj-trs-so-arm100",
+      "title": "Standard Open Arm-100 5DOF - Version 1.3",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-trs-so-arm100"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/trs_so_arm100",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/trs_so_arm100/LICENSE",
+      "license": "Apache-2.0",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-trs-so-arm100 --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-trs-so-arm100.png"
+    },
+    {
+      "id": "mj-ufactory-lite6",
+      "title": "Lite 6",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-ufactory-lite6"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/ufactory_lite6",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/ufactory_lite6/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-ufactory-lite6 --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-ufactory-lite6.png"
+    },
+    {
+      "id": "mj-ufactory-xarm7",
+      "title": "xArm7",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-ufactory-xarm7"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/ufactory_xarm7",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/ufactory_xarm7/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-ufactory-xarm7 --fetch"
+      ],
+      "summary": "Arm with 8 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，8 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-ufactory-xarm7.png"
+    },
+    {
+      "id": "mj-ufactory-xarm7-hand",
+      "title": "xarm7 Gripper",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-ufactory-xarm7-hand"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/ufactory_xarm7",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/ufactory_xarm7/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-ufactory-xarm7-hand --fetch"
+      ],
+      "summary": "End effector with 1 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，1 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-ufactory-xarm7-hand.png"
+    },
+    {
+      "id": "mj-umi-gripper",
+      "title": "UMI-Gripper",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "end-effector"
+      ],
+      "compatibility": [
+        "menagerie-umi-gripper"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/umi_gripper",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/umi_gripper/LICENSE",
+      "license": "MIT",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-umi-gripper --fetch"
+      ],
+      "summary": "End effector with 7 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "末端执行器，7 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-umi-gripper.png"
+    },
+    {
+      "id": "mj-unitree-a1",
+      "title": "Unitree A1",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-unitree-a1"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_a1",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_a1/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-unitree-a1 --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-unitree-a1.png"
+    },
+    {
+      "id": "mj-unitree-go1",
+      "title": "Unitree Go1",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-unitree-go1"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_go1",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_go1/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-unitree-go1 --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-unitree-go1.png"
+    },
+    {
+      "id": "mj-unitree-go2",
+      "title": "Unitree Go2",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "quadruped"
+      ],
+      "compatibility": [
+        "menagerie-unitree-go2"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_go2",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_go2/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-unitree-go2 --fetch"
+      ],
+      "summary": "Quadruped with 12 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "四足机器人，12 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-unitree-go2.png"
+    },
+    {
+      "id": "mj-unitree-h1",
+      "title": "Unitree H1",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "humanoid"
+      ],
+      "compatibility": [
+        "menagerie-unitree-h1"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_h1",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_h1/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-unitree-h1 --fetch"
+      ],
+      "summary": "Humanoid with 19 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "人形机器人，19 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-unitree-h1.png"
+    },
+    {
+      "id": "mj-unitree-z1",
+      "title": "Unitree Z1",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-unitree-z1"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_z1",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_z1/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-unitree-z1 --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-unitree-z1.png"
+    },
+    {
+      "id": "mj-universal-robots-ur10e",
+      "title": "Universal Robots UR10e",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-universal-robots-ur10e"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/universal_robots_ur10e",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/universal_robots_ur10e/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-universal-robots-ur10e --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-universal-robots-ur10e.png"
+    },
+    {
+      "id": "mj-universal-robots-ur5e",
+      "title": "Universal Robots UR5e",
+      "tags": [
+        "mujoco",
+        "menagerie",
+        "simulated",
+        "arm"
+      ],
+      "compatibility": [
+        "menagerie-universal-robots-ur5e"
+      ],
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/universal_robots_ur5e",
+      "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/universal_robots_ur5e/LICENSE",
+      "license": "BSD-3-Clause",
+      "commands": [
+        "python -m robotfoundry.menagerie mj-universal-robots-ur5e --fetch"
+      ],
+      "summary": "Arm with 6 controls. Ran 100 physics steps (0.2 s) from the upstream initial state. No task or policy evaluated.",
+      "summary_zh": "机械臂，6 个控制量。从上游初始状态运行 100 个物理步（0.2 秒），未评测任务或策略。",
+      "preview": "docs/media/mj-universal-robots-ur5e.png"
+    }
+  ]
+}

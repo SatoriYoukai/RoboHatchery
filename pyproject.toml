@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "robohatchery"
-version = "0.1.0"
+version = "0.2.0"
 description = "Robots building robots in simulation"
 readme = "README.md"
 license = "MIT"
@@ -14,6 +14,9 @@ dependencies = ["mujoco==3.3.7", "numpy==2.2.6"]
 
 [project.optional-dependencies]
 bridge = ["onnxruntime==1.23.2"]
+dmc = ["dm-control==1.0.34", "setuptools>=77,<81"]
+gymtasks = ["gymnasium-robotics==1.4.3", "gymnasium==1.4.0"]
+trajectories = ["pyarrow==25.0.1"]
 video = ["pillow==11.3.0", "imageio-ffmpeg==0.6.0"]
 test = ["pytest==8.4.2"]
 
@@ -21,7 +24,7 @@ test = ["pytest==8.4.2"]
 include = ["robotfoundry*"]
 
 [tool.setuptools.package-data]
-robotfoundry = ["body_lock.json"]
+robotfoundry = ["body_lock.json", "menagerie_lock.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

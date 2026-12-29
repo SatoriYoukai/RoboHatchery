@@ -20,5 +20,6 @@
   "license_url": "https://github.com/ARISE-Initiative/robosuite/blob/824ac14cefcfb7ec125fe5eb2e0bad7364466154/LICENSE",
   "status": "upstream",
   "artifacts": [],
-  "commands": []
+  "commands": [],
+  "verification": "source"
 }

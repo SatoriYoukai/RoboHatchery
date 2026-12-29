@@ -2,7 +2,9 @@
 
 [简体中文](README.zh-CN.md) · [Website](https://satoriyoukai.github.io/RoboHatchery/) · [Resource catalog](catalog/README.md) · [Open in Colab](https://colab.research.google.com/github/SatoriYoukai/RoboHatchery/blob/main/notebooks/quickstart.ipynb) · [Benchmark](docs/benchmark.md) · [Contribute](CONTRIBUTING.md)
 
-**An open platform for sharing robotics experiments in simulation.** Start with a recipe, inspect its dependencies and run it on your own machine. Git tracks resource descriptions, example weights and simulation traces. Anyone can propose an addition with a pull request.
+**Find a robot and a controller, see which combinations people have tried, and rerun the experiment.** RoboHatchery is an open catalog of robotics simulations. Each recipe links the resources, instructions and checks for one experiment. Share your own through a [pull request](CONTRIBUTING.md).
+
+**[Can a Fetch arm use experience from a Panda?](examples/experience/README.md)** Try a controller fitted to Panda movements in PyBullet on a Fetch arm in MuJoCo. [Open the transfer notebook](https://colab.research.google.com/github/SatoriYoukai/RoboHatchery/blob/main/notebooks/transfer.ipynb) or [run it locally](#try-a-controller-on-another-robot).
 
 [G1 walking comparison](docs/media/walk.mp4) · [Swap robot models](examples/bridge/README.md) · [Try a neural controller](examples/neural/README.md)
 
@@ -11,6 +13,13 @@
 **First challenge · Robots that build robots.** Can the gripper seat both modules well enough for the rover to drive and stop without losing either one? [Video guide](docs/video.md).
 
 **[Same starting scene, opposite placement corrections](examples/feedback/README.md).** At seed 921002, a −8 mm error in the grasp command required a −9 mm correction to place the battery. A +8 mm error required +9 mm. Only one of five tested corrections worked in each case. On 18 new layouts with both drift directions, a learned correction and a simple geometric rule each passed **36/36** trials. The uncorrected policy passed **12/36**.
+
+## Two surprising results
+
+- [Does the sensor need to fly?](examples/airground/README.md) In three layouts without screens, a fixed sensor 0.4 m above the floor sent the same lane information as a flight completed before dispatch. The cart completed all three runs four seconds sooner by skipping the flight. With screens in place, the low readings became ambiguous. A fixed sensor at 1.5 m still distinguished the three layouts. [Measurements](examples/airground/report.json)
+- [Will the pin seat and come back out?](examples/industrial/README.md) With a 50 µm initial offset in the tighter bore, the simulated insertion completed with 256 faces. At 512 faces it hit the experiment’s force cutoff. Halving the timestep alone missed that change. [Recorded results](catalog/results/industrial-fit.json)
+
+[Twin-arm insertion](examples/robosuite_assembly/README.md) · [Shaft, bearing and plug assembly](examples/upstream_assembly/README.md) · [Test a gear train under load](examples/drivetrain/README.md) · [Start driving during the flight](examples/airground/PARALLEL.md)
 
 ## Explore a recipe
 
@@ -25,17 +34,19 @@ A recipe pairs a simulator with six kinds of resources. The [catalog](catalog/RE
 | Training task | Install the controller, then the battery |
 | Benchmark | Check assembly and driving on fresh scene seeds |
 
-Contributors can keep data in their own GitHub repositories. For a resource with remote files, add `--remote` to `catalog fetch` to retrieve the pinned revision and verify the file sizes and SHA-256 hashes. Entries marked `upstream` point to external work. Their inclusion does not imply local testing or compatibility with this recipe.
+Check the evidence on each card. A source link identifies the original work. A file check verifies its size and digest. Loading a model or stepping a simulator tells you whether it runs. For task results, open the evaluation report and check the conditions and failed trials.
+
+Contributors can keep files in their own repositories. For supported GitHub downloads, `catalog fetch --remote` checks the pinned file's size and SHA-256 digest. Other external links are for reference. Third-party assets retain their own licenses.
 
 ## Run the challenge
 
-Open the [quickstart notebook](https://colab.research.google.com/github/SatoriYoukai/RoboHatchery/blob/main/notebooks/quickstart.ipynb) on a CPU runtime and choose **Runtime → Run all**. For a local run, start in a fresh Python 3.10 environment.
+Open the [assembly notebook](https://colab.research.google.com/github/SatoriYoukai/RoboHatchery/blob/main/notebooks/quickstart.ipynb) on a CPU runtime and choose **Runtime → Run all**. For both local examples, start in a fresh Python 3.12 environment. The assembly example also supports Python 3.10.
 
 ```sh
 git clone https://github.com/SatoriYoukai/RoboHatchery.git
 cd RoboHatchery
 python -m pip install -e ".[video,test]"
-python -m catalog list
+python -m catalog list --kind recipe
 python -m catalog plan gantry-l2
 ```
 
@@ -56,6 +67,18 @@ python -m robotfoundry eval --out runs/demo --level 2 --seed 500 --count 16 --po
 ```
 
 Compare `eval-AB.json` in `runs/registry` and `runs/demo` for individual trials and failure counts. These development seeds are for iteration. Reserve a separate set for final evaluation. To watch one of your trials, rerun the demo with `--out runs/demo` and its seed. The [CLI guide](docs/cli.md) covers baselines and fault tests.
+
+### Try a controller on another robot
+
+The [Panda-to-Fetch experiment](examples/experience/README.md) fits a 3 × 3 matrix to 355 pairs of actions and measured movements from Panda. Fetch uses this matrix to turn the three components of its position error into a movement command. The data and weights are included. Run these commands from the same checkout.
+
+```sh
+python -m pip install -e ".[gymtasks]"
+python -m catalog plan panda-to-fetch
+python -m examples.experience evaluate --out runs/transfer
+```
+
+In the [recorded run](examples/experience/report.json), both the transferred controller and a hand-written proportional rule were on target at step 50 in **32/32** trials. Shuffling the action–movement pairs before fitting gave **0/32**. Sending zero actions gave **1/32**. Both arms take Cartesian movement commands. This test covers reaching only.
 
 ### Train with a coding agent
 
@@ -93,6 +116,8 @@ python -m examples.neural check
 ```
 
 ## Extend the platform
+
+[Try the assembly challenge](CONTRIBUTING.md#challenge-to-recover-the-placement-without-losing-clean-runs) · Improve a retrieval rule with eight demonstrations and check what still works on clean layouts.
 
 Run a [community check](CONTRIBUTING.md#recheck-the-published-weights) on the bundled gantry weights. It prints a short JSON report and sends nothing.
 

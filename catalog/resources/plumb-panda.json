@@ -1,0 +1,42 @@
+{
+  "status": "tested",
+  "verification": "evaluated",
+  "compatibility": [
+    "plumb-panda-20hz"
+  ],
+  "tags": [
+    "plumb-bench",
+    "mujoco",
+    "assembly",
+    "industrial",
+    "cpu"
+  ],
+  "artifacts": [],
+  "evidence": "examples/upstream_assembly/results.json",
+  "maker": "Franka Emika, MuJoCo Menagerie and PLUMB-Bench authors",
+  "version": "da0f152da1b1da321adb6c48c5244ac048b2b662",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/afford_pro/assets/robots/LICENSE",
+  "commands": [
+    "python -m examples.upstream_assembly.run runs/plumb.zip --out runs/plumb-panda.json"
+  ],
+  "kind": "robot",
+  "id": "plumb-panda",
+  "title": "PLUMB-Bench · Franka Panda",
+  "title_zh": "PLUMB-Bench · Franka Panda 机械臂",
+  "summary": "Panda from MuJoCo Menagerie with modified servos, fingertip contact and gravity compensation. The 67 meshes and robot use Apache-2.0. Run in a separate environment.",
+  "summary_zh": "基于 MuJoCo Menagerie 的 Panda，修改了伺服、指尖接触与重力补偿。机器人和 67 个网格采用 Apache-2.0，使用独立环境。",
+  "source": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/afford_pro/assets/robots/NOTICE.md",
+  "requires": [
+    "plumb-mujoco"
+  ],
+  "pins": {
+    "plumb-mujoco": "3.5.0"
+  },
+  "interface": {
+    "observation": "Headless state and privileged simulator access for the scripted oracle",
+    "action": "7-D TCP delta [dx, dy, dz, unused, unused, dyaw, grip]",
+    "timing": "20 Hz control, 25 physics steps per action",
+    "phase": "After seeded reset until all predicates hold or the step budget expires"
+  }
+}

@@ -5,11 +5,16 @@ import json
 import pytest
 
 from catalog.__main__ import main
-from catalog.registry import ROOT, load, resolve, validate
+from catalog.registry import load, resolve, validate
 
 
 def card():
-    return json.loads((ROOT / "catalog/resources/fetch-pick.json").read_text(encoding="utf-8"))
+    return {
+        "id": "fetch-pick", "kind": "task", "title": "Example", "summary": "Test fixture",
+        "version": "1.0", "license": "MIT", "maker": "Test", "status": "upstream",
+        "source": "https://example.org/task", "license_url": "https://example.org/LICENSE",
+        "tags": [], "compatibility": ["test"], "requires": [], "commands": [], "artifacts": [],
+    }
 
 
 @pytest.mark.parametrize(("field", "value"), [

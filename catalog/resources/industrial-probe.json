@@ -1,0 +1,35 @@
+{
+  "id": "industrial-probe",
+  "kind": "benchmark",
+  "preview": "docs/media/industrial-fit.png",
+  "title": "Clearance and force sensitivity",
+  "summary": "64 deterministic trials with paired timesteps and geometry, friction, contact, mass, stiffness and alignment probes. Compare numerical overlap to the radial gap before interpreting a result.",
+  "title_zh": "销孔间隙与接触力敏感性",
+  "summary_zh": "64 个固定工况。检查步长、几何离散、摩擦、接触参数、质量、刚度与对中误差的影响，报告数值穿透相对径向间隙的比例。",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/tree/main/examples/industrial",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "industrial",
+    "assembly",
+    "contact",
+    "cpu"
+  ],
+  "compatibility": [
+    "industrial-press-v1"
+  ],
+  "requires": [
+    "industrial-insert"
+  ],
+  "pins": {
+    "industrial-insert": "0.1.0"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m examples.industrial --suite full --workers 4 --out runs/fit-study"
+  ],
+  "verification": "evaluated",
+  "evidence": "catalog/results/industrial-fit.json"
+}

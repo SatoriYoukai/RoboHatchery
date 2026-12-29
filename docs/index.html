@@ -24,6 +24,7 @@
       <a class="brand" href="#top"><img width="35" height="35" src="site/mark.svg" alt="">RoboHatchery</a>
       <nav aria-label="Sections">
         <a href="#library" data-zh="资源库">Library</a>
+        <a href="guide/" hreflang="zh" data-zh="入门导览">Guide (中文)</a>
         <a href="#challenge" data-zh="装配挑战">Challenge</a>
         <a href="#run" data-zh="快速开始">Quickstart</a>
         <a href="#community" data-zh="参与贡献">Contribute</a>
@@ -57,17 +58,27 @@
     </div>
     <section class="wrap block" id="library">
       <div class="section-title">
-        <h2><span data-zh="资源库">Resource library</span> <span id="count" aria-live="polite"></span></h2>
-        <div class="search">
-          <label><i data-icon="search"></i><input type="search" id="query" placeholder="Search resources" aria-label="Search resources"><kbd>/</kbd></label>
-          <select id="status" aria-label="Filter by source"></select>
+        <div class="library-title">
+          <h2><span data-zh="资源库">Resource library</span> <span id="count" aria-live="polite" aria-atomic="true"></span></h2>
+          <button type="button" id="reset" hidden data-zh="重置">Reset</button>
+        </div>
+        <div class="search" role="search">
+          <label><i data-icon="search"></i><input type="search" id="query" placeholder="Search resources" aria-label="Search resources" autocomplete="off"><kbd>/</kbd></label>
+          <select id="collection" aria-label="Filter by collection"></select>
+          <select id="verification" aria-label="Filter by verification level"></select>
+          <select id="status" aria-label="Filter by status"></select>
         </div>
       </div>
       <div id="filters" class="filters"></div>
-      <div id="cards" class="cards" aria-live="polite">
+      <div id="recipe-modes" class="filters" hidden></div>
+      <div id="cards" class="cards">
         <p class="notice">Loading <a href="catalog.json">catalog.json</a>…</p>
       </div>
-      <button class="button more" id="more" hidden></button>
+      <div class="paging" hidden>
+        <span id="progress" role="status"></span>
+        <button class="button more" id="more" aria-controls="cards"></button>
+        <a class="back" href="#library" data-zh="返回筛选 ↑">Back to filters ↑</a>
+      </div>
       <noscript><a href="https://github.com/SatoriYoukai/RoboHatchery/tree/main/catalog">Open the resource directory on GitHub</a></noscript>
     </section>
     <section id="challenge" class="slate">
@@ -97,6 +108,7 @@
       <div id="quick"></div>
       <div class="links">
         <a class="textlink" id="guide" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/README.md"><span data-zh="使用说明">Read the guide</span><i data-icon="external"></i></a>
+        <a class="textlink" href="guide/" hreflang="zh"><span data-zh="入门导览">Guided tour (中文)</span><i data-icon="right"></i></a>
         <a class="textlink" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/docs/COACH.md"><span data-zh="给编程智能体的练习指引">Agent coaching guide</span><i data-icon="external"></i></a>
       </div>
     </section>
@@ -104,10 +116,11 @@
       <div class="wrap block">
         <div>
           <h2 data-zh="分享你的实验">Share your experiment</h2>
-          <p data-zh="通过拉取请求提交资源清单，或复测现有配方并分享结果。">Submit a resource file in a pull request or share the results of a reproduction.</p>
+          <p data-zh="复跑一条配方，分享命令、种子和结果，失败案例也欢迎。贡献新资源时，请在拉取请求中附上来源、版本和许可证。">Rerun a recipe and share the commands, seed and outcome. Failed runs are welcome. For a new resource, include the source, version and license in your pull request.</p>
+          <a class="textlink" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/CONTRIBUTING.md"><span data-zh="贡献指南与复现实例">Contribution guide and examples</span><i data-icon="external"></i></a>
         </div>
         <div class="actions">
-          <a class="button primary" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/CONTRIBUTING.md"><span data-zh="贡献指南">Contribute</span><i data-icon="external"></i></a>
+          <a class="button primary" href="https://github.com/SatoriYoukai/RoboHatchery/blob/main/catalog/README.md#add-one-resource"><span data-zh="添加资源">Add a resource</span><i data-icon="external"></i></a>
           <a class="button" href="https://github.com/SatoriYoukai/RoboHatchery/issues/new?template=reproduction.md"><span data-zh="反馈复测结果">Report a run</span><i data-icon="external"></i></a>
         </div>
       </div>

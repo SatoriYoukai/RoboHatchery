@@ -1,0 +1,516 @@
+{
+  "defaults": {
+    "kind": "task",
+    "maker": "Google DeepMind",
+    "license": "Apache-2.0",
+    "version": "1.0.34",
+    "status": "tested",
+    "verification": "stepped",
+    "license_url": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/LICENSE",
+    "commands": [],
+    "requires": [
+      "mujoco"
+    ],
+    "artifacts": [],
+    "evidence": "examples/control_suite/report.json",
+    "pins": {
+      "mujoco": "3.3.7"
+    }
+  },
+  "resources": [
+    {
+      "id": "dmc-acrobot",
+      "title": "Control Suite · acrobot",
+      "title_zh": "Control Suite · 欠驱动双摆",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/acrobot.py#L29",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "swingup, swingup_sparse. Action width 1. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 swingup, swingup_sparse。动作维度 1。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain acrobot --steps 32 --seed 42 --out runs/dmc-acrobot"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('acrobot', task).observation_spec()",
+        "action": "Continuous vector of width 1, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-ball-in-cup",
+      "title": "Control Suite · ball in cup",
+      "title_zh": "Control Suite · 杯接小球",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/ball_in_cup.py#L30",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "catch. Action width 2. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 catch。动作维度 2。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain ball_in_cup --steps 32 --seed 42 --out runs/dmc-ball-in-cup"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('ball_in_cup', task).observation_spec()",
+        "action": "Continuous vector of width 2, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-cartpole",
+      "title": "Control Suite · cartpole",
+      "title_zh": "Control Suite · 小车倒立摆",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/cartpole.py#L31",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "balance, balance_sparse, swingup, swingup_sparse, three_poles, two_poles. Action width 1. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 balance, balance_sparse, swingup, swingup_sparse, three_poles, two_poles。动作维度 1。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain cartpole --steps 32 --seed 42 --out runs/dmc-cartpole"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('cartpole', task).observation_spec()",
+        "action": "Continuous vector of width 1, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-cheetah",
+      "title": "Control Suite · cheetah",
+      "title_zh": "Control Suite · 平面奔跑",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/cheetah.py#L34",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "run. Action width 6. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 run。动作维度 6。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain cheetah --steps 32 --seed 42 --out runs/dmc-cheetah"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('cheetah', task).observation_spec()",
+        "action": "Continuous vector of width 6, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-dog",
+      "title": "Control Suite · dog",
+      "title_zh": "Control Suite · 仿生犬",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/dog.py#L56",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "fetch, run, stand, trot, walk. Action width 38. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 fetch, run, stand, trot, walk。动作维度 38。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain dog --steps 32 --seed 42 --out runs/dmc-dog"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('dog', task).observation_spec()",
+        "action": "Continuous vector of width 38, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-finger",
+      "title": "Control Suite · finger",
+      "title_zh": "Control Suite · 指尖旋转",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/finger.py#L41",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "spin, turn_easy, turn_hard. Action width 2. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 spin, turn_easy, turn_hard。动作维度 2。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain finger --steps 32 --seed 42 --out runs/dmc-finger"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('finger', task).observation_spec()",
+        "action": "Continuous vector of width 2, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-fish",
+      "title": "Control Suite · fish",
+      "title_zh": "Control Suite · 鱼体姿态与游动",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/fish.py#L38",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "swim, upright. Action width 5. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 swim, upright。动作维度 5。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain fish --steps 32 --seed 42 --out runs/dmc-fish"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('fish', task).observation_spec()",
+        "action": "Continuous vector of width 5, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-hopper",
+      "title": "Control Suite · hopper",
+      "title_zh": "Control Suite · 单腿跳跃",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/hopper.py#L30",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "hop, stand. Action width 4. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 hop, stand。动作维度 4。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain hopper --steps 32 --seed 42 --out runs/dmc-hopper"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('hopper', task).observation_spec()",
+        "action": "Continuous vector of width 4, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-humanoid",
+      "title": "Control Suite · humanoid",
+      "title_zh": "Control Suite · 人形步态",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/humanoid.py#L40",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "run, run_pure_state, stand, walk. Action width 21. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 run, run_pure_state, stand, walk。动作维度 21。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain humanoid --steps 32 --seed 42 --out runs/dmc-humanoid"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('humanoid', task).observation_spec()",
+        "action": "Continuous vector of width 21, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-humanoid-cmu",
+      "title": "Control Suite · humanoid CMU",
+      "title_zh": "Control Suite · CMU 人形步态",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/humanoid_CMU.py#L39",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "run, stand, walk. Action width 56. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 run, stand, walk。动作维度 56。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain humanoid_CMU --steps 32 --seed 42 --out runs/dmc-humanoid-cmu"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('humanoid_CMU', task).observation_spec()",
+        "action": "Continuous vector of width 56, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-lqr",
+      "title": "Control Suite · lqr",
+      "title_zh": "Control Suite · 线性二次调节",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/lqr.py#L34",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "lqr_2_1, lqr_6_2. Action width 1/2. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 lqr_2_1, lqr_6_2。动作维度 1/2。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain lqr --steps 32 --seed 42 --out runs/dmc-lqr"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('lqr', task).observation_spec()",
+        "action": "Continuous vector of width 1/2, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-manipulator",
+      "title": "Control Suite · manipulator",
+      "title_zh": "Control Suite · 机械臂搬运与插入",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/manipulator.py#L43",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "bring_ball, bring_peg, insert_ball, insert_peg. Action width 5. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 bring_ball, bring_peg, insert_ball, insert_peg。动作维度 5。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain manipulator --steps 32 --seed 42 --out runs/dmc-manipulator"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('manipulator', task).observation_spec()",
+        "action": "Continuous vector of width 5, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-pendulum",
+      "title": "Control Suite · pendulum",
+      "title_zh": "Control Suite · 单摆起立",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/pendulum.py#L32",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "swingup. Action width 1. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 swingup。动作维度 1。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain pendulum --steps 32 --seed 42 --out runs/dmc-pendulum"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('pendulum', task).observation_spec()",
+        "action": "Continuous vector of width 1, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-point-mass",
+      "title": "Control Suite · point mass",
+      "title_zh": "Control Suite · 质点到达",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/point_mass.py#L30",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "easy, hard. Action width 2. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 easy, hard。动作维度 2。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain point_mass --steps 32 --seed 42 --out runs/dmc-point-mass"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('point_mass', task).observation_spec()",
+        "action": "Continuous vector of width 2, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-quadruped",
+      "title": "Control Suite · quadruped",
+      "title_zh": "Control Suite · 四足运动",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/quadruped.py#L52",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "escape, fetch, run, walk. Action width 12. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 escape, fetch, run, walk。动作维度 12。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain quadruped --steps 32 --seed 42 --out runs/dmc-quadruped"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('quadruped', task).observation_spec()",
+        "action": "Continuous vector of width 12, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-reacher",
+      "title": "Control Suite · reacher",
+      "title_zh": "Control Suite · 平面臂到达",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/reacher.py#L29",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "easy, hard. Action width 2. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 easy, hard。动作维度 2。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain reacher --steps 32 --seed 42 --out runs/dmc-reacher"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('reacher', task).observation_spec()",
+        "action": "Continuous vector of width 2, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-stacker",
+      "title": "Control Suite · stacker",
+      "title_zh": "Control Suite · 机械臂堆叠",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/stacker.py#L38",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "stack_2, stack_4. Action width 5. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 stack_2, stack_4。动作维度 5。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain stacker --steps 32 --seed 42 --out runs/dmc-stacker"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('stacker', task).observation_spec()",
+        "action": "Continuous vector of width 5, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-swimmer",
+      "title": "Control Suite · swimmer",
+      "title_zh": "Control Suite · 多节游动",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/swimmer.py#L32",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "swimmer15, swimmer6. Action width 5/14. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 swimmer15, swimmer6。动作维度 5/14。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain swimmer --steps 32 --seed 42 --out runs/dmc-swimmer"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('swimmer', task).observation_spec()",
+        "action": "Continuous vector of width 5/14, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    },
+    {
+      "id": "dmc-walker",
+      "title": "Control Suite · walker",
+      "title_zh": "Control Suite · 双足行走",
+      "source": "https://github.com/google-deepmind/dm_control/blob/3831fa523c160fe653d83a829d0a0c59715f5725/dm_control/suite/walker.py#L40",
+      "tags": [
+        "dm-control",
+        "mujoco",
+        "continuous-control",
+        "trajectory"
+      ],
+      "summary": "run, stand, walk. Action width 6. Record 32 random steps per task with the dmc extra. Each trace was read back. No policy score or completion claim.",
+      "summary_zh": "任务 run, stand, walk。动作维度 6。安装 dmc 可选依赖后可导出轨迹。已为每个任务随机控制 32 步并读回数据，未评测策略或任务达成。",
+      "compatibility": [
+        "dmc-suite"
+      ],
+      "commands": [
+        "python -m examples.control_suite.record --domain walker --steps 32 --seed 42 --out runs/dmc-walker"
+      ],
+      "interface": {
+        "observation": "Named arrays from suite.load('walker', task).observation_spec()",
+        "action": "Continuous vector of width 6, bounds from action_spec()",
+        "phase": "No external phase",
+        "timing": "Per-task control_dt in the report"
+      }
+    }
+  ]
+}

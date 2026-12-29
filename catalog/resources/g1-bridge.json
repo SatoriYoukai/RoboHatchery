@@ -36,5 +36,6 @@
     "action": "continuous_actions float32[1,29], neutral + 0.5 times output in rad, joint names in examples/bridge/report.json",
     "phase": "1.5 Hz periodic clock",
     "timing": "50 Hz control, 500 Hz physics"
-  }
+  },
+  "verification": "evaluated"
 }

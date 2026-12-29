@@ -1,0 +1,36 @@
+{
+  "status": "tested",
+  "verification": "evaluated",
+  "compatibility": [
+    "plumb-panda-20hz"
+  ],
+  "tags": [
+    "plumb-bench",
+    "mujoco",
+    "assembly",
+    "industrial",
+    "cpu"
+  ],
+  "artifacts": [],
+  "evidence": "examples/upstream_assembly/results.json",
+  "maker": "PLUMB-Bench authors",
+  "version": "da0f152da1b1da321adb6c48c5244ac048b2b662",
+  "license": "MIT",
+  "license_url": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/LICENSE",
+  "commands": [
+    "python -m examples.upstream_assembly.run runs/plumb.zip --tasks 1 --out runs/plumb-shaft.json"
+  ],
+  "kind": "task",
+  "id": "plumb-shaft",
+  "title": "PLUMB-Bench 1 · Shaft seating",
+  "title_zh": "PLUMB-Bench 1 · 轴入孔",
+  "summary": "Release the lifted shaft into the jig bore within 2 mm laterally. 400 control steps. Separate environment. Apache-2.0 Panda model. See examples/upstream_assembly/README.md for the pinned archive.",
+  "summary_zh": "抬起传动轴，插入夹具孔后松手。水平容差 2 毫米，最多 400 步。需要独立环境。Panda 模型采用 Apache-2.0。请按 examples/upstream_assembly/README.md 下载指定版本的压缩包。",
+  "source": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/afford_pro/bench/tasks/d1_industrial.py",
+  "requires": [
+    "plumb-panda"
+  ],
+  "pins": {
+    "plumb-panda": "da0f152da1b1da321adb6c48c5244ac048b2b662"
+  }
+}

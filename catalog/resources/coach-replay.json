@@ -28,5 +28,6 @@
   "commands": [
     "python -m robotfoundry.coach --out runs/replay replay examples/coach/recipe.json"
   ],
-  "evidence": "examples/coach/recipe.json"
+  "evidence": "examples/coach/recipe.json",
+  "verification": "evaluated"
 }

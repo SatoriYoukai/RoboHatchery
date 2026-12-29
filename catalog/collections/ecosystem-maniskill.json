@@ -1,0 +1,672 @@
+{
+  "defaults": {
+    "kind": "task",
+    "maker": "ManiSkill",
+    "license": "Apache-2.0",
+    "version": "3.0.1",
+    "status": "upstream",
+    "verification": "source",
+    "license_url": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/LICENSE",
+    "commands": [],
+    "requires": [],
+    "artifacts": []
+  },
+  "resources": [
+    {
+      "id": "maniskill-ant",
+      "title": "ManiSkill · MS-AntWalk-v1",
+      "title_zh": "ManiSkill · 四足运动控制",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/control/ant.py#L297",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "control"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID MS-AntWalk-v1. Cap 1000 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 MS-AntWalk-v1 查找。上限 1000 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-ant"
+      ]
+    },
+    {
+      "id": "maniskill-assembling-kits",
+      "title": "ManiSkill · AssemblingKits-v1",
+      "title_zh": "ManiSkill · 套件形状装配",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/assembling_kits.py#L22",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID AssemblingKits-v1. Cap 200 steps. Declared asset IDs: assembling_kits. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 AssemblingKits-v1 查找。上限 200 步。 注册时声明了资源 assembling_kits。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-assembling-kits"
+      ]
+    },
+    {
+      "id": "maniskill-draw-svg",
+      "title": "ManiSkill · DrawSVG-v1",
+      "title_zh": "ManiSkill · 绘制 SVG 轮廓",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/drawing/draw_svg.py#L19",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "drawing"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID DrawSVG-v1. Cap 500 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 DrawSVG-v1 查找。上限 500 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-draw-svg"
+      ]
+    },
+    {
+      "id": "maniskill-draw-triangle",
+      "title": "ManiSkill · DrawTriangle-v1",
+      "title_zh": "ManiSkill · 绘制三角形",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/drawing/draw_triangle.py#L21",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "drawing"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID DrawTriangle-v1. Cap 300 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 DrawTriangle-v1 查找。上限 300 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-draw-triangle"
+      ]
+    },
+    {
+      "id": "maniskill-ee-pose",
+      "title": "ManiSkill · PDEEPoseController",
+      "title_zh": "ManiSkill · 末端位姿目标",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_ee_pose.py#L197",
+      "tags": [
+        "maniskill",
+        "pd-control"
+      ],
+      "summary": "PDEEPoseController sets Cartesian pose targets. Check PDEEPoseControllerConfig for limits and joint names. Controller source only.",
+      "summary_zh": "用 PDEEPoseController 设置末端位姿目标，关节与限制见 PDEEPoseControllerConfig。仅收录控制器源码。",
+      "compatibility": [
+        "maniskill-ee-pose"
+      ],
+      "kind": "architecture"
+    },
+    {
+      "id": "maniskill-ee-position",
+      "title": "ManiSkill · PDEEPosController",
+      "title_zh": "ManiSkill · 末端位置目标",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_ee_pose.py#L25",
+      "tags": [
+        "maniskill",
+        "pd-control"
+      ],
+      "summary": "PDEEPosController sets Cartesian position targets. Check PDEEPosControllerConfig for limits and joint names. Controller source only.",
+      "summary_zh": "用 PDEEPosController 设置末端位置目标，关节与限制见 PDEEPosControllerConfig。仅收录控制器源码。",
+      "compatibility": [
+        "maniskill-ee-position"
+      ],
+      "kind": "architecture"
+    },
+    {
+      "id": "maniskill-fmb",
+      "title": "ManiSkill · FMBAssembly1Easy-v1",
+      "title_zh": "ManiSkill · FMB 配件装配",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/fmb/fmb.py#L20",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "fmb"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID FMBAssembly1Easy-v1. Cap 500 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 FMBAssembly1Easy-v1 查找。上限 500 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-fmb"
+      ]
+    },
+    {
+      "id": "maniskill-grasp-cube",
+      "title": "ManiSkill · SO100GraspCube-v1",
+      "title_zh": "ManiSkill · SO100 数字孪生抓取",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/digital_twins/so100_arm/grasp_cube.py#L56",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "digital-twins"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID SO100GraspCube-v1. Cap 64 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 SO100GraspCube-v1 查找。上限 64 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-grasp-cube"
+      ]
+    },
+    {
+      "id": "maniskill-hopper",
+      "title": "ManiSkill · MS-HopperStand-v1",
+      "title_zh": "ManiSkill · 单腿站立控制",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/control/hopper.py#L217",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "control"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID MS-HopperStand-v1. Cap 600 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 MS-HopperStand-v1 查找。上限 600 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-hopper"
+      ]
+    },
+    {
+      "id": "maniskill-humanoid",
+      "title": "ManiSkill · MS-HumanoidStand-v1",
+      "title_zh": "ManiSkill · 人形运动控制",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/control/humanoid.py#L284",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "control"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID MS-HumanoidStand-v1. Cap 1000 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 MS-HumanoidStand-v1 查找。上限 1000 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-humanoid"
+      ]
+    },
+    {
+      "id": "maniskill-humanoid-pick-place",
+      "title": "ManiSkill · UnitreeG1PlaceAppleInBowl-v1",
+      "title_zh": "ManiSkill · 人形机器人将苹果放入碗中",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/humanoid/humanoid_pick_place.py#L209",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "humanoid"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID UnitreeG1PlaceAppleInBowl-v1. Cap 100 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 UnitreeG1PlaceAppleInBowl-v1 查找。上限 100 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-humanoid-pick-place"
+      ]
+    },
+    {
+      "id": "maniskill-humanoid-stand",
+      "title": "ManiSkill · UnitreeH1Stand-v1",
+      "title_zh": "ManiSkill · 人形机器人站立",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/humanoid/humanoid_stand.py#L66",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "humanoid"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID UnitreeH1Stand-v1. Cap 1000 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 UnitreeH1Stand-v1 查找。上限 1000 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-humanoid-stand"
+      ]
+    },
+    {
+      "id": "maniskill-insert-flower",
+      "title": "ManiSkill · InsertFlower-v1",
+      "title_zh": "ManiSkill · 灵巧手插花",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/dexterity/insert_flower.py#L19",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "dexterity"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID InsertFlower-v1. Cap 300 steps. Declared asset IDs: oakink-v2. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 InsertFlower-v1 查找。上限 300 步。 注册时声明了资源 oakink-v2。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-insert-flower"
+      ]
+    },
+    {
+      "id": "maniskill-lift-peg-upright",
+      "title": "ManiSkill · LiftPegUpright-v1",
+      "title_zh": "ManiSkill · 夹取并立起销钉",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/lift_peg_upright.py#L21",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID LiftPegUpright-v1. Cap 50 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 LiftPegUpright-v1 查找。上限 50 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-lift-peg-upright"
+      ]
+    },
+    {
+      "id": "maniskill-open-cabinet-drawer",
+      "title": "ManiSkill · OpenCabinetDrawer-v1",
+      "title_zh": "ManiSkill · 移动操作开抽屉",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/mobile_manipulation/open_cabinet_drawer.py#L28",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "mobile-manipulation"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID OpenCabinetDrawer-v1. Cap 100 steps. Declared asset IDs: partnet_mobility_cabinet. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 OpenCabinetDrawer-v1 查找。上限 100 步。 注册时声明了资源 partnet_mobility_cabinet。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-open-cabinet-drawer"
+      ]
+    },
+    {
+      "id": "maniskill-pd-base",
+      "title": "ManiSkill · PDBaseVelController",
+      "title_zh": "ManiSkill · 底盘速度目标",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_base_vel.py#L10",
+      "tags": [
+        "maniskill",
+        "pd-control"
+      ],
+      "summary": "PDBaseVelController sets base velocities. Check PDBaseVelControllerConfig for limits and joint names. Controller source only.",
+      "summary_zh": "用 PDBaseVelController 设置底盘速度目标，关节与限制见 PDBaseVelControllerConfig。仅收录控制器源码。",
+      "compatibility": [
+        "maniskill-pd-base"
+      ],
+      "kind": "architecture"
+    },
+    {
+      "id": "maniskill-pd-velocity",
+      "title": "ManiSkill · PDJointVelController",
+      "title_zh": "ManiSkill · 关节速度目标",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/agents/controllers/pd_joint_vel.py#L13",
+      "tags": [
+        "maniskill",
+        "pd-control"
+      ],
+      "summary": "PDJointVelController sets joint velocity targets. Check PDJointVelControllerConfig for limits and joint names. Controller source only.",
+      "summary_zh": "用 PDJointVelController 设置关节速度目标，关节与限制见 PDJointVelControllerConfig。仅收录控制器源码。",
+      "compatibility": [
+        "maniskill-pd-velocity"
+      ],
+      "kind": "architecture"
+    },
+    {
+      "id": "maniskill-peg-insertion-side",
+      "title": "ManiSkill · PegInsertionSide-v1",
+      "title_zh": "ManiSkill · 侧向插销",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/peg_insertion_side.py#L50",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PegInsertionSide-v1. Cap 100 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PegInsertionSide-v1 查找。上限 100 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-peg-insertion-side"
+      ]
+    },
+    {
+      "id": "maniskill-pick-clutter-ycb",
+      "title": "ManiSkill · PickClutterYCB-v1",
+      "title_zh": "ManiSkill · 杂物堆目标抓取",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/pick_clutter_ycb.py#L190",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PickClutterYCB-v1. Cap 100 steps. Declared asset IDs: ycb, pick_clutter_ycb_configs. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PickClutterYCB-v1 查找。上限 100 步。 注册时声明了资源 ycb, pick_clutter_ycb_configs。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-pick-clutter-ycb"
+      ]
+    },
+    {
+      "id": "maniskill-pick-cube",
+      "title": "ManiSkill · PickCube-v1",
+      "title_zh": "ManiSkill · 抓取方块并移至目标",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/pick_cube.py#L33",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PickCube-v1. Cap 50 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PickCube-v1 查找。上限 50 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-pick-cube"
+      ]
+    },
+    {
+      "id": "maniskill-pick-single-ycb",
+      "title": "ManiSkill · PickSingleYCB-v1",
+      "title_zh": "ManiSkill · 单个 YCB 物体抓取",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/pick_single_ycb.py#L26",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PickSingleYCB-v1. Cap 50 steps. Declared asset IDs: ycb. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PickSingleYCB-v1 查找。上限 50 步。 注册时声明了资源 ycb。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-pick-single-ycb"
+      ]
+    },
+    {
+      "id": "maniskill-place-sphere",
+      "title": "ManiSkill · PlaceSphere-v1",
+      "title_zh": "ManiSkill · 放置球体",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/place_sphere.py#L23",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PlaceSphere-v1. Cap 50 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PlaceSphere-v1 查找。上限 50 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-place-sphere"
+      ]
+    },
+    {
+      "id": "maniskill-plug-charger",
+      "title": "ManiSkill · PlugCharger-v1",
+      "title_zh": "ManiSkill · 插入充电器",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/plug_charger.py#L20",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PlugCharger-v1. Cap 200 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PlugCharger-v1 查找。上限 200 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-plug-charger"
+      ]
+    },
+    {
+      "id": "maniskill-poke-cube",
+      "title": "ManiSkill · PokeCube-v1",
+      "title_zh": "ManiSkill · 用工具拨动方块",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/poke_cube.py#L20",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PokeCube-v1. Cap 50 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PokeCube-v1 查找。上限 50 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-poke-cube"
+      ]
+    },
+    {
+      "id": "maniskill-pull-cube",
+      "title": "ManiSkill · PullCube-v1",
+      "title_zh": "ManiSkill · 拉动方块",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/pull_cube.py#L20",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PullCube-v1. Cap 50 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PullCube-v1 查找。上限 50 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-pull-cube"
+      ]
+    },
+    {
+      "id": "maniskill-pull-cube-tool",
+      "title": "ManiSkill · PullCubeTool-v1",
+      "title_zh": "ManiSkill · 用工具拉动方块",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/pull_cube_tool.py#L19",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PullCubeTool-v1. Cap 100 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PullCubeTool-v1 查找。上限 100 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-pull-cube-tool"
+      ]
+    },
+    {
+      "id": "maniskill-push-cube",
+      "title": "ManiSkill · PushCube-v1",
+      "title_zh": "ManiSkill · 推动方块",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/push_cube.py#L37",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PushCube-v1. Cap 50 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PushCube-v1 查找。上限 50 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-push-cube"
+      ]
+    },
+    {
+      "id": "maniskill-push-t",
+      "title": "ManiSkill · PushT-v1",
+      "title_zh": "ManiSkill · 推动 T 形物体",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/push_t.py#L65",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PushT-v1. Cap 100 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PushT-v1 查找。上限 100 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-push-t"
+      ]
+    },
+    {
+      "id": "maniskill-put-on-in-scene",
+      "title": "ManiSkill · PutCarrotOnPlateInScene-v1",
+      "title_zh": "ManiSkill · Bridge 场景物体放置",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/digital_twins/bridge_dataset_eval/put_on_in_scene.py#L12",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "digital-twins"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID PutCarrotOnPlateInScene-v1. Cap 60 steps. Declared asset IDs: bridge_v2_real2sim. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 PutCarrotOnPlateInScene-v1 查找。上限 60 步。 注册时声明了资源 bridge_v2_real2sim。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-put-on-in-scene"
+      ]
+    },
+    {
+      "id": "maniskill-quadruped-reach",
+      "title": "ManiSkill · AnymalC-Reach-v1",
+      "title_zh": "ManiSkill · 四足机器人到达目标",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/quadruped/quadruped_reach.py#L160",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "quadruped"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID AnymalC-Reach-v1. Cap 200 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 AnymalC-Reach-v1 查找。上限 200 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-quadruped-reach"
+      ]
+    },
+    {
+      "id": "maniskill-quadruped-spin",
+      "title": "ManiSkill · AnymalC-Spin-v1",
+      "title_zh": "ManiSkill · 四足机器人旋转",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/quadruped/quadruped_spin.py#L128",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "quadruped"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID AnymalC-Spin-v1. Cap 200 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 AnymalC-Spin-v1 查找。上限 200 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-quadruped-spin"
+      ]
+    },
+    {
+      "id": "maniskill-roll-ball",
+      "title": "ManiSkill · RollBall-v1",
+      "title_zh": "ManiSkill · 滚动小球",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/roll_ball.py#L20",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID RollBall-v1. Cap 80 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 RollBall-v1 查找。上限 80 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-roll-ball"
+      ]
+    },
+    {
+      "id": "maniskill-rotate-cube",
+      "title": "ManiSkill · TriFingerRotateCubeLevel0-v1",
+      "title_zh": "ManiSkill · 三指手调整方块姿态",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/rotate_cube.py#L351",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "rotate-cube"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID TriFingerRotateCubeLevel0-v1. Cap 250 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 TriFingerRotateCubeLevel0-v1 查找。上限 250 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-rotate-cube"
+      ]
+    },
+    {
+      "id": "maniskill-rotate-single-object-in-hand",
+      "title": "ManiSkill · RotateSingleObjectInHandLevel0-v1",
+      "title_zh": "ManiSkill · 手内物体旋转",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/dexterity/rotate_single_object_in_hand.py#L333",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "dexterity"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID RotateSingleObjectInHandLevel0-v1. Cap 300 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 RotateSingleObjectInHandLevel0-v1 查找。上限 300 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-rotate-single-object-in-hand"
+      ]
+    },
+    {
+      "id": "maniskill-rotate-valve",
+      "title": "ManiSkill · RotateValveLevel0-v1",
+      "title_zh": "ManiSkill · 灵巧手旋转阀门",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/dexterity/rotate_valve.py#L255",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "dexterity"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID RotateValveLevel0-v1. Cap 80 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 RotateValveLevel0-v1 查找。上限 80 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-rotate-valve"
+      ]
+    },
+    {
+      "id": "maniskill-stack-cube",
+      "title": "ManiSkill · StackCube-v1",
+      "title_zh": "ManiSkill · 堆叠方块",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/stack_cube.py#L18",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID StackCube-v1. Cap 50 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 StackCube-v1 查找。上限 50 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-stack-cube"
+      ]
+    },
+    {
+      "id": "maniskill-stack-pyramid",
+      "title": "ManiSkill · StackPyramid-v1",
+      "title_zh": "ManiSkill · 金字塔堆叠",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/stack_pyramid.py#L23",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID StackPyramid-v1. Cap 250 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 StackPyramid-v1 查找。上限 250 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-stack-pyramid"
+      ]
+    },
+    {
+      "id": "maniskill-transport-box",
+      "title": "ManiSkill · UnitreeG1TransportBox-v1",
+      "title_zh": "ManiSkill · 人形机器人搬箱",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/humanoid/transport_box.py#L24",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "humanoid"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID UnitreeG1TransportBox-v1. Cap 100 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 UnitreeG1TransportBox-v1 查找。上限 100 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-transport-box"
+      ]
+    },
+    {
+      "id": "maniskill-turn-faucet",
+      "title": "ManiSkill · TurnFaucet-v1",
+      "title_zh": "ManiSkill · 转动水龙头",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/turn_faucet.py#L23",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID TurnFaucet-v1. Cap 200 steps. Declared asset IDs: partnet_mobility_faucet. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 TurnFaucet-v1 查找。上限 200 步。 注册时声明了资源 partnet_mobility_faucet。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-turn-faucet"
+      ]
+    },
+    {
+      "id": "maniskill-two-robot-pick-cube",
+      "title": "ManiSkill · TwoRobotPickCube-v1",
+      "title_zh": "ManiSkill · 双臂协作搬运方块",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/two_robot_pick_cube.py#L20",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID TwoRobotPickCube-v1. Cap 100 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 TwoRobotPickCube-v1 查找。上限 100 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-two-robot-pick-cube"
+      ]
+    },
+    {
+      "id": "maniskill-two-robot-stack-cube",
+      "title": "ManiSkill · TwoRobotStackCube-v1",
+      "title_zh": "ManiSkill · 双臂协作堆叠",
+      "source": "https://github.com/mani-skill/ManiSkill/blob/a4a4f9272ad64b1564035874b605ceb687b63ed8/mani_skill/envs/tasks/tabletop/two_robot_stack_cube.py#L21",
+      "tags": [
+        "maniskill",
+        "sapien",
+        "tabletop"
+      ],
+      "summary": "Import mani_skill.envs and use Gymnasium ID TwoRobotStackCube-v1. Cap 100 steps. Source only. The README specifies CC BY-NC 4.0 for assets. Check individual terms.",
+      "summary_zh": "导入 mani_skill.envs，按 Gymnasium 标识 TwoRobotStackCube-v1 查找。上限 100 步。仅收录源码。上游说明资产采用 CC BY-NC 4.0，使用前另核各项许可。",
+      "compatibility": [
+        "maniskill-two-robot-stack-cube"
+      ]
+    }
+  ]
+}

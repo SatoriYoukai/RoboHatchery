@@ -19,5 +19,6 @@
   ],
   "status": "upstream",
   "artifacts": [],
-  "commands": []
+  "commands": [],
+  "verification": "source"
 }

@@ -1,0 +1,47 @@
+{
+  "status": "tested",
+  "verification": "evaluated",
+  "compatibility": [
+    "plumb-panda-20hz"
+  ],
+  "tags": [
+    "plumb-bench",
+    "mujoco",
+    "assembly",
+    "industrial",
+    "cpu"
+  ],
+  "artifacts": [],
+  "evidence": "examples/upstream_assembly/results.json",
+  "maker": "PLUMB-Bench authors",
+  "version": "da0f152da1b1da321adb6c48c5244ac048b2b662",
+  "license": "MIT",
+  "license_url": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/LICENSE",
+  "commands": [
+    "python -m examples.upstream_assembly.run runs/plumb.zip --out runs/plumb-replay.json"
+  ],
+  "kind": "benchmark",
+  "id": "plumb-replay",
+  "title": "PLUMB-Bench · industrial replay probe",
+  "title_zh": "PLUMB-Bench · 工业装配动作回放",
+  "summary": "One seed pair per task across three tasks. Replay passed 3/3 original scenes and 1/9 changed conditions. Privileged closed-loop control passed 9/9 changed conditions. Separate environment and verified archive required.",
+  "summary_zh": "三个任务各一对种子。回放在原场景通过 3/3，条件改变后通过 1/9。能读仿真内部状态的闭环脚本在改变后通过 9/9。需要独立环境和校验过的上游压缩包。",
+  "source": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/scripts/diagnostic_probes.py",
+  "requires": [
+    "plumb-shaft",
+    "plumb-clamp",
+    "plumb-plug"
+  ],
+  "pins": {
+    "plumb-shaft": "da0f152da1b1da321adb6c48c5244ac048b2b662",
+    "plumb-clamp": "da0f152da1b1da321adb6c48c5244ac048b2b662",
+    "plumb-plug": "da0f152da1b1da321adb6c48c5244ac048b2b662"
+  },
+  "external_artifacts": [
+    {
+      "url": "https://codeload.github.com/Physical-Super-Intelligence/PLUMB_Bench/zip/da0f152da1b1da321adb6c48c5244ac048b2b662",
+      "bytes": 14522218,
+      "sha256": "acb32e8b935d3ddbc629f6bf4b9d7e08a340735ca9310e34c05922af7411bf5c"
+    }
+  ]
+}

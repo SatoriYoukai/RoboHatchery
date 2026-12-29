@@ -1,0 +1,34 @@
+{
+  "id": "industrial-press",
+  "kind": "robot",
+  "title": "Cartesian insertion test rig",
+  "summary": "Three translational axes drive a rigidly mounted chamfered tool against a faceted bore. Geometry follows published peg and hole dimensions. The effective drive dynamics are hypothetical.",
+  "title_zh": "三轴插装试验台",
+  "summary_zh": "由三轴位置伺服驱动倒角销。销孔尺寸参考公开实验，驱动惯量与刚度为假设值。",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/tree/main/examples/industrial",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "industrial",
+    "assembly",
+    "contact",
+    "cpu"
+  ],
+  "compatibility": [
+    "industrial-press-v1"
+  ],
+  "requires": [
+    "mujoco"
+  ],
+  "pins": {
+    "mujoco": "3.3.7"
+  },
+  "artifacts": [],
+  "commands": [
+    "python -m examples.industrial --out runs/insert"
+  ],
+  "verification": "stepped",
+  "evidence": "catalog/results/industrial-fit.json"
+}

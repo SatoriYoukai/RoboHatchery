@@ -1,0 +1,36 @@
+{
+  "status": "tested",
+  "verification": "evaluated",
+  "compatibility": [
+    "plumb-panda-20hz"
+  ],
+  "tags": [
+    "plumb-bench",
+    "mujoco",
+    "assembly",
+    "industrial",
+    "cpu"
+  ],
+  "artifacts": [],
+  "evidence": "examples/upstream_assembly/results.json",
+  "maker": "PLUMB-Bench authors",
+  "version": "da0f152da1b1da321adb6c48c5244ac048b2b662",
+  "license": "MIT",
+  "license_url": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/LICENSE",
+  "commands": [
+    "python -m examples.upstream_assembly.run runs/plumb.zip --tasks 151 --out runs/plumb-clamp.json"
+  ],
+  "kind": "task",
+  "id": "plumb-clamp",
+  "title": "PLUMB-Bench 151 · Shaft, bearing and vise",
+  "title_zh": "PLUMB-Bench 151 · 轴、轴承环与台钳",
+  "summary": "Seat the shaft, slide the bearing ring over it and close the vise. Lateral tolerances 2 and 6 mm. 900 control steps. Separate environment. Apache-2.0 Panda model. See examples/upstream_assembly/README.md for the pinned archive.",
+  "summary_zh": "轴入孔、套入轴承环、合上台钳。水平容差分别为 2 和 6 毫米，最多 900 步。需要独立环境。Panda 模型采用 Apache-2.0。请按 examples/upstream_assembly/README.md 下载指定版本的压缩包。",
+  "source": "https://github.com/Physical-Super-Intelligence/PLUMB_Bench/blob/da0f152da1b1da321adb6c48c5244ac048b2b662/afford_pro/bench/tasks/d6_precision_chaining.py",
+  "requires": [
+    "plumb-panda"
+  ],
+  "pins": {
+    "plumb-panda": "da0f152da1b1da321adb6c48c5244ac048b2b662"
+  }
+}

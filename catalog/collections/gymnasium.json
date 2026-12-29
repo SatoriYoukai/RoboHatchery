@@ -1,0 +1,367 @@
+{
+  "defaults": {
+    "kind": "task",
+    "maker": "Farama Foundation",
+    "version": "1.4.3",
+    "status": "tested",
+    "verification": "evaluated",
+    "requires": [
+      "mujoco"
+    ],
+    "pins": {
+      "mujoco": "3.3.7"
+    },
+    "artifacts": [],
+    "evidence": "examples/gymtasks/results.json"
+  },
+  "resources": [
+    {
+      "id": "fetch-reach",
+      "title": "Fetch · Reach",
+      "title_zh": "Fetch · 末端到点",
+      "summary": "Move a gripper to a 3D target. FetchReach-v4. Final successes using random actions 0/8 and scripted feedback 8/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "把夹爪移到三维目标点。FetchReach-v4。8 个种子的最终成功数为随机动作 0/8，脚本控制 8/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/fetch/reach.py",
+      "license": "MIT",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "compatibility": [
+        "fetch-reach-v4",
+        "panda-to-fetch-xyz"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "fetch",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task fetch-reach"
+      ]
+    },
+    {
+      "id": "fetch-push",
+      "title": "Fetch · Push",
+      "title_zh": "Fetch · 推方块",
+      "summary": "Push a cube across a table with the gripper locked. FetchPush-v4. Final successes using random actions 1/8 and scripted feedback 8/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "夹爪锁定后把桌上的方块推到目标位置。FetchPush-v4。8 个种子的最终成功数为随机动作 1/8，脚本控制 8/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/fetch/push.py",
+      "license": "MIT",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "compatibility": [
+        "fetch-push-v4"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "fetch",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task fetch-push"
+      ]
+    },
+    {
+      "id": "fetch-slide",
+      "title": "Fetch · Slide",
+      "title_zh": "Fetch · 滑盘",
+      "summary": "Strike a puck so it stops near a distant target. The script entered the goal in 3 trials but overshot. FetchSlide-v4. Final successes using random actions 0/8 and scripted feedback 0/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "击打圆盘让它停在远处的目标区。脚本有 3 次中途命中，但随后滑出。FetchSlide-v4。8 个种子的最终成功数为随机动作 0/8，脚本控制 0/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/fetch/slide.py",
+      "license": "MIT",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "compatibility": [
+        "fetch-slide-v4"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "fetch",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task fetch-slide"
+      ]
+    },
+    {
+      "id": "shadow-reach",
+      "title": "Shadow Hand · Reach",
+      "title_zh": "Shadow Hand · 指尖到点",
+      "summary": "Bring fingertips together at specified positions with a 20-action hand. HandReach-v3. Random actions only. Final hits 0/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "用 20 维控制让多个指尖在目标位置会合。HandReach-v3。只测了随机动作，最终成功 0/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/shadow_dexterous_hand/reach.py",
+      "license": "MIT",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "compatibility": [
+        "shadow-reach-v3"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "shadow",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task shadow-reach"
+      ]
+    },
+    {
+      "id": "shadow-block",
+      "title": "Shadow Hand · Tactile block",
+      "title_zh": "Shadow Hand · 触觉方块",
+      "summary": "Change a block’s pose with 92 continuous touch channels in the observation. HandManipulateBlock_ContinuousTouchSensors-v1. Random actions only. Final hits 0/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "调整掌中方块的位姿，观测含 92 路连续触觉读数。HandManipulateBlock_ContinuousTouchSensors-v1。只测了随机动作，最终成功 0/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/shadow_dexterous_hand/manipulate_block_touch_sensors.py",
+      "license": "MIT",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "compatibility": [
+        "shadow-block-touch-v1"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "shadow",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task shadow-block"
+      ]
+    },
+    {
+      "id": "shadow-egg",
+      "title": "Shadow Hand · Egg",
+      "title_zh": "Shadow Hand · 调整蛋形物体",
+      "summary": "Set the position and orientation of an egg-shaped object. HandManipulateEgg-v1. Random actions only. Final hits 0/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "调整掌中蛋形物体的位置和朝向。HandManipulateEgg-v1。只测了随机动作，最终成功 0/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/shadow_dexterous_hand/manipulate_egg.py",
+      "license": "MIT",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "compatibility": [
+        "shadow-egg-v1"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "shadow",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task shadow-egg"
+      ]
+    },
+    {
+      "id": "shadow-pen",
+      "title": "Shadow Hand · Pen",
+      "title_zh": "Shadow Hand · 调整笔的位姿",
+      "summary": "Move and orient a pen in the hand. HandManipulatePen-v1. Random actions only. Final hits 0/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "在掌中调整笔的位置和方向。HandManipulatePen-v1。只测了随机动作，最终成功 0/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/shadow_dexterous_hand/manipulate_pen.py",
+      "license": "MIT",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
+      "compatibility": [
+        "shadow-pen-v1"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "shadow",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task shadow-pen"
+      ]
+    },
+    {
+      "id": "adroit-door",
+      "title": "Adroit · Door",
+      "title_zh": "Adroit · 开门",
+      "summary": "Release the latch and swing a door open using 28 actions. AdroitHandDoor-v2. Random actions only. Final hits 0/8. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "用 28 维动作控制灵巧手拨开门闩并打开门。AdroitHandDoor-v2。只测了随机动作，最终成功 0/8。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_door.py",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_door.py#L1-L17",
+      "compatibility": [
+        "adroit-door-v2"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "adroit",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task adroit-door"
+      ]
+    },
+    {
+      "id": "adroit-hammer",
+      "title": "Adroit · Hammer",
+      "title_zh": "Adroit · 锤钉",
+      "summary": "Pick up a hammer and drive a nail into a board. AdroitHandHammer-v2. Random actions only. Final hits 0/8. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "拿起锤子把钉子敲入木板。AdroitHandHammer-v2。只测了随机动作，最终成功 0/8。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_hammer.py",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_hammer.py#L1-L17",
+      "compatibility": [
+        "adroit-hammer-v2"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "adroit",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task adroit-hammer"
+      ]
+    },
+    {
+      "id": "adroit-pen",
+      "title": "Adroit · Pen",
+      "title_zh": "Adroit · 笔的朝向",
+      "summary": "Reorient a pen using a 24-action Adroit hand. AdroitHandPen-v2. Random actions only. Final hits 0/8. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "用 24 维控制调整灵巧手中笔的朝向。AdroitHandPen-v2。只测了随机动作，最终成功 0/8。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_pen.py",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_pen.py#L1-L17",
+      "compatibility": [
+        "adroit-pen-v2"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "adroit",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task adroit-pen"
+      ]
+    },
+    {
+      "id": "adroit-relocate",
+      "title": "Adroit · Relocate",
+      "title_zh": "Adroit · 搬球",
+      "summary": "Lift a ball and move it to the goal with a 30-action hand and arm. AdroitHandRelocate-v2. Random actions only. Final hits 0/8. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "用 30 维动作控制手臂和手掌将球举到目标位置。AdroitHandRelocate-v2。只测了随机动作，最终成功 0/8。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_relocate.py",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/adroit_hand/adroit_relocate.py#L1-L17",
+      "compatibility": [
+        "adroit-relocate-v2"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "adroit",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task adroit-relocate"
+      ]
+    },
+    {
+      "id": "franka-kitchen",
+      "title": "Franka · Kitchen",
+      "title_zh": "Franka · 厨房操作",
+      "summary": "Complete all seven appliance and object goals in one episode. FrankaKitchen-v1. Random actions only. Final hits 0/8. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "在同一回合内完成七个厨具和物体操作目标。FrankaKitchen-v1。只测了随机动作，最终成功 0/8。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/franka_kitchen/kitchen_env.py",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/franka_kitchen/kitchen_env.py#L1-L17",
+      "compatibility": [
+        "franka-kitchen-v1"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "franka",
+        "manipulation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task franka-kitchen"
+      ],
+      "preview": "docs/media/gymtasks.jpg"
+    },
+    {
+      "id": "point-maze",
+      "title": "PointMaze · U corridor",
+      "title_zh": "PointMaze · U 形走廊",
+      "summary": "Steer a point mass around a U-shaped wall. The episode ends on arrival. PointMaze_UMaze-v3. Final successes using random actions 3/8 and scripted feedback 8/8. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "控制质点穿过 U 形通道，到达目标即结束。PointMaze_UMaze-v3。8 个种子的最终成功数为随机动作 3/8，脚本控制 8/8。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/maze/point_maze.py",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/maze/point_maze.py#L1-L17",
+      "compatibility": [
+        "point-maze-v3"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "point",
+        "navigation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task point-maze"
+      ]
+    },
+    {
+      "id": "ant-maze",
+      "title": "AntMaze · U corridor",
+      "title_zh": "AntMaze · U 形走廊",
+      "summary": "Guide an eight-actuator quadruped through a U-shaped corridor. The episode ends on arrival. AntMaze_UMaze-v5. Random actions only. Final hits 0/8. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "让有八个执行器的四足机器人穿过 U 形通道，到达目标即结束。AntMaze_UMaze-v5。只测了随机动作，最终成功 0/8。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/maze/ant_maze_v5.py",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/maze/ant_maze_v5.py#L1-L17",
+      "compatibility": [
+        "ant-maze-v5"
+      ],
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "ant",
+        "navigation"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --task ant-maze"
+      ]
+    },
+    {
+      "id": "gymtasks-baseline",
+      "kind": "benchmark",
+      "maker": "RoboHatchery",
+      "version": "0.2.0",
+      "title": "Gymnasium Robotics · 15 tasks",
+      "title_zh": "Gymnasium Robotics · 15 项任务基准",
+      "summary": "Compare final success with first goal hit on 160 episodes across 15 tasks. Five include scripted feedback alongside random actions. Requires the gymtasks extra and Python 3.11+.",
+      "summary_zh": "15 个任务、160 个完整回合，区分中途命中和最终成功。5 个任务有脚本控制与随机动作的同种子对照。需 Python 3.11+ 和 gymtasks 扩展。",
+      "source": "https://github.com/SatoriYoukai/RoboHatchery/blob/main/examples/gymtasks/README.md",
+      "license": "MIT",
+      "tags": [
+        "gymnasium",
+        "mujoco",
+        "evaluation",
+        "cpu"
+      ],
+      "compatibility": [
+        "fetch-reach-v4",
+        "fetch-pick-and-place-v4",
+        "fetch-push-v4",
+        "fetch-slide-v4",
+        "shadow-reach-v3",
+        "shadow-block-touch-v1",
+        "shadow-egg-v1",
+        "shadow-pen-v1",
+        "adroit-door-v2",
+        "adroit-hammer-v2",
+        "adroit-pen-v2",
+        "adroit-relocate-v2",
+        "franka-kitchen-v1",
+        "point-maze-v3",
+        "ant-maze-v5"
+      ],
+      "commands": [
+        "python -m examples.gymtasks.run --report runs/gymtasks.json"
+      ]
+    }
+  ]
+}

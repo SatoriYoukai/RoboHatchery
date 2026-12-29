@@ -1,24 +1,35 @@
 {
-  "id": "fetch-pick",
   "kind": "task",
-  "title": "Fetch · Pick and place",
-  "summary": "Move a block to a tabletop or airborne goal in FetchPickAndPlace-v4. The MuJoCo task takes three gripper displacements and one grasp command. MIT covers the Python task code. Model assets have separate notices.",
-  "version": "1.4.3",
-  "license": "MIT",
-  "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/fetch/pick_and_place.py",
   "maker": "Farama Foundation",
-  "tags": [
-    "mujoco",
-    "gymnasium",
-    "manipulation",
-    "goal-conditioned"
+  "version": "1.4.3",
+  "status": "tested",
+  "verification": "evaluated",
+  "requires": [
+    "mujoco"
   ],
+  "pins": {
+    "mujoco": "3.3.7"
+  },
+  "artifacts": [],
+  "evidence": "examples/gymtasks/results.json",
+  "id": "fetch-pick",
+  "title": "Fetch · Pick and place",
+  "title_zh": "Fetch · 抓取搬运",
+  "summary": "Move a block to a tabletop or airborne goal. FetchPickAndPlace-v4. Final successes using random actions 0/8 and scripted feedback 7/8. MIT covers task code. Assets have separate notices. Requires the gymtasks extra and Python 3.11+.",
+  "summary_zh": "把方块移到桌面或空中的指定位置。FetchPickAndPlace-v4。8 个种子的最终成功数为随机动作 0/8，脚本控制 7/8。MIT 适用于任务代码，模型素材另有声明。需 Python 3.11+ 和 gymtasks 扩展。",
+  "source": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/gymnasium_robotics/envs/fetch/pick_and_place.py",
+  "license": "MIT",
+  "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
   "compatibility": [
     "fetch-pick-and-place-v4"
   ],
-  "requires": [],
-  "license_url": "https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/e75ce7b14b60c19113434f939b3bedae9c614236/LICENSE",
-  "status": "upstream",
-  "artifacts": [],
-  "commands": []
+  "tags": [
+    "gymnasium",
+    "mujoco",
+    "fetch",
+    "manipulation"
+  ],
+  "commands": [
+    "python -m examples.gymtasks.run --task fetch-pick"
+  ]
 }

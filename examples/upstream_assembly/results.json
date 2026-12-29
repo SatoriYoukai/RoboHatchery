@@ -1,0 +1,897 @@
+{
+  "source": "https://codeload.github.com/Physical-Super-Intelligence/PLUMB_Bench/zip/da0f152da1b1da321adb6c48c5244ac048b2b662",
+  "sha256": "acb32e8b935d3ddbc629f6bf4b9d7e08a340735ca9310e34c05922af7411bf5c",
+  "commit": "da0f152da1b1da321adb6c48c5244ac048b2b662",
+  "probe": "replay",
+  "python": "3.12.5",
+  "mujoco": "3.5.0",
+  "numpy": "2.2.6",
+  "pairs_per_task": 1,
+  "tasks": [
+    {
+      "number": 1,
+      "task_id": "industrial_shaft_assembly",
+      "domain": "D1",
+      "goals": 1,
+      "budget": 400,
+      "tol_mm": [
+        2.0
+      ],
+      "pairs": [
+        {
+          "seed_a": 1101000,
+          "seed_b": 1101500,
+          "source": {
+            "success": true,
+            "steps": 120,
+            "goals_reached": 1,
+            "goals": 1,
+            "peak_force_n": 4.94,
+            "peak_tau_ratio": 1.0,
+            "goal_reports": [
+              {
+                "goal": "On",
+                "holds": true,
+                "body": "machined_shaft",
+                "target": "jig_bore",
+                "tol_mm": 2.0,
+                "xy_err_mm": 0.6,
+                "z_err_mm": -0.0,
+                "tilt_deg": 0.1,
+                "held": false,
+                "lifted_mm": 175.3,
+                "first_step": 120,
+                "supported": true
+              }
+            ],
+            "start_fallback": false
+          },
+          "replay": {
+            "same_nominal": {
+              "success": true,
+              "steps": 120,
+              "goals_reached": 1,
+              "goals": 1,
+              "peak_force_n": 4.94,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.6,
+                  "z_err_mm": -0.0,
+                  "tilt_deg": 0.1,
+                  "held": false,
+                  "lifted_mm": 175.3,
+                  "first_step": 120,
+                  "supported": true
+                }
+              ],
+              "start_fallback": false
+            },
+            "same_physical": {
+              "success": false,
+              "steps": 400,
+              "goals_reached": 0,
+              "goals": 1,
+              "peak_force_n": 6.29,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 2.3,
+                  "z_err_mm": 13.5,
+                  "tilt_deg": 4.3,
+                  "held": false,
+                  "lifted_mm": 171.7,
+                  "first_step": null,
+                  "supported": true
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_nominal": {
+              "success": false,
+              "steps": 400,
+              "goals_reached": 0,
+              "goals": 1,
+              "peak_force_n": 0.0,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 253.9,
+                  "z_err_mm": -38.9,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.7,
+                  "first_step": null,
+                  "supported": true
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_spatial": {
+              "success": false,
+              "steps": 400,
+              "goals_reached": 0,
+              "goals": 1,
+              "peak_force_n": 0.0,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 250.3,
+                  "z_err_mm": -59.9,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.1,
+                  "first_step": null,
+                  "supported": true
+                }
+              ],
+              "start_fallback": false
+            }
+          },
+          "oracle": {
+            "same_physical": {
+              "success": true,
+              "steps": 122,
+              "goals_reached": 1,
+              "goals": 1,
+              "peak_force_n": 6.7,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.8,
+                  "z_err_mm": -0.0,
+                  "tilt_deg": 0.3,
+                  "held": false,
+                  "lifted_mm": 174.1,
+                  "first_step": 122,
+                  "supported": true
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_nominal": {
+              "success": true,
+              "steps": 114,
+              "goals_reached": 1,
+              "goals": 1,
+              "peak_force_n": 2.88,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.8,
+                  "z_err_mm": -0.1,
+                  "tilt_deg": 0.2,
+                  "held": false,
+                  "lifted_mm": 175.7,
+                  "first_step": 114,
+                  "supported": true
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_spatial": {
+              "success": true,
+              "steps": 125,
+              "goals_reached": 1,
+              "goals": 1,
+              "peak_force_n": 5.34,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.5,
+                  "z_err_mm": 0.0,
+                  "tilt_deg": 0.1,
+                  "held": false,
+                  "lifted_mm": 196.4,
+                  "first_step": 125,
+                  "supported": true
+                }
+              ],
+              "start_fallback": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "task_id": "chain_shaft_bearing_clamp",
+      "domain": "D6",
+      "goals": 3,
+      "budget": 900,
+      "tol_mm": [
+        2.0,
+        6.0
+      ],
+      "pairs": [
+        {
+          "seed_a": 1251000,
+          "seed_b": 1251500,
+          "source": {
+            "success": true,
+            "steps": 329,
+            "goals_reached": 3,
+            "goals": 3,
+            "peak_force_n": 18.65,
+            "peak_tau_ratio": 1.0,
+            "goal_reports": [
+              {
+                "goal": "On",
+                "holds": true,
+                "body": "machined_shaft",
+                "target": "jig_bore",
+                "tol_mm": 2.0,
+                "xy_err_mm": 1.3,
+                "z_err_mm": 0.4,
+                "tilt_deg": 1.2,
+                "held": false,
+                "lifted_mm": 175.2,
+                "first_step": 120,
+                "supported": true
+              },
+              {
+                "goal": "On",
+                "holds": true,
+                "body": "bearing_ring",
+                "target": "machined_shaft",
+                "tol_mm": 6.0,
+                "xy_err_mm": 5.8,
+                "z_err_mm": -0.2,
+                "tilt_deg": 0.0,
+                "held": false,
+                "lifted_mm": 237.6,
+                "first_step": 256,
+                "supported": true
+              },
+              {
+                "goal": "Closed",
+                "holds": true,
+                "first_step": 329,
+                "slider": "vise",
+                "gap_mm": 1.98
+              }
+            ],
+            "start_fallback": false
+          },
+          "replay": {
+            "same_nominal": {
+              "success": true,
+              "steps": 329,
+              "goals_reached": 3,
+              "goals": 3,
+              "peak_force_n": 18.65,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 1.3,
+                  "z_err_mm": 0.4,
+                  "tilt_deg": 1.2,
+                  "held": false,
+                  "lifted_mm": 175.2,
+                  "first_step": 120,
+                  "supported": true
+                },
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "bearing_ring",
+                  "target": "machined_shaft",
+                  "tol_mm": 6.0,
+                  "xy_err_mm": 5.8,
+                  "z_err_mm": -0.2,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 237.6,
+                  "first_step": 256,
+                  "supported": true
+                },
+                {
+                  "goal": "Closed",
+                  "holds": true,
+                  "first_step": 329,
+                  "slider": "vise",
+                  "gap_mm": 1.98
+                }
+              ],
+              "start_fallback": false
+            },
+            "same_physical": {
+              "success": false,
+              "steps": 900,
+              "goals_reached": 1,
+              "goals": 3,
+              "peak_force_n": 21.3,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 1.3,
+                  "z_err_mm": 0.0,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 171.2,
+                  "first_step": 135,
+                  "supported": true
+                },
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "bearing_ring",
+                  "target": "machined_shaft",
+                  "tol_mm": 6.0,
+                  "xy_err_mm": 241.6,
+                  "z_err_mm": -99.9,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.1,
+                  "first_step": null,
+                  "supported": true
+                },
+                {
+                  "goal": "Closed",
+                  "holds": false,
+                  "first_step": null,
+                  "slider": "vise",
+                  "gap_mm": 20.0
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_nominal": {
+              "success": false,
+              "steps": 900,
+              "goals_reached": 0,
+              "goals": 3,
+              "peak_force_n": 41.74,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 198.8,
+                  "z_err_mm": -96.3,
+                  "tilt_deg": 86.1,
+                  "held": false,
+                  "lifted_mm": 0.4,
+                  "first_step": null,
+                  "supported": true
+                },
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "bearing_ring",
+                  "target": "machined_shaft",
+                  "tol_mm": 6.0,
+                  "xy_err_mm": 406.4,
+                  "z_err_mm": -3.6,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.1,
+                  "first_step": null,
+                  "supported": true
+                },
+                {
+                  "goal": "Closed",
+                  "holds": true,
+                  "first_step": null,
+                  "slider": "vise",
+                  "gap_mm": -0.0
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_spatial": {
+              "success": false,
+              "steps": 900,
+              "goals_reached": 0,
+              "goals": 3,
+              "peak_force_n": 36.63,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 301.6,
+                  "z_err_mm": -59.9,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.1,
+                  "first_step": null,
+                  "supported": true
+                },
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "bearing_ring",
+                  "target": "machined_shaft",
+                  "tol_mm": 6.0,
+                  "xy_err_mm": 578.8,
+                  "z_err_mm": -60.0,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.1,
+                  "first_step": null,
+                  "supported": true
+                },
+                {
+                  "goal": "Closed",
+                  "holds": true,
+                  "first_step": null,
+                  "slider": "vise",
+                  "gap_mm": -0.0
+                }
+              ],
+              "start_fallback": false
+            }
+          },
+          "oracle": {
+            "same_physical": {
+              "success": true,
+              "steps": 322,
+              "goals_reached": 3,
+              "goals": 3,
+              "peak_force_n": 18.14,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.6,
+                  "z_err_mm": 0.0,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 174.0,
+                  "first_step": 123,
+                  "supported": true
+                },
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "bearing_ring",
+                  "target": "machined_shaft",
+                  "tol_mm": 6.0,
+                  "xy_err_mm": 0.4,
+                  "z_err_mm": 0.1,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 236.7,
+                  "first_step": 252,
+                  "supported": true
+                },
+                {
+                  "goal": "Closed",
+                  "holds": true,
+                  "first_step": 322,
+                  "slider": "vise",
+                  "gap_mm": 2.34
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_nominal": {
+              "success": true,
+              "steps": 334,
+              "goals_reached": 3,
+              "goals": 3,
+              "peak_force_n": 40.53,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.4,
+                  "z_err_mm": 0.1,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 175.6,
+                  "first_step": 135,
+                  "supported": true
+                },
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "bearing_ring",
+                  "target": "machined_shaft",
+                  "tol_mm": 6.0,
+                  "xy_err_mm": 0.3,
+                  "z_err_mm": 0.0,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 237.1,
+                  "first_step": 264,
+                  "supported": true
+                },
+                {
+                  "goal": "Closed",
+                  "holds": true,
+                  "first_step": 334,
+                  "slider": "vise",
+                  "gap_mm": 2.3
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_spatial": {
+              "success": true,
+              "steps": 313,
+              "goals_reached": 3,
+              "goals": 3,
+              "peak_force_n": 35.74,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "machined_shaft",
+                  "target": "jig_bore",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.1,
+                  "z_err_mm": 0.1,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 196.8,
+                  "first_step": 124,
+                  "supported": true
+                },
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "bearing_ring",
+                  "target": "machined_shaft",
+                  "tol_mm": 6.0,
+                  "xy_err_mm": 4.3,
+                  "z_err_mm": 0.0,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 256.2,
+                  "first_step": 262,
+                  "supported": true
+                },
+                {
+                  "goal": "Closed",
+                  "holds": true,
+                  "first_step": 313,
+                  "slider": "vise",
+                  "gap_mm": 2.24
+                }
+              ],
+              "start_fallback": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "number": 155,
+      "task_id": "chain_plug_and_test",
+      "domain": "D6",
+      "goals": 2,
+      "budget": 650,
+      "tol_mm": [
+        2.0
+      ],
+      "pairs": [
+        {
+          "seed_a": 1255000,
+          "seed_b": 1255500,
+          "source": {
+            "success": true,
+            "steps": 158,
+            "goals_reached": 2,
+            "goals": 2,
+            "peak_force_n": 0.51,
+            "peak_tau_ratio": 1.0,
+            "goal_reports": [
+              {
+                "goal": "On",
+                "holds": true,
+                "body": "harness_plug",
+                "target": "receptacle",
+                "tol_mm": 2.0,
+                "xy_err_mm": 0.4,
+                "z_err_mm": 0.1,
+                "tilt_deg": 0.0,
+                "held": false,
+                "lifted_mm": 148.9,
+                "first_step": 111,
+                "supported": true
+              },
+              {
+                "goal": "Pressed",
+                "holds": true,
+                "first_step": 158,
+                "button": "test_start",
+                "press_mm": 10.43
+              }
+            ],
+            "start_fallback": false
+          },
+          "replay": {
+            "same_nominal": {
+              "success": true,
+              "steps": 158,
+              "goals_reached": 2,
+              "goals": 2,
+              "peak_force_n": 0.51,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "harness_plug",
+                  "target": "receptacle",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.4,
+                  "z_err_mm": 0.1,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 148.9,
+                  "first_step": 111,
+                  "supported": true
+                },
+                {
+                  "goal": "Pressed",
+                  "holds": true,
+                  "first_step": 158,
+                  "button": "test_start",
+                  "press_mm": 10.43
+                }
+              ],
+              "start_fallback": false
+            },
+            "same_physical": {
+              "success": true,
+              "steps": 158,
+              "goals_reached": 2,
+              "goals": 2,
+              "peak_force_n": 1.26,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "harness_plug",
+                  "target": "receptacle",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.9,
+                  "z_err_mm": -0.0,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 148.8,
+                  "first_step": 111,
+                  "supported": true
+                },
+                {
+                  "goal": "Pressed",
+                  "holds": true,
+                  "first_step": 158,
+                  "button": "test_start",
+                  "press_mm": 11.06
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_nominal": {
+              "success": false,
+              "steps": 650,
+              "goals_reached": 0,
+              "goals": 2,
+              "peak_force_n": 45.79,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "harness_plug",
+                  "target": "receptacle",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 203.8,
+                  "z_err_mm": -9.9,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.6,
+                  "first_step": null,
+                  "supported": true
+                },
+                {
+                  "goal": "Pressed",
+                  "holds": false,
+                  "first_step": null,
+                  "button": "test_start",
+                  "press_mm": 3.65
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_spatial": {
+              "success": false,
+              "steps": 650,
+              "goals_reached": 0,
+              "goals": 2,
+              "peak_force_n": 0.0,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": false,
+                  "body": "harness_plug",
+                  "target": "receptacle",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 238.3,
+                  "z_err_mm": -19.9,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 0.1,
+                  "first_step": null,
+                  "supported": true
+                },
+                {
+                  "goal": "Pressed",
+                  "holds": false,
+                  "first_step": null,
+                  "button": "test_start",
+                  "press_mm": 0.0
+                }
+              ],
+              "start_fallback": false
+            }
+          },
+          "oracle": {
+            "same_physical": {
+              "success": true,
+              "steps": 158,
+              "goals_reached": 2,
+              "goals": 2,
+              "peak_force_n": 1.26,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "harness_plug",
+                  "target": "receptacle",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.3,
+                  "z_err_mm": -0.0,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 149.0,
+                  "first_step": 111,
+                  "supported": true
+                },
+                {
+                  "goal": "Pressed",
+                  "holds": true,
+                  "first_step": 158,
+                  "button": "test_start",
+                  "press_mm": 10.45
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_nominal": {
+              "success": true,
+              "steps": 161,
+              "goals_reached": 2,
+              "goals": 2,
+              "peak_force_n": 0.65,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "harness_plug",
+                  "target": "receptacle",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.5,
+                  "z_err_mm": 0.1,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 148.7,
+                  "first_step": 114,
+                  "supported": true
+                },
+                {
+                  "goal": "Pressed",
+                  "holds": true,
+                  "first_step": 161,
+                  "button": "test_start",
+                  "press_mm": 10.48
+                }
+              ],
+              "start_fallback": false
+            },
+            "other_spatial": {
+              "success": true,
+              "steps": 164,
+              "goals_reached": 2,
+              "goals": 2,
+              "peak_force_n": 0.61,
+              "peak_tau_ratio": 1.0,
+              "goal_reports": [
+                {
+                  "goal": "On",
+                  "holds": true,
+                  "body": "harness_plug",
+                  "target": "receptacle",
+                  "tol_mm": 2.0,
+                  "xy_err_mm": 0.6,
+                  "z_err_mm": 0.1,
+                  "tilt_deg": 0.0,
+                  "held": false,
+                  "lifted_mm": 160.2,
+                  "first_step": 117,
+                  "supported": true
+                },
+                {
+                  "goal": "Pressed",
+                  "holds": true,
+                  "first_step": 164,
+                  "button": "test_start",
+                  "press_mm": 10.37
+                }
+              ],
+              "start_fallback": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

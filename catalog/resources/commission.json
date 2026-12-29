@@ -26,5 +26,6 @@
     "python -m robotfoundry train --out runs/rebuild --level 2 --skill A --seed 100 --count 24",
     "python -m robotfoundry train --out runs/rebuild --level 2 --skill B --seed 124 --count 24"
   ],
-  "evidence": "catalog/results/gantry-l2.json"
+  "evidence": "catalog/results/gantry-l2.json",
+  "verification": "evaluated"
 }

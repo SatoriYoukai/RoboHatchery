@@ -33,5 +33,6 @@
     "python -m robotfoundry eval --out runs/rebuild --level 2 --policy AB --seed 500 --count 16 --traces",
     "python -m catalog.repack runs/rebuild runs/rebuild"
   ],
-  "evidence": "catalog/results/gantry-l2.json"
+  "evidence": "catalog/results/gantry-l2.json",
+  "verification": "evaluated"
 }

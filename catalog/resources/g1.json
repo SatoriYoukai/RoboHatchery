@@ -28,5 +28,6 @@
     "python -m robotfoundry.bodies g1 --fetch"
   ],
   "license_url": "https://github.com/google-deepmind/mujoco_menagerie/blob/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_g1/LICENSE",
-  "evidence": "docs/bodies.md"
+  "evidence": "docs/bodies.md",
+  "verification": "stepped"
 }

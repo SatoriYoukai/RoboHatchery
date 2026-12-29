@@ -1,0 +1,10 @@
+# Fresh Python 3.12 environment. mink 0.0.5 requires NumPy < 2.
+robosuite==1.5.2
+mujoco==3.3.7
+mink==0.0.5
+numpy==1.26.4
+scipy==1.17.1
+numba==0.68.1
+opencv-python==4.11.0.86
+setuptools==80.9.0
+pytest==8.4.2

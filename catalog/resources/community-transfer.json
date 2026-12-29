@@ -29,5 +29,6 @@
     "python -m examples.community.transfer record runs/community",
     "python -m examples.community.transfer compare runs/community"
   ],
-  "evidence": "catalog/results/community-transfer.json"
+  "evidence": "catalog/results/community-transfer.json",
+  "verification": "evaluated"
 }

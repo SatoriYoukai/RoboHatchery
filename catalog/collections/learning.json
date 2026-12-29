@@ -1,0 +1,3725 @@
+{
+  "defaults": {
+    "maker": "LeRobot",
+    "commands": [],
+    "artifacts": [],
+    "requires": [],
+    "status": "upstream",
+    "verification": "source",
+    "evidence": "examples/learning/report.json"
+  },
+  "resources": [
+    {
+      "id": "policy-act-aloha-sim-insertion-human",
+      "kind": "weights",
+      "version": "e133f1d5f02dac41ee9611fe089b46948aabb23f",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/act_aloha_sim_insertion_human/tree/e133f1d5f02dac41ee9611fe089b46948aabb23f",
+      "license_url": "https://huggingface.co/lerobot/act_aloha_sim_insertion_human/blob/e133f1d5f02dac41ee9611fe089b46948aabb23f/README.md",
+      "title": "ACT ALOHA Sim Insertion Human · Policy",
+      "title_zh": "ACT ALOHA Sim Insertion Human · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/act_aloha_sim_insertion_human/resolve/e133f1d5f02dac41ee9611fe089b46948aabb23f/model.safetensors",
+          "bytes": 206765336,
+          "sha256": "7a82635a7901d57cfbcd25dcc41cc9fa5ae687bdbbcde49a24a34fa348dd92c1"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "act"
+      ],
+      "compatibility": [
+        "lerobot-act",
+        "demos-aloha-sim-insertion-human"
+      ],
+      "summary": "Action [14]. Read the config and Safetensors header (234 tensors). Full weights untested. Model card cites lerobot/aloha_sim_insertion_human.",
+      "summary_zh": "动作 [14]。已检查配置和 Safetensors 文件头（234 个张量），未加载完整权重。 模型卡列出 lerobot/aloha_sim_insertion_human。"
+    },
+    {
+      "id": "policy-act-aloha-sim-transfer-cube-human",
+      "kind": "weights",
+      "version": "27aff44aa5fdde6442ecfbb38cfa41d6a8edbd4f",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/act_aloha_sim_transfer_cube_human/tree/27aff44aa5fdde6442ecfbb38cfa41d6a8edbd4f",
+      "license_url": "https://huggingface.co/lerobot/act_aloha_sim_transfer_cube_human/blob/27aff44aa5fdde6442ecfbb38cfa41d6a8edbd4f/README.md",
+      "title": "ACT ALOHA Sim Transfer Cube Human · Policy",
+      "title_zh": "ACT ALOHA Sim Transfer Cube Human · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/act_aloha_sim_transfer_cube_human/resolve/27aff44aa5fdde6442ecfbb38cfa41d6a8edbd4f/model.safetensors",
+          "bytes": 206765336,
+          "sha256": "6fe4fbeb8d5f9c5bf4a865c2d2385f67364816b197683757e580bc66a52aa7a2"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "act"
+      ],
+      "compatibility": [
+        "lerobot-act",
+        "demos-aloha-sim-transfer-cube-human"
+      ],
+      "summary": "Action [14]. Read the config and Safetensors header (234 tensors). Full weights untested. Model card cites lerobot/aloha_sim_transfer_cube_human.",
+      "summary_zh": "动作 [14]。已检查配置和 Safetensors 文件头（234 个张量），未加载完整权重。 模型卡列出 lerobot/aloha_sim_transfer_cube_human。"
+    },
+    {
+      "id": "demos-aloha-mobile-cabinet",
+      "kind": "dataset",
+      "version": "7a752b39f7e69de7e38aee485a6bab07528a061a",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_mobile_cabinet/tree/7a752b39f7e69de7e38aee485a6bab07528a061a",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_mobile_cabinet/blob/7a752b39f7e69de7e38aee485a6bab07528a061a/README.md",
+      "title": "ALOHA Mobile Cabinet · Trajectories",
+      "title_zh": "ALOHA Mobile Cabinet · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_mobile_cabinet/resolve/7a752b39f7e69de7e38aee485a6bab07528a061a/data/chunk-000/file-000.parquet",
+          "bytes": 9040158,
+          "sha256": "a3409d3282b2cf9a94d32b301756fbd15dca5862cc1c32973c7316dd8853c57a"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-mobile-cabinet"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "summary": "85 episodes, 127,500 frames at 50 Hz. State [14], action [14]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "85 条轨迹，127,500 帧，50 Hz。状态 [14]，动作 [14]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-aloha-mobile-chair",
+      "kind": "dataset",
+      "version": "95a969f868bd2179b36dc7a2721697cd49455530",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_mobile_chair/tree/95a969f868bd2179b36dc7a2721697cd49455530",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_mobile_chair/blob/95a969f868bd2179b36dc7a2721697cd49455530/README.md",
+      "title": "ALOHA Mobile Chair · Trajectories",
+      "title_zh": "ALOHA Mobile Chair · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_mobile_chair/resolve/95a969f868bd2179b36dc7a2721697cd49455530/data/chunk-000/file-000.parquet",
+          "bytes": 7485926,
+          "sha256": "f86a4af1cb5dcb6e22f6988875e2312254b460b5fa2c111ceced76261861468b"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-mobile-chair"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "summary": "55 episodes, 110,000 frames at 50 Hz. State [14], action [14]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "55 条轨迹，110,000 帧，50 Hz。状态 [14]，动作 [14]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-aloha-mobile-elevator",
+      "kind": "dataset",
+      "version": "015f899eb28089c3b9d0328345875e89157471f5",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_mobile_elevator/tree/015f899eb28089c3b9d0328345875e89157471f5",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_mobile_elevator/blob/015f899eb28089c3b9d0328345875e89157471f5/README.md",
+      "title": "ALOHA Mobile Elevator · Trajectories",
+      "title_zh": "ALOHA Mobile Elevator · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_mobile_elevator/resolve/015f899eb28089c3b9d0328345875e89157471f5/data/chunk-000/file-000.parquet",
+          "bytes": 2408188,
+          "sha256": "4bebe07543d1aeb6cf3afb1d21b432a3aef59d1714db4a3070660b283a5937b7"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-mobile-elevator"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-mobile-elevator --sample"
+      ],
+      "summary": "20 episodes, 45,000 frames at 50 Hz. State [14], action [14]. Read 45,000 rows from the first of 1 control shards.",
+      "summary_zh": "20 条轨迹，45,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 45,000 行。"
+    },
+    {
+      "id": "demos-aloha-mobile-shrimp",
+      "kind": "dataset",
+      "version": "6e828202059d2cc204b61ff968c232d202127a34",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_mobile_shrimp/tree/6e828202059d2cc204b61ff968c232d202127a34",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_mobile_shrimp/blob/6e828202059d2cc204b61ff968c232d202127a34/README.md",
+      "title": "ALOHA Mobile Shrimp · Trajectories",
+      "title_zh": "ALOHA Mobile Shrimp · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_mobile_shrimp/resolve/6e828202059d2cc204b61ff968c232d202127a34/data/chunk-000/file-000.parquet",
+          "bytes": 4349211,
+          "sha256": "17506c513d4fa19534c66ed3facef5ffb6b1841b9b260ad8722cc41f8378a2c0"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-mobile-shrimp"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "summary": "18 episodes, 67,500 frames at 50 Hz. State [14], action [14]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "18 条轨迹，67,500 帧，50 Hz。状态 [14]，动作 [14]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-aloha-mobile-wash-pan",
+      "kind": "dataset",
+      "version": "2d7d8593d81eeec29f5785f21e0a8c92bc78bcc0",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_mobile_wash_pan/tree/2d7d8593d81eeec29f5785f21e0a8c92bc78bcc0",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_mobile_wash_pan/blob/2d7d8593d81eeec29f5785f21e0a8c92bc78bcc0/README.md",
+      "title": "ALOHA Mobile Wash Pan · Trajectories",
+      "title_zh": "ALOHA Mobile Wash Pan · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_mobile_wash_pan/resolve/2d7d8593d81eeec29f5785f21e0a8c92bc78bcc0/data/chunk-000/file-000.parquet",
+          "bytes": 3243585,
+          "sha256": "3adbb20d96fdd8f0b2b50f3771a82b32d8daced347a4e2a3df2b1d31822a6b76"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-mobile-wash-pan"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-mobile-wash-pan --sample"
+      ],
+      "summary": "50 episodes, 55,000 frames at 50 Hz. State [14], action [14]. Read 55,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，55,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 55,000 行。"
+    },
+    {
+      "id": "demos-aloha-mobile-wipe-wine",
+      "kind": "dataset",
+      "version": "b57bde2a10c343cbc2be9a0052f126854c4bb091",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_mobile_wipe_wine/tree/b57bde2a10c343cbc2be9a0052f126854c4bb091",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_mobile_wipe_wine/blob/b57bde2a10c343cbc2be9a0052f126854c4bb091/README.md",
+      "title": "ALOHA Mobile Wipe Wine · Trajectories",
+      "title_zh": "ALOHA Mobile Wipe Wine · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_mobile_wipe_wine/resolve/b57bde2a10c343cbc2be9a0052f126854c4bb091/data/chunk-000/file-000.parquet",
+          "bytes": 3908597,
+          "sha256": "de4e07f88523d6b394ff9f2678cd228183c3417c18154f6151ad1ba7992d49f5"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-mobile-wipe-wine"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-mobile-wipe-wine --sample"
+      ],
+      "summary": "50 episodes, 65,000 frames at 50 Hz. State [14], action [14]. Read 65,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，65,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 65,000 行。"
+    },
+    {
+      "id": "demos-aloha-sim-insertion-human",
+      "kind": "dataset",
+      "version": "cc571a3c661df81b566dbfde3d5c1e85fcdf7884",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/tree/cc571a3c661df81b566dbfde3d5c1e85fcdf7884",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/blob/cc571a3c661df81b566dbfde3d5c1e85fcdf7884/README.md",
+      "title": "ALOHA Sim Insertion Human · Trajectories",
+      "title_zh": "ALOHA Sim Insertion Human · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human/resolve/cc571a3c661df81b566dbfde3d5c1e85fcdf7884/data/chunk-000/file-000.parquet",
+          "bytes": 855778,
+          "sha256": "b56ca5d5cc69070b753b10578a8a0da6a4ec883e34bf9666b0c51c7c42b5c2b9"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-sim-insertion-human"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-sim-insertion-human --sample"
+      ],
+      "summary": "50 episodes, 25,000 frames at 50 Hz. State [14], action [14]. Read 7,500 rows from the first of 4 control shards.",
+      "summary_zh": "50 条轨迹，25,000 帧，50 Hz。状态 [14]，动作 [14]。共 4 个控制分片，已读取首片 7,500 行。"
+    },
+    {
+      "id": "demos-aloha-sim-insertion-scripted",
+      "kind": "dataset",
+      "version": "8ab660912970111cbb26738b11458e6fc4a4aed1",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_scripted/tree/8ab660912970111cbb26738b11458e6fc4a4aed1",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_scripted/blob/8ab660912970111cbb26738b11458e6fc4a4aed1/README.md",
+      "title": "ALOHA Sim Insertion Scripted · Trajectories",
+      "title_zh": "ALOHA Sim Insertion Scripted · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_scripted/resolve/8ab660912970111cbb26738b11458e6fc4a4aed1/data/chunk-000/file-000.parquet",
+          "bytes": 1223433,
+          "sha256": "ca1ac794a57aedc45665c7406938790af55371f128dac91a5e2f117b082cc56e"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-sim-insertion-scripted"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha",
+        "simulation",
+        "scripted"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-sim-insertion-scripted --sample"
+      ],
+      "summary": "50 episodes, 20,000 frames at 50 Hz. State [14], action [14]. Read 7,200 rows from the first of 3 control shards.",
+      "summary_zh": "50 条轨迹，20,000 帧，50 Hz。状态 [14]，动作 [14]。共 3 个控制分片，已读取首片 7,200 行。"
+    },
+    {
+      "id": "demos-aloha-sim-transfer-cube-human",
+      "kind": "dataset",
+      "version": "6a43d500f101255823a9d2b9dc244eeb01a2cd31",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_sim_transfer_cube_human/tree/6a43d500f101255823a9d2b9dc244eeb01a2cd31",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_sim_transfer_cube_human/blob/6a43d500f101255823a9d2b9dc244eeb01a2cd31/README.md",
+      "title": "ALOHA Sim Transfer Cube Human · Trajectories",
+      "title_zh": "ALOHA Sim Transfer Cube Human · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_sim_transfer_cube_human/resolve/6a43d500f101255823a9d2b9dc244eeb01a2cd31/data/chunk-000/file-000.parquet",
+          "bytes": 1043784,
+          "sha256": "8d02ba269356ed960741c3169e8106383b960583e9cd1e5960a0495580a9d6c2"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-sim-transfer-cube-human"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-sim-transfer-cube-human --sample"
+      ],
+      "summary": "50 episodes, 20,000 frames at 50 Hz. State [14], action [14]. Read 9,200 rows from the first of 3 control shards.",
+      "summary_zh": "50 条轨迹，20,000 帧，50 Hz。状态 [14]，动作 [14]。共 3 个控制分片，已读取首片 9,200 行。"
+    },
+    {
+      "id": "demos-aloha-sim-transfer-cube-scripted",
+      "kind": "dataset",
+      "version": "c5467ba9059e4c65f27775ced212076980a173fb",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_sim_transfer_cube_scripted/tree/c5467ba9059e4c65f27775ced212076980a173fb",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_sim_transfer_cube_scripted/blob/c5467ba9059e4c65f27775ced212076980a173fb/README.md",
+      "title": "ALOHA Sim Transfer Cube Scripted · Trajectories",
+      "title_zh": "ALOHA Sim Transfer Cube Scripted · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_sim_transfer_cube_scripted/resolve/c5467ba9059e4c65f27775ced212076980a173fb/data/chunk-000/file-000.parquet",
+          "bytes": 2622109,
+          "sha256": "4c74dc47dd06f33105116031d9024abaa1080847dbff99629be01a2d6367e441"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-sim-transfer-cube-scripted"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha",
+        "simulation",
+        "scripted"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-sim-transfer-cube-scripted --sample"
+      ],
+      "summary": "50 episodes, 20,000 frames at 50 Hz. State [14], action [14]. Read 20,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，20,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 20,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-battery",
+      "kind": "dataset",
+      "version": "06dc3da83c4fd3d1889b00f1dfd3780da8421f64",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_battery/tree/06dc3da83c4fd3d1889b00f1dfd3780da8421f64",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_battery/blob/06dc3da83c4fd3d1889b00f1dfd3780da8421f64/README.md",
+      "title": "ALOHA Static Battery · Trajectories",
+      "title_zh": "ALOHA Static Battery · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_battery/resolve/06dc3da83c4fd3d1889b00f1dfd3780da8421f64/data/chunk-000/file-000.parquet",
+          "bytes": 1115160,
+          "sha256": "0e3bd584b8f4f442d84458f3a4f27ed8c6b1fc6557911bcedf55c345ff3a17d4"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-battery"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-battery --sample"
+      ],
+      "summary": "49 episodes, 29,400 frames at 50 Hz. State [14], action [14]. Read 29,400 rows from the first of 1 control shards.",
+      "summary_zh": "49 条轨迹，29,400 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 29,400 行。"
+    },
+    {
+      "id": "demos-aloha-static-candy",
+      "kind": "dataset",
+      "version": "6728831ef9674b74f3ce20bf517890e9ee20b0d9",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_candy/tree/6728831ef9674b74f3ce20bf517890e9ee20b0d9",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_candy/blob/6728831ef9674b74f3ce20bf517890e9ee20b0d9/README.md",
+      "title": "ALOHA Static Candy · Trajectories",
+      "title_zh": "ALOHA Static Candy · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_candy/resolve/6728831ef9674b74f3ce20bf517890e9ee20b0d9/data/chunk-000/file-000.parquet",
+          "bytes": 1570308,
+          "sha256": "980f4829d1504f9762695c5ad1337fd82d11664c4d8b15e1f8f8f7872765c210"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-candy"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-candy --sample"
+      ],
+      "summary": "50 episodes, 35,000 frames at 50 Hz. State [14], action [14]. Read 35,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，35,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 35,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-coffee",
+      "kind": "dataset",
+      "version": "b144896feb1f37398a862927b22cd3abdf005a6b",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_coffee/tree/b144896feb1f37398a862927b22cd3abdf005a6b",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_coffee/blob/b144896feb1f37398a862927b22cd3abdf005a6b/README.md",
+      "title": "ALOHA Static Coffee · Trajectories",
+      "title_zh": "ALOHA Static Coffee · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_coffee/resolve/b144896feb1f37398a862927b22cd3abdf005a6b/data/chunk-000/file-000.parquet",
+          "bytes": 3328560,
+          "sha256": "ed62be90cd794f6672b26485be2b01af47409ba4cd31042fe261ddc79090bcc1"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-coffee"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-coffee --sample"
+      ],
+      "summary": "50 episodes, 55,000 frames at 50 Hz. State [14], action [14]. Read 55,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，55,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 55,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-cups-open",
+      "kind": "dataset",
+      "version": "d793c969cf716001dcca18a0842c3d7e9de9e41b",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_cups_open/tree/d793c969cf716001dcca18a0842c3d7e9de9e41b",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_cups_open/blob/d793c969cf716001dcca18a0842c3d7e9de9e41b/README.md",
+      "title": "ALOHA Static Cups Open · Trajectories",
+      "title_zh": "ALOHA Static Cups Open · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_cups_open/resolve/d793c969cf716001dcca18a0842c3d7e9de9e41b/data/chunk-000/file-000.parquet",
+          "bytes": 936245,
+          "sha256": "6c02a49ecd2fc047bf269e26bb76f9b19e64e3f468c731f855aa4a7cf0123964"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-cups-open"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-cups-open --sample"
+      ],
+      "summary": "50 episodes, 20,000 frames at 50 Hz. State [14], action [14]. Read 20,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，20,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 20,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-fork-pick-up",
+      "kind": "dataset",
+      "version": "6fa573d72f1a2d7c42fcbba4c9dd039b716c0161",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_fork_pick_up/tree/6fa573d72f1a2d7c42fcbba4c9dd039b716c0161",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_fork_pick_up/blob/6fa573d72f1a2d7c42fcbba4c9dd039b716c0161/README.md",
+      "title": "ALOHA Static Fork Pick Up · Trajectories",
+      "title_zh": "ALOHA Static Fork Pick Up · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_fork_pick_up/resolve/6fa573d72f1a2d7c42fcbba4c9dd039b716c0161/data/chunk-000/file-000.parquet",
+          "bytes": 3705045,
+          "sha256": "121dd4438088f04d3ec27f6effecf0f0371df0cdbda6fe5355184f5cce55e76e"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-fork-pick-up"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-fork-pick-up --sample"
+      ],
+      "summary": "100 episodes, 60,000 frames at 50 Hz. State [14], action [14]. Read 60,000 rows from the first of 1 control shards.",
+      "summary_zh": "100 条轨迹，60,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 60,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-pingpong-test",
+      "kind": "dataset",
+      "version": "fb29aadd5f0c3f78c439913984ef3bec7a297803",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_pingpong_test/tree/fb29aadd5f0c3f78c439913984ef3bec7a297803",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_pingpong_test/blob/fb29aadd5f0c3f78c439913984ef3bec7a297803/README.md",
+      "title": "ALOHA Static Pingpong Test · Trajectories",
+      "title_zh": "ALOHA Static Pingpong Test · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_pingpong_test/resolve/fb29aadd5f0c3f78c439913984ef3bec7a297803/data/chunk-000/file-000.parquet",
+          "bytes": 405608,
+          "sha256": "07e1acbe416ce53d5ac782d9730c8f9a9e7240f6b65a11bcef86801a883cf51c"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-pingpong-test"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-pingpong-test --sample"
+      ],
+      "summary": "10 episodes, 6,000 frames at 50 Hz. State [14], action [14]. Read 6,000 rows from the first of 1 control shards.",
+      "summary_zh": "10 条轨迹，6,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 6,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-pro-pencil",
+      "kind": "dataset",
+      "version": "94650b0ed274ec193005f97a80da738fc02aa928",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_pro_pencil/tree/94650b0ed274ec193005f97a80da738fc02aa928",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_pro_pencil/blob/94650b0ed274ec193005f97a80da738fc02aa928/README.md",
+      "title": "ALOHA Static Pro Pencil · Trajectories",
+      "title_zh": "ALOHA Static Pro Pencil · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_pro_pencil/resolve/94650b0ed274ec193005f97a80da738fc02aa928/data/chunk-000/file-000.parquet",
+          "bytes": 549245,
+          "sha256": "8c0cc2941ba6354945d0d1f32aaed21a58061f21c91d328cb5c56c40d3187190"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-pro-pencil"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-pro-pencil --sample"
+      ],
+      "summary": "25 episodes, 8,750 frames at 50 Hz. State [14], action [14]. Read 8,750 rows from the first of 1 control shards.",
+      "summary_zh": "25 条轨迹，8,750 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 8,750 行。"
+    },
+    {
+      "id": "demos-aloha-static-screw-driver",
+      "kind": "dataset",
+      "version": "21eead16760a8d94d449cadf4bc438b322ab528d",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_screw_driver/tree/21eead16760a8d94d449cadf4bc438b322ab528d",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_screw_driver/blob/21eead16760a8d94d449cadf4bc438b322ab528d/README.md",
+      "title": "ALOHA Static Screw Driver · Trajectories",
+      "title_zh": "ALOHA Static Screw Driver · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_screw_driver/resolve/21eead16760a8d94d449cadf4bc438b322ab528d/data/chunk-000/file-000.parquet",
+          "bytes": 1286640,
+          "sha256": "b2d912c8adecdcd4c968f41ed2a5478f7a47268d8daa443b898c4a27b7d1de51"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-screw-driver"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-screw-driver --sample"
+      ],
+      "summary": "50 episodes, 20,000 frames at 50 Hz. State [14], action [14]. Read 20,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，20,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 20,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-tape",
+      "kind": "dataset",
+      "version": "92955878beb0da15eee5d4d869841577f87e903e",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_tape/tree/92955878beb0da15eee5d4d869841577f87e903e",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_tape/blob/92955878beb0da15eee5d4d869841577f87e903e/README.md",
+      "title": "ALOHA Static Tape · Trajectories",
+      "title_zh": "ALOHA Static Tape · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_tape/resolve/92955878beb0da15eee5d4d869841577f87e903e/data/chunk-000/file-000.parquet",
+          "bytes": 1587778,
+          "sha256": "ff4e1640f3ab7586863332f333dc9341e3cf86b919664c6be90110d37e0ad6d4"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-tape"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-tape --sample"
+      ],
+      "summary": "50 episodes, 35,000 frames at 50 Hz. State [14], action [14]. Read 35,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，35,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 35,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-thread-velcro",
+      "kind": "dataset",
+      "version": "0c821c87334087dc8d385f55f236e9f9e5565ebf",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_thread_velcro/tree/0c821c87334087dc8d385f55f236e9f9e5565ebf",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_thread_velcro/blob/0c821c87334087dc8d385f55f236e9f9e5565ebf/README.md",
+      "title": "ALOHA Static Thread Velcro · Trajectories",
+      "title_zh": "ALOHA Static Thread Velcro · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_thread_velcro/resolve/0c821c87334087dc8d385f55f236e9f9e5565ebf/data/chunk-000/file-000.parquet",
+          "bytes": 1573478,
+          "sha256": "76d530e6a59a9c4448d38b3c7a6948824499ba0a1dda4d1aa7a7b7f0f6144cde"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-thread-velcro"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-thread-velcro --sample"
+      ],
+      "summary": "49 episodes, 34,300 frames at 50 Hz. State [14], action [14]. Read 34,300 rows from the first of 1 control shards.",
+      "summary_zh": "49 条轨迹，34,300 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 34,300 行。"
+    },
+    {
+      "id": "demos-aloha-static-towel",
+      "kind": "dataset",
+      "version": "13ad96f5ed0e219e48c72471626a2e3d0eb5aeff",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_towel/tree/13ad96f5ed0e219e48c72471626a2e3d0eb5aeff",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_towel/blob/13ad96f5ed0e219e48c72471626a2e3d0eb5aeff/README.md",
+      "title": "ALOHA Static Towel · Trajectories",
+      "title_zh": "ALOHA Static Towel · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_towel/resolve/13ad96f5ed0e219e48c72471626a2e3d0eb5aeff/data/chunk-000/file-000.parquet",
+          "bytes": 1773530,
+          "sha256": "aa61a929598903401e10d9b677bd2f2df480da0c912b6a85a27541028155fa1b"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-towel"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-towel --sample"
+      ],
+      "summary": "50 episodes, 25,000 frames at 50 Hz. State [14], action [14]. Read 25,000 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，25,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 25,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-vinh-cup",
+      "kind": "dataset",
+      "version": "1dcb5a15701f6a9f4f90f39ad054b4d525f7883b",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup/tree/1dcb5a15701f6a9f4f90f39ad054b4d525f7883b",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup/blob/1dcb5a15701f6a9f4f90f39ad054b4d525f7883b/README.md",
+      "title": "ALOHA Static Vinh Cup · Trajectories",
+      "title_zh": "ALOHA Static Vinh Cup · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup/resolve/1dcb5a15701f6a9f4f90f39ad054b4d525f7883b/data/chunk-000/file-000.parquet",
+          "bytes": 2907066,
+          "sha256": "7b1401e1c0d7f422062625c568ffccd11973c30925d11e484e64a5acd9f0f07a"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-vinh-cup"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-vinh-cup --sample"
+      ],
+      "summary": "101 episodes, 45,500 frames at 50 Hz. State [14], action [14]. Read 45,500 rows from the first of 1 control shards.",
+      "summary_zh": "101 条轨迹，45,500 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 45,500 行。"
+    },
+    {
+      "id": "demos-aloha-static-vinh-cup-left",
+      "kind": "dataset",
+      "version": "dab1a67546dab14b7d91a3f8c38cd87aa9be5e49",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup_left/tree/dab1a67546dab14b7d91a3f8c38cd87aa9be5e49",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup_left/blob/dab1a67546dab14b7d91a3f8c38cd87aa9be5e49/README.md",
+      "title": "ALOHA Static Vinh Cup Left · Trajectories",
+      "title_zh": "ALOHA Static Vinh Cup Left · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_vinh_cup_left/resolve/dab1a67546dab14b7d91a3f8c38cd87aa9be5e49/data/chunk-000/file-000.parquet",
+          "bytes": 3176828,
+          "sha256": "0076b50976c1bc1ecd43c80bbc391c0d416c1acda2e614842ec51f980d0a5fbb"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-vinh-cup-left"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-vinh-cup-left --sample"
+      ],
+      "summary": "100 episodes, 50,000 frames at 50 Hz. State [14], action [14]. Read 50,000 rows from the first of 1 control shards.",
+      "summary_zh": "100 条轨迹，50,000 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 50,000 行。"
+    },
+    {
+      "id": "demos-aloha-static-ziploc-slide",
+      "kind": "dataset",
+      "version": "ef8fef75fe96d4f35bdd8bf7bb5035709176f1f9",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_static_ziploc_slide/tree/ef8fef75fe96d4f35bdd8bf7bb5035709176f1f9",
+      "license_url": "https://huggingface.co/datasets/lerobot/aloha_static_ziploc_slide/blob/ef8fef75fe96d4f35bdd8bf7bb5035709176f1f9/README.md",
+      "title": "ALOHA Static Ziploc Slide · Trajectories",
+      "title_zh": "ALOHA Static Ziploc Slide · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/aloha_static_ziploc_slide/resolve/ef8fef75fe96d4f35bdd8bf7bb5035709176f1f9/data/chunk-000/file-000.parquet",
+          "bytes": 812977,
+          "sha256": "e6f4b72bccafcdcec991f2269d0fb31671dd93e571b6c952eecc92fc5920cebe"
+        }
+      ],
+      "compatibility": [
+        "demos-aloha-static-ziploc-slide"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "aloha"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-aloha-static-ziploc-slide --sample"
+      ],
+      "summary": "56 episodes, 16,800 frames at 50 Hz. State [14], action [14]. Read 16,800 rows from the first of 1 control shards.",
+      "summary_zh": "56 条轨迹，16,800 帧，50 Hz。状态 [14]，动作 [14]。共 1 个控制分片，已读取首片 16,800 行。"
+    },
+    {
+      "id": "demos-asu-table-top",
+      "kind": "dataset",
+      "version": "8067c85183c2c118b660e5dc3c6f92aaca32fb6a",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/asu_table_top/tree/8067c85183c2c118b660e5dc3c6f92aaca32fb6a",
+      "license_url": "https://huggingface.co/datasets/lerobot/asu_table_top/blob/8067c85183c2c118b660e5dc3c6f92aaca32fb6a/README.md",
+      "title": "Asu Table Top · Trajectories",
+      "title_zh": "Asu Table Top · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/asu_table_top/resolve/8067c85183c2c118b660e5dc3c6f92aaca32fb6a/data/chunk-000/file-000.parquet",
+          "bytes": 2415423,
+          "sha256": "1839b02c50faeeffec81cbc8db9b9e4edc4a658e6725f6c8ff2112be636c67a8"
+        }
+      ],
+      "compatibility": [
+        "demos-asu-table-top"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "asu"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-asu-table-top --sample"
+      ],
+      "summary": "110 episodes, 26,113 frames at 5 Hz. State [7], action [7]. Read 26,113 rows from the first of 1 control shards.",
+      "summary_zh": "110 条轨迹，26,113 帧，5 Hz。状态 [7]，动作 [7]。共 1 个控制分片，已读取首片 26,113 行。"
+    },
+    {
+      "id": "demos-austin-buds-dataset",
+      "kind": "dataset",
+      "version": "d9f9289c349f4985e525bf38f3dea0f1c63ec146",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/austin_buds_dataset/tree/d9f9289c349f4985e525bf38f3dea0f1c63ec146",
+      "license_url": "https://huggingface.co/datasets/lerobot/austin_buds_dataset/blob/d9f9289c349f4985e525bf38f3dea0f1c63ec146/README.md",
+      "title": "Austin Buds Dataset · Trajectories",
+      "title_zh": "Austin Buds Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/austin_buds_dataset/resolve/d9f9289c349f4985e525bf38f3dea0f1c63ec146/data/chunk-000/file-000.parquet",
+          "bytes": 3964173,
+          "sha256": "6b5cb9cbbf9dd38669cf6c86829d369a87aa179dbe3816840bd2dfe66c20e7db"
+        }
+      ],
+      "compatibility": [
+        "demos-austin-buds-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "austin"
+      ],
+      "summary": "50 episodes, 34,112 frames at 5 Hz. State [24], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "50 条轨迹，34,112 帧，5 Hz。状态 [24]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-austin-sailor-dataset",
+      "kind": "dataset",
+      "version": "50985d8a1cdbe136ddc59e7ad91d1a2c30e412d1",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/austin_sailor_dataset/tree/50985d8a1cdbe136ddc59e7ad91d1a2c30e412d1",
+      "license_url": "https://huggingface.co/datasets/lerobot/austin_sailor_dataset/blob/50985d8a1cdbe136ddc59e7ad91d1a2c30e412d1/README.md",
+      "title": "Austin Sailor Dataset · Trajectories",
+      "title_zh": "Austin Sailor Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/austin_sailor_dataset/resolve/50985d8a1cdbe136ddc59e7ad91d1a2c30e412d1/data/chunk-000/file-000.parquet",
+          "bytes": 16913991,
+          "sha256": "9b04a9e206ee41d8356b8d7b32e78b2e93d70dd72a1df6053d1b12012bac2afb"
+        }
+      ],
+      "compatibility": [
+        "demos-austin-sailor-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "austin"
+      ],
+      "summary": "240 episodes, 353,094 frames at 20 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "240 条轨迹，353,094 帧，20 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-austin-sirius-dataset",
+      "kind": "dataset",
+      "version": "dfc49b81782231edad89ce3156f1ef138eaba55e",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/austin_sirius_dataset/tree/dfc49b81782231edad89ce3156f1ef138eaba55e",
+      "license_url": "https://huggingface.co/datasets/lerobot/austin_sirius_dataset/blob/dfc49b81782231edad89ce3156f1ef138eaba55e/README.md",
+      "title": "Austin Sirius Dataset · Trajectories",
+      "title_zh": "Austin Sirius Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/austin_sirius_dataset/resolve/dfc49b81782231edad89ce3156f1ef138eaba55e/data/chunk-000/file-000.parquet",
+          "bytes": 15792844,
+          "sha256": "adb4fa51f44c4ee8944cc1bc8bf7428a44a2afed8eb3495469b992c172a73bd8"
+        }
+      ],
+      "compatibility": [
+        "demos-austin-sirius-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "austin"
+      ],
+      "summary": "559 episodes, 279,939 frames at 20 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "559 条轨迹，279,939 帧，20 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-autolab-ur5",
+      "kind": "dataset",
+      "version": "c4e26a697fc4c04776b0558f83e563d14be0109f",
+      "license": "CC-BY-4.0",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_autolab_ur5/tree/c4e26a697fc4c04776b0558f83e563d14be0109f",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_autolab_ur5/blob/c4e26a697fc4c04776b0558f83e563d14be0109f/README.md",
+      "title": "Berkeley Autolab UR5 · Trajectories",
+      "title_zh": "Berkeley Autolab UR5 · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_autolab_ur5/resolve/c4e26a697fc4c04776b0558f83e563d14be0109f/data/chunk-000/file-000.parquet",
+          "bytes": 4863218,
+          "sha256": "3f0d7ecbc3b81c9e18285f579ec9df50a5e83f9a4a2661ae836e7d9298afd9f4"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-autolab-ur5"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "1,000 episodes, 97,939 frames at 5 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,000 条轨迹，97,939 帧，5 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-cable-routing",
+      "kind": "dataset",
+      "version": "20a7774a714a5daf56b220e01635425f2cb9745b",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_cable_routing/tree/20a7774a714a5daf56b220e01635425f2cb9745b",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_cable_routing/blob/20a7774a714a5daf56b220e01635425f2cb9745b/README.md",
+      "title": "Berkeley Cable Routing · Trajectories",
+      "title_zh": "Berkeley Cable Routing · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_cable_routing/resolve/20a7774a714a5daf56b220e01635425f2cb9745b/data/chunk-000/episode_000000.parquet",
+          "bytes": 6284,
+          "sha256": "4767b5c9fa36f5c9e2bf046febe0d4a92c4e13cea3cf8e1e90f041ca98a73008"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-cable-routing"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "1,647 episodes, 42,328 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,647 条轨迹，42,328 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-fanuc-manipulation",
+      "kind": "dataset",
+      "version": "51bdefb6c7f24659fb3cfef61ba70246062193c2",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_fanuc_manipulation/tree/51bdefb6c7f24659fb3cfef61ba70246062193c2",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_fanuc_manipulation/blob/51bdefb6c7f24659fb3cfef61ba70246062193c2/README.md",
+      "title": "Berkeley Fanuc Manipulation · Trajectories",
+      "title_zh": "Berkeley Fanuc Manipulation · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_fanuc_manipulation/resolve/51bdefb6c7f24659fb3cfef61ba70246062193c2/data/chunk-000/file-000.parquet",
+          "bytes": 2675691,
+          "sha256": "b293d76802a8ec8c72243e5befb9030c304677aed799e3583239a9244426282d"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-fanuc-manipulation"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "415 episodes, 62,613 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "415 条轨迹，62,613 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-gnm-cory-hall",
+      "kind": "dataset",
+      "version": "9aa4a06750ab4d7fa7a2ae6d774d82a11f20c6fc",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall/tree/9aa4a06750ab4d7fa7a2ae6d774d82a11f20c6fc",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall/blob/9aa4a06750ab4d7fa7a2ae6d774d82a11f20c6fc/README.md",
+      "title": "Berkeley Gnm Cory Hall · Trajectories",
+      "title_zh": "Berkeley Gnm Cory Hall · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_gnm_cory_hall/resolve/9aa4a06750ab4d7fa7a2ae6d774d82a11f20c6fc/data/chunk-000/file-000.parquet",
+          "bytes": 6728482,
+          "sha256": "22ebb136cdcdeb91cad446e183435b6215b66b54dfcc3a22318d02a217ea3a86"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-gnm-cory-hall"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "7,331 episodes, 156,012 frames at 5 Hz. State [9], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "7,331 条轨迹，156,012 帧，5 Hz。状态 [9]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-gnm-recon",
+      "kind": "dataset",
+      "version": "bce624b353d7420ea1daa6acc75c95ceaa741fc1",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_gnm_recon/tree/bce624b353d7420ea1daa6acc75c95ceaa741fc1",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_gnm_recon/blob/bce624b353d7420ea1daa6acc75c95ceaa741fc1/README.md",
+      "title": "Berkeley Gnm Recon · Trajectories",
+      "title_zh": "Berkeley Gnm Recon · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_gnm_recon/resolve/bce624b353d7420ea1daa6acc75c95ceaa741fc1/data/chunk-000/episode_000000.parquet",
+          "bytes": 10926,
+          "sha256": "fb3d069fe681a20719d7d9681ad1810ed81b3f6cd414ec3ec6a452eb0c8951e6"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-gnm-recon"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "11,834 episodes, 610,907 frames at 3 Hz. State [9], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "11,834 条轨迹，610,907 帧，3 Hz。状态 [9]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-gnm-sac-son",
+      "kind": "dataset",
+      "version": "325f7e57b15de6bcdcca7c0269a31e94fe14888d",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_gnm_sac_son/tree/325f7e57b15de6bcdcca7c0269a31e94fe14888d",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_gnm_sac_son/blob/325f7e57b15de6bcdcca7c0269a31e94fe14888d/README.md",
+      "title": "Berkeley Gnm Sac Son · Trajectories",
+      "title_zh": "Berkeley Gnm Sac Son · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_gnm_sac_son/resolve/325f7e57b15de6bcdcca7c0269a31e94fe14888d/data/chunk-000/file-000.parquet",
+          "bytes": 9107513,
+          "sha256": "043b3f6b7849b054bd50d8eee543cae062de676d977dc8fbbff0b48fbb05902c"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-gnm-sac-son"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "2,955 episodes, 241,059 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "2,955 条轨迹，241,059 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-mvp",
+      "kind": "dataset",
+      "version": "076135b96e92917da3404c2aa3d97e36f312cf73",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_mvp/tree/076135b96e92917da3404c2aa3d97e36f312cf73",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_mvp/blob/076135b96e92917da3404c2aa3d97e36f312cf73/README.md",
+      "title": "Berkeley Mvp · Trajectories",
+      "title_zh": "Berkeley Mvp · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_mvp/resolve/076135b96e92917da3404c2aa3d97e36f312cf73/data/chunk-000/file-000.parquet",
+          "bytes": 3800829,
+          "sha256": "ed3cc81cc0273213034790a4d00416c6e50de5e7d13d4a11683095ccd26a53ce"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-mvp"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "480 episodes, 45,308 frames at 5 Hz. State [15], action [8]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "480 条轨迹，45,308 帧，5 Hz。状态 [15]，动作 [8]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-berkeley-rpt",
+      "kind": "dataset",
+      "version": "692eff9f1d091c33bfad88d77bf0094a14e6fc76",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/berkeley_rpt/tree/692eff9f1d091c33bfad88d77bf0094a14e6fc76",
+      "license_url": "https://huggingface.co/datasets/lerobot/berkeley_rpt/blob/692eff9f1d091c33bfad88d77bf0094a14e6fc76/README.md",
+      "title": "Berkeley Rpt · Trajectories",
+      "title_zh": "Berkeley Rpt · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/berkeley_rpt/resolve/692eff9f1d091c33bfad88d77bf0094a14e6fc76/data/chunk-000/file-000.parquet",
+          "bytes": 25177454,
+          "sha256": "b646ac63224e03b2c951018b30d3bcca63d3bd951a632e62a9be8ab91b1c1e55"
+        }
+      ],
+      "compatibility": [
+        "demos-berkeley-rpt"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "berkeley"
+      ],
+      "summary": "908 episodes, 392,578 frames at 30 Hz. State [8], action [8]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "908 条轨迹，392,578 帧，30 Hz。状态 [8]，动作 [8]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-cmu-franka-exploration-dataset",
+      "kind": "dataset",
+      "version": "d8105d004a7bde73e3d0c579e9bada9ef04c5c71",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/cmu_franka_exploration_dataset/tree/d8105d004a7bde73e3d0c579e9bada9ef04c5c71",
+      "license_url": "https://huggingface.co/datasets/lerobot/cmu_franka_exploration_dataset/blob/d8105d004a7bde73e3d0c579e9bada9ef04c5c71/README.md",
+      "title": "CMU Franka Exploration Dataset · Trajectories",
+      "title_zh": "CMU Franka Exploration Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/cmu_franka_exploration_dataset/resolve/d8105d004a7bde73e3d0c579e9bada9ef04c5c71/data/chunk-000/file-000.parquet",
+          "bytes": 98865,
+          "sha256": "0de54318d2440a74c08ff70d49fe09cdbaf5216def52647c797b004ef46473e6"
+        }
+      ],
+      "compatibility": [
+        "demos-cmu-franka-exploration-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "cmu"
+      ],
+      "summary": "199 episodes, 1,990 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "199 条轨迹，1,990 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-cmu-play-fusion",
+      "kind": "dataset",
+      "version": "7e71e26a7c28ae04300034af3e9f6594b9df9e42",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/cmu_play_fusion/tree/7e71e26a7c28ae04300034af3e9f6594b9df9e42",
+      "license_url": "https://huggingface.co/datasets/lerobot/cmu_play_fusion/blob/7e71e26a7c28ae04300034af3e9f6594b9df9e42/README.md",
+      "title": "CMU Play Fusion · Trajectories",
+      "title_zh": "CMU Play Fusion · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/cmu_play_fusion/resolve/7e71e26a7c28ae04300034af3e9f6594b9df9e42/data/chunk-000/file-000.parquet",
+          "bytes": 14606992,
+          "sha256": "fa2c35d8f97f582ab625fb98cf96576a12789ca9c797d964638d4c60c6ff2281"
+        }
+      ],
+      "compatibility": [
+        "demos-cmu-play-fusion"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "cmu"
+      ],
+      "summary": "576 episodes, 235,922 frames at 5 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "576 条轨迹，235,922 帧，5 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-cmu-stretch",
+      "kind": "dataset",
+      "version": "d84574233973ea9a292babd008256d2290a3f96e",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/cmu_stretch/tree/d84574233973ea9a292babd008256d2290a3f96e",
+      "license_url": "https://huggingface.co/datasets/lerobot/cmu_stretch/blob/d84574233973ea9a292babd008256d2290a3f96e/README.md",
+      "title": "CMU Stretch · Trajectories",
+      "title_zh": "CMU Stretch · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/cmu_stretch/resolve/d84574233973ea9a292babd008256d2290a3f96e/data/chunk-000/file-000.parquet",
+          "bytes": 655555,
+          "sha256": "3166f4c5e3de48308aa61eaf08fc445cbb9356b6b92f68fb90a7aab967bf07d4"
+        }
+      ],
+      "compatibility": [
+        "demos-cmu-stretch"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "cmu"
+      ],
+      "summary": "135 episodes, 25,016 frames at 5 Hz. State [4], action [8]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "135 条轨迹，25,016 帧，5 Hz。状态 [4]，动作 [8]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-columbia-cairlab-pusht-real",
+      "kind": "dataset",
+      "version": "66482aa15878b5362c98620f7f60ee23ef1d5a2c",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/columbia_cairlab_pusht_real/tree/66482aa15878b5362c98620f7f60ee23ef1d5a2c",
+      "license_url": "https://huggingface.co/datasets/lerobot/columbia_cairlab_pusht_real/blob/66482aa15878b5362c98620f7f60ee23ef1d5a2c/README.md",
+      "title": "Columbia Cairlab PushT Real · Trajectories",
+      "title_zh": "Columbia Cairlab PushT Real · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/columbia_cairlab_pusht_real/resolve/66482aa15878b5362c98620f7f60ee23ef1d5a2c/data/chunk-000/file-000.parquet",
+          "bytes": 992234,
+          "sha256": "1a26b27431cc0c774abf6be02027c99654f8a01445a6775c52fcdb5d843093ab"
+        }
+      ],
+      "compatibility": [
+        "demos-columbia-cairlab-pusht-real"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "columbia"
+      ],
+      "summary": "136 episodes, 27,808 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "136 条轨迹，27,808 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-conq-hose-manipulation",
+      "kind": "dataset",
+      "version": "a7e212c5ce3b0924e80c64d27ca8aa5225d4e0ce",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/conq_hose_manipulation/tree/a7e212c5ce3b0924e80c64d27ca8aa5225d4e0ce",
+      "license_url": "https://huggingface.co/datasets/lerobot/conq_hose_manipulation/blob/a7e212c5ce3b0924e80c64d27ca8aa5225d4e0ce/README.md",
+      "title": "Conq Hose Manipulation · Trajectories",
+      "title_zh": "Conq Hose Manipulation · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/conq_hose_manipulation/resolve/a7e212c5ce3b0924e80c64d27ca8aa5225d4e0ce/data/chunk-000/file-000.parquet",
+          "bytes": 3091316,
+          "sha256": "bf3397c82749e91beb2aac03158175ba6b3f9cf6df9e260334255ee485a2f1f1"
+        }
+      ],
+      "compatibility": [
+        "demos-conq-hose-manipulation"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "conq"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-conq-hose-manipulation --sample"
+      ],
+      "summary": "139 episodes, 8,277 frames at 30 Hz. State [68], action [7]. Read 8,277 rows from the first of 1 control shards.",
+      "summary_zh": "139 条轨迹，8,277 帧，30 Hz。状态 [68]，动作 [7]。共 1 个控制分片，已读取首片 8,277 行。"
+    },
+    {
+      "id": "policy-diffusion-pusht",
+      "kind": "weights",
+      "version": "046fc281b07dcb97b191aaf3d48b457347f3dabe",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/diffusion_pusht/tree/046fc281b07dcb97b191aaf3d48b457347f3dabe",
+      "license_url": "https://huggingface.co/lerobot/diffusion_pusht/blob/046fc281b07dcb97b191aaf3d48b457347f3dabe/README.md",
+      "title": "Diffusion PushT · Policy",
+      "title_zh": "Diffusion PushT · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/diffusion_pusht/resolve/046fc281b07dcb97b191aaf3d48b457347f3dabe/model.safetensors",
+          "bytes": 1050861472,
+          "sha256": "42bddc7d0fe1ef928d708c207a2c9bb8ab7166c2d2b28d3c6abb955e18fb7594"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "diffusion"
+      ],
+      "compatibility": [
+        "lerobot-diffusion",
+        "demos-pusht"
+      ],
+      "summary": "Action [2]. Read the config and Safetensors header (213 tensors). Full weights untested. Model card cites lerobot/pusht.",
+      "summary_zh": "动作 [2]。已检查配置和 Safetensors 文件头（213 个张量），未加载完整权重。 模型卡列出 lerobot/pusht。"
+    },
+    {
+      "id": "policy-diffusion-pusht-keypoints",
+      "kind": "weights",
+      "version": "fb2cd6fca7ed06eddcc818d379495b4e558575fd",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/diffusion_pusht_keypoints/tree/fb2cd6fca7ed06eddcc818d379495b4e558575fd",
+      "license_url": "https://huggingface.co/lerobot/diffusion_pusht_keypoints/blob/fb2cd6fca7ed06eddcc818d379495b4e558575fd/README.md",
+      "title": "Diffusion PushT Keypoints · Policy",
+      "title_zh": "Diffusion PushT Keypoints · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/diffusion_pusht_keypoints/resolve/fb2cd6fca7ed06eddcc818d379495b4e558575fd/model.safetensors",
+          "bytes": 995055528,
+          "sha256": "ba5dc5fca08ab8a2a6ce1be7ecda15d08b9cfa2e8c2d59206572278b4d45e89d"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "diffusion"
+      ],
+      "compatibility": [
+        "lerobot-diffusion",
+        "demos-pusht-keypoints"
+      ],
+      "summary": "Action [2]. Read the config and Safetensors header (148 tensors). Full weights untested. Model card cites lerobot/pusht_keypoints.",
+      "summary_zh": "动作 [2]。已检查配置和 Safetensors 文件头（148 个张量），未加载完整权重。 模型卡列出 lerobot/pusht_keypoints。"
+    },
+    {
+      "id": "demos-dlr-edan-shared-control",
+      "kind": "dataset",
+      "version": "2e7a7879c3f467e468132ab719835bd432a0aeb2",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/dlr_edan_shared_control/tree/2e7a7879c3f467e468132ab719835bd432a0aeb2",
+      "license_url": "https://huggingface.co/datasets/lerobot/dlr_edan_shared_control/blob/2e7a7879c3f467e468132ab719835bd432a0aeb2/README.md",
+      "title": "DLR Edan Shared Control · Trajectories",
+      "title_zh": "DLR Edan Shared Control · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/dlr_edan_shared_control/resolve/2e7a7879c3f467e468132ab719835bd432a0aeb2/data/chunk-000/file-000.parquet",
+          "bytes": 739207,
+          "sha256": "e0f56dc2ef622ffbb6e8cbab4bbadedaf8e313f68e5b0bdbc9536d7dc6e86717"
+        }
+      ],
+      "compatibility": [
+        "demos-dlr-edan-shared-control"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "dlr"
+      ],
+      "summary": "104 episodes, 8,928 frames at 5 Hz. State [7], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "104 条轨迹，8,928 帧，5 Hz。状态 [7]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-dlr-sara-grid-clamp",
+      "kind": "dataset",
+      "version": "1470122a60d60b608db9f2c2a7d4f1f25ae9041c",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/dlr_sara_grid_clamp/tree/1470122a60d60b608db9f2c2a7d4f1f25ae9041c",
+      "license_url": "https://huggingface.co/datasets/lerobot/dlr_sara_grid_clamp/blob/1470122a60d60b608db9f2c2a7d4f1f25ae9041c/README.md",
+      "title": "DLR Sara Grid Clamp · Trajectories",
+      "title_zh": "DLR Sara Grid Clamp · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/dlr_sara_grid_clamp/resolve/1470122a60d60b608db9f2c2a7d4f1f25ae9041c/data/chunk-000/file-000.parquet",
+          "bytes": 886150,
+          "sha256": "3625939c0eaba9f358fe7c0026a2490ec7b34730c21337d5e47b5d94745c2e07"
+        }
+      ],
+      "compatibility": [
+        "demos-dlr-sara-grid-clamp"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "dlr"
+      ],
+      "summary": "107 episodes, 7,622 frames at 5 Hz. State [12], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "107 条轨迹，7,622 帧，5 Hz。状态 [12]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-dlr-sara-pour",
+      "kind": "dataset",
+      "version": "4246fa6111ab2682b1c39f44b045faec9ad41de7",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/dlr_sara_pour/tree/4246fa6111ab2682b1c39f44b045faec9ad41de7",
+      "license_url": "https://huggingface.co/datasets/lerobot/dlr_sara_pour/blob/4246fa6111ab2682b1c39f44b045faec9ad41de7/README.md",
+      "title": "DLR Sara Pour · Trajectories",
+      "title_zh": "DLR Sara Pour · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/dlr_sara_pour/resolve/4246fa6111ab2682b1c39f44b045faec9ad41de7/data/chunk-000/file-000.parquet",
+          "bytes": 1056327,
+          "sha256": "362cd2240f2e01e30520a2b06f46cea01d50bd56376f43b8760ed5ef380793fa"
+        }
+      ],
+      "compatibility": [
+        "demos-dlr-sara-pour"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "dlr"
+      ],
+      "summary": "100 episodes, 12,971 frames at 5 Hz. State [6], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "100 条轨迹，12,971 帧，5 Hz。状态 [6]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-example-hil-serl-dataset",
+      "kind": "dataset",
+      "version": "828ec53664f7298a284bcde569b4ae4d1da19675",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/example_hil_serl_dataset/tree/828ec53664f7298a284bcde569b4ae4d1da19675",
+      "license_url": "https://huggingface.co/datasets/lerobot/example_hil_serl_dataset/blob/828ec53664f7298a284bcde569b4ae4d1da19675/README.md",
+      "title": "Example HIL SERL Dataset · Trajectories",
+      "title_zh": "Example HIL SERL Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/example_hil_serl_dataset/resolve/828ec53664f7298a284bcde569b4ae4d1da19675/data/chunk-000/file-000.parquet",
+          "bytes": 36202,
+          "sha256": "3cee6dfd0732d8c4b200e3b1949b92eb28cd7047e95a3fb4b2d90bfb66810bbd"
+        }
+      ],
+      "compatibility": [
+        "demos-example-hil-serl-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "example"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-example-hil-serl-dataset --sample"
+      ],
+      "summary": "15 episodes, 608 frames at 10 Hz. State [18], action [4]. Read 608 rows from the first of 1 control shards.",
+      "summary_zh": "15 条轨迹，608 帧，10 Hz。状态 [18]，动作 [4]。共 1 个控制分片，已读取首片 608 行。"
+    },
+    {
+      "id": "policy-fastwam-base",
+      "kind": "weights",
+      "version": "385a4bd1df7a7895b24c6e530482092b7b08a783",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/fastwam_base/tree/385a4bd1df7a7895b24c6e530482092b7b08a783",
+      "license_url": "https://huggingface.co/lerobot/fastwam_base/blob/385a4bd1df7a7895b24c6e530482092b7b08a783/README.md",
+      "title": "FastWAM Base · Policy",
+      "title_zh": "FastWAM Base · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/fastwam_base/resolve/385a4bd1df7a7895b24c6e530482092b7b08a783/model.safetensors",
+          "bytes": 12041526464,
+          "sha256": "98d0e81591a412f6284188bb7d5120b8477f187c753b4791ceeec92af08fd631"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "fastwam"
+      ],
+      "compatibility": [
+        "lerobot-fastwam"
+      ],
+      "summary": "Action [7]. Read the config and Safetensors header (1645 tensors). Full weights untested.",
+      "summary_zh": "动作 [7]。已检查配置和 Safetensors 文件头（1645 个张量），未加载完整权重。"
+    },
+    {
+      "id": "demos-fmb",
+      "kind": "dataset",
+      "version": "76c86f111d328229773288bf60d5b5b50e047e8d",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/fmb/tree/76c86f111d328229773288bf60d5b5b50e047e8d",
+      "license_url": "https://huggingface.co/datasets/lerobot/fmb/blob/76c86f111d328229773288bf60d5b5b50e047e8d/README.md",
+      "title": "Fmb · Trajectories",
+      "title_zh": "Fmb · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/fmb/resolve/76c86f111d328229773288bf60d5b5b50e047e8d/data/chunk-000/file-000.parquet",
+          "bytes": 17449702,
+          "sha256": "e6ca76dbcc120a9741660dc261c740f1787dd1a53b92ce57aa64c569183cdf71"
+        }
+      ],
+      "compatibility": [
+        "demos-fmb"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "fmb"
+      ],
+      "summary": "1,804 episodes, 338,188 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,804 条轨迹，338,188 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-high-quality-folding",
+      "kind": "dataset",
+      "version": "c9eb858d4b84e520edecbda84a3534c3c1e78436",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/high_quality_folding/tree/c9eb858d4b84e520edecbda84a3534c3c1e78436",
+      "license_url": "https://huggingface.co/datasets/lerobot/high_quality_folding/blob/c9eb858d4b84e520edecbda84a3534c3c1e78436/README.md",
+      "title": "High Quality Folding · Trajectories",
+      "title_zh": "High Quality Folding · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/high_quality_folding/resolve/c9eb858d4b84e520edecbda84a3534c3c1e78436/data/chunk-000/file-000.parquet",
+          "bytes": 71232018,
+          "sha256": "b1d44f671cf3444fb9ca69eb730ce7033d80c536a0b0c7c2dcfb6e6f9df4e9cc"
+        }
+      ],
+      "compatibility": [
+        "demos-high-quality-folding"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "high"
+      ],
+      "summary": "1,200 episodes, 3,254,196 frames at 30 Hz. State [16], action [16]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,200 条轨迹，3,254,196 帧，30 Hz。状态 [16]，动作 [16]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-iamlab-cmu-pickup-insert",
+      "kind": "dataset",
+      "version": "5806e1046ce14774c0161d7887aec9cf284497e3",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/iamlab_cmu_pickup_insert/tree/5806e1046ce14774c0161d7887aec9cf284497e3",
+      "license_url": "https://huggingface.co/datasets/lerobot/iamlab_cmu_pickup_insert/blob/5806e1046ce14774c0161d7887aec9cf284497e3/README.md",
+      "title": "Iamlab CMU Pickup Insert · Trajectories",
+      "title_zh": "Iamlab CMU Pickup Insert · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/iamlab_cmu_pickup_insert/resolve/5806e1046ce14774c0161d7887aec9cf284497e3/data/chunk-000/file-000.parquet",
+          "bytes": 9928281,
+          "sha256": "dd942dee6fe66e4de99334df9b7a62e6c31ed0ca0e38c8a0218c5f6020c15443"
+        }
+      ],
+      "compatibility": [
+        "demos-iamlab-cmu-pickup-insert"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "iamlab"
+      ],
+      "summary": "631 episodes, 146,241 frames at 20 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "631 条轨迹，146,241 帧，20 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-imperialcollege-sawyer-wrist-cam",
+      "kind": "dataset",
+      "version": "fa2512d0965ce44ec2c4abb9f67f5780197b0586",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/imperialcollege_sawyer_wrist_cam/tree/fa2512d0965ce44ec2c4abb9f67f5780197b0586",
+      "license_url": "https://huggingface.co/datasets/lerobot/imperialcollege_sawyer_wrist_cam/blob/fa2512d0965ce44ec2c4abb9f67f5780197b0586/README.md",
+      "title": "Imperialcollege Sawyer Wrist Cam · Trajectories",
+      "title_zh": "Imperialcollege Sawyer Wrist Cam · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/imperialcollege_sawyer_wrist_cam/resolve/fa2512d0965ce44ec2c4abb9f67f5780197b0586/data/chunk-000/file-000.parquet",
+          "bytes": 322185,
+          "sha256": "4d4dcc99e8eff469f5465c56b89039509505b4acc401a520d3a862d5741dc04f"
+        }
+      ],
+      "compatibility": [
+        "demos-imperialcollege-sawyer-wrist-cam"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "imperialcollege"
+      ],
+      "summary": "170 episodes, 7,148 frames at 5 Hz. State [1], action [8]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "170 条轨迹，7,148 帧，5 Hz。状态 [1]，动作 [8]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-jaco-play",
+      "kind": "dataset",
+      "version": "265773f4d24610e89040a9e11e1e39cbf4c8a5db",
+      "license": "CC-BY-4.0",
+      "source": "https://huggingface.co/datasets/lerobot/jaco_play/tree/265773f4d24610e89040a9e11e1e39cbf4c8a5db",
+      "license_url": "https://huggingface.co/datasets/lerobot/jaco_play/blob/265773f4d24610e89040a9e11e1e39cbf4c8a5db/README.md",
+      "title": "Jaco Play · Trajectories",
+      "title_zh": "Jaco Play · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/jaco_play/resolve/265773f4d24610e89040a9e11e1e39cbf4c8a5db/data/chunk-000/file-000.parquet",
+          "bytes": 3735685,
+          "sha256": "b009f0961e627694272d35d14073ea6d9a3ee7427506739d6737575aa3609036"
+        }
+      ],
+      "compatibility": [
+        "demos-jaco-play"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "jaco"
+      ],
+      "summary": "1,085 episodes, 77,965 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,085 条轨迹，77,965 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-kaist-nonprehensile",
+      "kind": "dataset",
+      "version": "f12d4385f2f72897b2a673f810d8da083b342e88",
+      "license": "CC-BY-4.0",
+      "source": "https://huggingface.co/datasets/lerobot/kaist_nonprehensile/tree/f12d4385f2f72897b2a673f810d8da083b342e88",
+      "license_url": "https://huggingface.co/datasets/lerobot/kaist_nonprehensile/blob/f12d4385f2f72897b2a673f810d8da083b342e88/README.md",
+      "title": "Kaist Nonprehensile · Trajectories",
+      "title_zh": "Kaist Nonprehensile · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/kaist_nonprehensile/resolve/f12d4385f2f72897b2a673f810d8da083b342e88/data/chunk-000/file-000.parquet",
+          "bytes": 2652722,
+          "sha256": "9fc1e4efc47e12fab8fc297a5e5d05cbf9b3fec57b5cf51647480380e98b2d7e"
+        }
+      ],
+      "compatibility": [
+        "demos-kaist-nonprehensile"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "kaist"
+      ],
+      "summary": "201 episodes, 32,429 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "201 条轨迹，32,429 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-koch-pick-place-1-lego",
+      "kind": "dataset",
+      "version": "afc0b3e54679cb8a94283fbab5a4ccf0d405f10b",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/koch_pick_place_1_lego/tree/afc0b3e54679cb8a94283fbab5a4ccf0d405f10b",
+      "license_url": "https://huggingface.co/datasets/lerobot/koch_pick_place_1_lego/blob/afc0b3e54679cb8a94283fbab5a4ccf0d405f10b/README.md",
+      "title": "Koch Pick Place 1 Lego · Trajectories",
+      "title_zh": "Koch Pick Place 1 Lego · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/koch_pick_place_1_lego/resolve/afc0b3e54679cb8a94283fbab5a4ccf0d405f10b/data/chunk-000/file-000.parquet",
+          "bytes": 989817,
+          "sha256": "046b2e2d30a53329acff37c06e8d8ab0506c61db3a38fa33c95c5faf53bbc50c"
+        }
+      ],
+      "compatibility": [
+        "demos-koch-pick-place-1-lego"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "koch"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-koch-pick-place-1-lego --sample"
+      ],
+      "summary": "102 episodes, 39,693 frames at 30 Hz. State [6], action [6]. Read 39,693 rows from the first of 1 control shards.",
+      "summary_zh": "102 条轨迹，39,693 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 39,693 行。"
+    },
+    {
+      "id": "demos-koch-pick-place-1-lego-raph",
+      "kind": "dataset",
+      "version": "1e7afb6601bb4d2405962d27d58109dcfaddc096",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/koch_pick_place_1_lego_raph/tree/1e7afb6601bb4d2405962d27d58109dcfaddc096",
+      "license_url": "https://huggingface.co/datasets/lerobot/koch_pick_place_1_lego_raph/blob/1e7afb6601bb4d2405962d27d58109dcfaddc096/README.md",
+      "title": "Koch Pick Place 1 Lego Raph · Trajectories",
+      "title_zh": "Koch Pick Place 1 Lego Raph · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/koch_pick_place_1_lego_raph/resolve/1e7afb6601bb4d2405962d27d58109dcfaddc096/data/chunk-000/file-000.parquet",
+          "bytes": 840648,
+          "sha256": "6f649312d147fd899e5b3e898645f121184afb19285c0f72e9932574b1f10c94"
+        }
+      ],
+      "compatibility": [
+        "demos-koch-pick-place-1-lego-raph"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "koch"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-koch-pick-place-1-lego-raph --sample"
+      ],
+      "summary": "100 episodes, 32,951 frames at 30 Hz. State [6], action [6]. Read 32,951 rows from the first of 1 control shards.",
+      "summary_zh": "100 条轨迹，32,951 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 32,951 行。"
+    },
+    {
+      "id": "demos-koch-pick-place-5-lego",
+      "kind": "dataset",
+      "version": "af1f4ff76be9fa752424b176125119744a6ef3f6",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/koch_pick_place_5_lego/tree/af1f4ff76be9fa752424b176125119744a6ef3f6",
+      "license_url": "https://huggingface.co/datasets/lerobot/koch_pick_place_5_lego/blob/af1f4ff76be9fa752424b176125119744a6ef3f6/README.md",
+      "title": "Koch Pick Place 5 Lego · Trajectories",
+      "title_zh": "Koch Pick Place 5 Lego · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/koch_pick_place_5_lego/resolve/af1f4ff76be9fa752424b176125119744a6ef3f6/data/chunk-000/file-000.parquet",
+          "bytes": 989167,
+          "sha256": "092c0334a8e3dd4801174ba3388bf8c0c97a31fe1936fbee7e3efb3363bec766"
+        }
+      ],
+      "compatibility": [
+        "demos-koch-pick-place-5-lego"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "koch"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-koch-pick-place-5-lego --sample"
+      ],
+      "summary": "50 episodes, 37,972 frames at 30 Hz. State [6], action [6]. Read 37,972 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，37,972 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 37,972 行。"
+    },
+    {
+      "id": "demos-koch-pick-place-5-lego-random-pose",
+      "kind": "dataset",
+      "version": "e4c9188d25a62ae7736cffc188f785b592b63956",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/koch_pick_place_5_lego_random_pose/tree/e4c9188d25a62ae7736cffc188f785b592b63956",
+      "license_url": "https://huggingface.co/datasets/lerobot/koch_pick_place_5_lego_random_pose/blob/e4c9188d25a62ae7736cffc188f785b592b63956/README.md",
+      "title": "Koch Pick Place 5 Lego Random Pose · Trajectories",
+      "title_zh": "Koch Pick Place 5 Lego Random Pose · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/koch_pick_place_5_lego_random_pose/resolve/e4c9188d25a62ae7736cffc188f785b592b63956/data/chunk-000/file-000.parquet",
+          "bytes": 926054,
+          "sha256": "9c62f6c4f5e34b6b04d02e00c2af74c042af0963e382dbe28382054cfefaed72"
+        }
+      ],
+      "compatibility": [
+        "demos-koch-pick-place-5-lego-random-pose"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "koch"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-koch-pick-place-5-lego-random-pose --sample"
+      ],
+      "summary": "50 episodes, 36,013 frames at 30 Hz. State [6], action [6]. Read 36,013 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，36,013 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 36,013 行。"
+    },
+    {
+      "id": "demos-libero",
+      "kind": "dataset",
+      "version": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/libero/tree/a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+      "license_url": "https://huggingface.co/datasets/lerobot/libero/blob/a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4/README.md",
+      "title": "LIBERO · Trajectories",
+      "title_zh": "LIBERO · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/libero/resolve/a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4/data/chunk-000/file-000.parquet",
+          "bytes": 62796,
+          "sha256": "71e4088ce5877ba3234d0cde284c403f449ed560a656a2626e72fc2c3399502d"
+        }
+      ],
+      "compatibility": [
+        "demos-libero"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "libero",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-libero --sample"
+      ],
+      "summary": "1,693 episodes, 273,465 frames at 10.0 Hz. State [8], action [7]. Read 843 rows from the first of 377 control shards. This first shard is identical to the one in demos-libero-10.",
+      "summary_zh": "1,693 条轨迹，273,465 帧，10.0 Hz。状态 [8]，动作 [7]。共 377 个控制分片，已读取首片 843 行。首片与 demos-libero-10 相同。"
+    },
+    {
+      "id": "demos-libero-10",
+      "kind": "dataset",
+      "version": "551d7d86f25edd0ffeda8b60053c15438cfd1d6a",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/libero_10/tree/551d7d86f25edd0ffeda8b60053c15438cfd1d6a",
+      "license_url": "https://huggingface.co/datasets/lerobot/libero_10/blob/551d7d86f25edd0ffeda8b60053c15438cfd1d6a/README.md",
+      "title": "LIBERO 10 · Trajectories",
+      "title_zh": "LIBERO 10 · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/libero_10/resolve/551d7d86f25edd0ffeda8b60053c15438cfd1d6a/data/chunk-000/file-000.parquet",
+          "bytes": 62796,
+          "sha256": "71e4088ce5877ba3234d0cde284c403f449ed560a656a2626e72fc2c3399502d"
+        }
+      ],
+      "compatibility": [
+        "demos-libero-10"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "libero",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-libero-10 --sample"
+      ],
+      "summary": "379 episodes, 101,469 frames at 10 Hz. State [8], action [7]. Read 843 rows from the first of 147 control shards. This first shard is identical to the one in demos-libero.",
+      "summary_zh": "379 条轨迹，101,469 帧，10 Hz。状态 [8]，动作 [7]。共 147 个控制分片，已读取首片 843 行。首片与 demos-libero 相同。"
+    },
+    {
+      "id": "policy-lingbot-va-base",
+      "kind": "weights",
+      "version": "a9b1da7a194bbcf15531189035381d60de5977af",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/lingbot_va_base/tree/a9b1da7a194bbcf15531189035381d60de5977af",
+      "license_url": "https://huggingface.co/lerobot/lingbot_va_base/blob/a9b1da7a194bbcf15531189035381d60de5977af/README.md",
+      "title": "LingBot VA Base · Policy",
+      "title_zh": "LingBot VA Base · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/lingbot_va_base/resolve/a9b1da7a194bbcf15531189035381d60de5977af/model.safetensors",
+          "bytes": 10177841732,
+          "sha256": "ea5cb2517bfed7003f9f953175fe9deb07794d88833e7af34d1733640c7aa1d1"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "lingbot-va"
+      ],
+      "compatibility": [
+        "lerobot-lingbot-va"
+      ],
+      "summary": "Action [14]. Read the config and Safetensors header (839 tensors). Full weights untested.",
+      "summary_zh": "动作 [14]。已检查配置和 Safetensors 文件头（839 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-lingbot-va-libero-long",
+      "kind": "weights",
+      "version": "cf56f4c6f38f104b19b1352bc986b9fa25d98706",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/lingbot_va_libero_long/tree/cf56f4c6f38f104b19b1352bc986b9fa25d98706",
+      "license_url": "https://huggingface.co/lerobot/lingbot_va_libero_long/blob/cf56f4c6f38f104b19b1352bc986b9fa25d98706/README.md",
+      "title": "LingBot VA LIBERO Long · Policy",
+      "title_zh": "LingBot VA LIBERO Long · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/lingbot_va_libero_long/resolve/cf56f4c6f38f104b19b1352bc986b9fa25d98706/model.safetensors",
+          "bytes": 10177841732,
+          "sha256": "dab54f38cb66ae1f49d0357e08ea74327ed39d081bc97f8abf2a1f5c5639d19a"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "lingbot-va"
+      ],
+      "compatibility": [
+        "lerobot-lingbot-va"
+      ],
+      "summary": "Action [7]. Read the config and Safetensors header (839 tensors). Full weights untested.",
+      "summary_zh": "动作 [7]。已检查配置和 Safetensors 文件头（839 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-lingbot-va-robotwin",
+      "kind": "weights",
+      "version": "6d128a33268a8abb558bfc12d0f2d4e0225d7d64",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/lingbot_va_robotwin/tree/6d128a33268a8abb558bfc12d0f2d4e0225d7d64",
+      "license_url": "https://huggingface.co/lerobot/lingbot_va_robotwin/blob/6d128a33268a8abb558bfc12d0f2d4e0225d7d64/README.md",
+      "title": "LingBot VA Robotwin · Policy",
+      "title_zh": "LingBot VA Robotwin · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/lingbot_va_robotwin/resolve/6d128a33268a8abb558bfc12d0f2d4e0225d7d64/model.safetensors",
+          "bytes": 10177841732,
+          "sha256": "f3d65e0f397a676da40d654876970e460df5d803f357bbf72798056c9d02ee69"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "lingbot-va"
+      ],
+      "compatibility": [
+        "lerobot-lingbot-va"
+      ],
+      "summary": "Action [16]. Read the config and Safetensors header (839 tensors). Full weights untested.",
+      "summary_zh": "动作 [16]。已检查配置和 Safetensors 文件头（839 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-lingbot-vla-v2-base",
+      "kind": "weights",
+      "version": "32d0a32a881c351d28b6c970ab4ecbc119d29e79",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/lingbot_vla_v2_base/tree/32d0a32a881c351d28b6c970ab4ecbc119d29e79",
+      "license_url": "https://huggingface.co/lerobot/lingbot_vla_v2_base/blob/32d0a32a881c351d28b6c970ab4ecbc119d29e79/README.md",
+      "title": "LingBot VLA V2 Base · Policy",
+      "title_zh": "LingBot VLA V2 Base · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/lingbot_vla_v2_base/resolve/32d0a32a881c351d28b6c970ab4ecbc119d29e79/model.safetensors",
+          "bytes": 25503891644,
+          "sha256": "bcd62f119416cd607f5584adceefdf7b74427a62a03cd43251f221620fea6c64"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "lingbot-vla-v2"
+      ],
+      "compatibility": [
+        "lerobot-lingbot-vla-v2"
+      ],
+      "summary": "Action [55]. Read the config and Safetensors header (1708 tensors). Full weights untested.",
+      "summary_zh": "动作 [55]。已检查配置和 Safetensors 文件头（1708 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-lingbot-vla-v2-robotwin",
+      "kind": "weights",
+      "version": "54f79a4b6e9166bda91b5010088097ff3191bca2",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/lingbot_vla_v2_robotwin/tree/54f79a4b6e9166bda91b5010088097ff3191bca2",
+      "license_url": "https://huggingface.co/lerobot/lingbot_vla_v2_robotwin/blob/54f79a4b6e9166bda91b5010088097ff3191bca2/README.md",
+      "title": "LingBot VLA V2 Robotwin · Policy",
+      "title_zh": "LingBot VLA V2 Robotwin · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/lingbot_vla_v2_robotwin/resolve/54f79a4b6e9166bda91b5010088097ff3191bca2/model.safetensors",
+          "bytes": 25503891644,
+          "sha256": "3c7f2225969d18880a2063088799078133d6006b82d725903da45af33e0659c2"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "lingbot-vla-v2"
+      ],
+      "compatibility": [
+        "lerobot-lingbot-vla-v2"
+      ],
+      "summary": "Action [14]. Read the config and Safetensors header (1708 tensors). Full weights untested.",
+      "summary_zh": "动作 [14]。已检查配置和 Safetensors 文件头（1708 个张量），未加载完整权重。"
+    },
+    {
+      "id": "demos-metaworld-mt50",
+      "kind": "dataset",
+      "version": "b46a1c185a2368660650a82ac5a5083a56722f48",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/metaworld_mt50/tree/b46a1c185a2368660650a82ac5a5083a56722f48",
+      "license_url": "https://huggingface.co/datasets/lerobot/metaworld_mt50/blob/b46a1c185a2368660650a82ac5a5083a56722f48/README.md",
+      "title": "Meta-World MT50 · Trajectories",
+      "title_zh": "Meta-World MT50 · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/metaworld_mt50/resolve/b46a1c185a2368660650a82ac5a5083a56722f48/data/chunk-000/file-000.parquet",
+          "bytes": 99730976,
+          "sha256": "57a5135baea781371cdaa40d288b085fda92ce55e4297b4f00dacff498eae275"
+        }
+      ],
+      "compatibility": [
+        "demos-metaworld-mt50"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "metaworld",
+        "simulation"
+      ],
+      "summary": "2,500 episodes, 204,806 frames at 80 Hz. State [4], action [4]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "2,500 条轨迹，204,806 帧，80 Hz。状态 [4]，动作 [4]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-nyu-door-opening-surprising-effectiveness",
+      "kind": "dataset",
+      "version": "4ae8986f61485f5026fcff7269fff047149e3cba",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/nyu_door_opening_surprising_effectiveness/tree/4ae8986f61485f5026fcff7269fff047149e3cba",
+      "license_url": "https://huggingface.co/datasets/lerobot/nyu_door_opening_surprising_effectiveness/blob/4ae8986f61485f5026fcff7269fff047149e3cba/README.md",
+      "title": "NYU Door Opening Surprising Effectiveness · Trajectories",
+      "title_zh": "NYU Door Opening Surprising Effectiveness · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/nyu_door_opening_surprising_effectiveness/resolve/4ae8986f61485f5026fcff7269fff047149e3cba/data/chunk-000/file-000.parquet",
+          "bytes": 921368,
+          "sha256": "b35ce7b83f6498558e22e10a8054b640f123ff34cb1a8f6ea290fd0a9f6042b0"
+        }
+      ],
+      "compatibility": [
+        "demos-nyu-door-opening-surprising-effectiveness"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "nyu"
+      ],
+      "summary": "484 episodes, 20,405 frames at 3 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "484 条轨迹，20,405 帧，3 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-nyu-franka-play-dataset",
+      "kind": "dataset",
+      "version": "3b2367d09641846e50f865ea54b52b0cdfab4e18",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/nyu_franka_play_dataset/tree/3b2367d09641846e50f865ea54b52b0cdfab4e18",
+      "license_url": "https://huggingface.co/datasets/lerobot/nyu_franka_play_dataset/blob/3b2367d09641846e50f865ea54b52b0cdfab4e18/README.md",
+      "title": "NYU Franka Play Dataset · Trajectories",
+      "title_zh": "NYU Franka Play Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/nyu_franka_play_dataset/resolve/3b2367d09641846e50f865ea54b52b0cdfab4e18/data/chunk-000/file-000.parquet",
+          "bytes": 6253785,
+          "sha256": "2ed8e9d3c927fc473459398a66addb9f2febed84aae41e656eeae54276d27735"
+        }
+      ],
+      "compatibility": [
+        "demos-nyu-franka-play-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "nyu"
+      ],
+      "summary": "456 episodes, 44,875 frames at 5 Hz. State [13], action [15]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "456 条轨迹，44,875 帧，5 Hz。状态 [13]，动作 [15]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-nyu-rot-dataset",
+      "kind": "dataset",
+      "version": "72e8343e26cf1e18730e5c7111afc044abc34ef2",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/nyu_rot_dataset/tree/72e8343e26cf1e18730e5c7111afc044abc34ef2",
+      "license_url": "https://huggingface.co/datasets/lerobot/nyu_rot_dataset/blob/72e8343e26cf1e18730e5c7111afc044abc34ef2/README.md",
+      "title": "NYU Rot Dataset · Trajectories",
+      "title_zh": "NYU Rot Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/nyu_rot_dataset/resolve/72e8343e26cf1e18730e5c7111afc044abc34ef2/data/chunk-000/file-000.parquet",
+          "bytes": 11286,
+          "sha256": "3c3d517f18ef1e94542de38772ded4b14658a193f43993edef368a1ba80af961"
+        }
+      ],
+      "compatibility": [
+        "demos-nyu-rot-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "nyu"
+      ],
+      "summary": "14 episodes, 440 frames at 5 Hz. State [7], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "14 条轨迹，440 帧，5 Hz。状态 [7]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-pusht",
+      "kind": "dataset",
+      "version": "7628202a2180972f291ba1bc6723834921e72c19",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/pusht/tree/7628202a2180972f291ba1bc6723834921e72c19",
+      "license_url": "https://huggingface.co/datasets/lerobot/pusht/blob/7628202a2180972f291ba1bc6723834921e72c19/README.md",
+      "title": "PushT · Trajectories",
+      "title_zh": "PushT · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/pusht/resolve/7628202a2180972f291ba1bc6723834921e72c19/data/chunk-000/file-000.parquet",
+          "bytes": 674393,
+          "sha256": "9abc0431f12d10c33b5b37b1bf1e6e557c8ae1c8c29fb86658969e48fcbbbf01"
+        }
+      ],
+      "compatibility": [
+        "demos-pusht"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "pusht",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-pusht --sample"
+      ],
+      "summary": "206 episodes, 25,650 frames at 10 Hz. State [2], action [2]. Read 25,650 rows from the first of 1 control shards.",
+      "summary_zh": "206 条轨迹，25,650 帧，10 Hz。状态 [2]，动作 [2]。共 1 个控制分片，已读取首片 25,650 行。"
+    },
+    {
+      "id": "demos-pusht-keypoints",
+      "kind": "dataset",
+      "version": "ace8c161a68bc025c21a5f29f85b86a9a2c5e64b",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/pusht_keypoints/tree/ace8c161a68bc025c21a5f29f85b86a9a2c5e64b",
+      "license_url": "https://huggingface.co/datasets/lerobot/pusht_keypoints/blob/ace8c161a68bc025c21a5f29f85b86a9a2c5e64b/README.md",
+      "title": "PushT Keypoints · Trajectories",
+      "title_zh": "PushT Keypoints · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/pusht_keypoints/resolve/ace8c161a68bc025c21a5f29f85b86a9a2c5e64b/data/chunk-000/file-000.parquet",
+          "bytes": 1979773,
+          "sha256": "8b4d978eeeb99254ddead01e79ee70d95a0416e27438ca9438c89a1682598ae0"
+        }
+      ],
+      "compatibility": [
+        "demos-pusht-keypoints"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "pusht",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-pusht-keypoints --sample"
+      ],
+      "summary": "206 episodes, 25,650 frames at 10 Hz. State [2], action [2]. Read 25,650 rows from the first of 1 control shards.",
+      "summary_zh": "206 条轨迹，25,650 帧，10 Hz。状态 [2]，动作 [2]。共 1 个控制分片，已读取首片 25,650 行。"
+    },
+    {
+      "id": "demos-robocasa-target-human-unified",
+      "kind": "dataset",
+      "version": "a1c7cba1a128f5dd8d3084012ba366d10ce174d9",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/robocasa_target_human_unified/tree/a1c7cba1a128f5dd8d3084012ba366d10ce174d9",
+      "license_url": "https://huggingface.co/datasets/lerobot/robocasa_target_human_unified/blob/a1c7cba1a128f5dd8d3084012ba366d10ce174d9/README.md",
+      "title": "Robocasa Target Human Unified · Trajectories",
+      "title_zh": "Robocasa Target Human Unified · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/robocasa_target_human_unified/resolve/a1c7cba1a128f5dd8d3084012ba366d10ce174d9/data/chunk-000/file-000.parquet",
+          "bytes": 67761723,
+          "sha256": "2c4f5eeea4e1e738ae9724f6c2d27845b41f37b08440a46250adda5bcd010975"
+        }
+      ],
+      "compatibility": [
+        "demos-robocasa-target-human-unified"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "robocasa",
+        "simulation"
+      ],
+      "summary": "25,307 episodes, 14,957,899 frames at 20 Hz. State [16], action [12]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "25,307 条轨迹，14,957,899 帧，20 Hz。状态 [16]，动作 [12]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-roboturk",
+      "kind": "dataset",
+      "version": "d38c91900282c484d91710a1c4581597476cbc64",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/roboturk/tree/d38c91900282c484d91710a1c4581597476cbc64",
+      "license_url": "https://huggingface.co/datasets/lerobot/roboturk/blob/d38c91900282c484d91710a1c4581597476cbc64/README.md",
+      "title": "Roboturk · Trajectories",
+      "title_zh": "Roboturk · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/roboturk/resolve/d38c91900282c484d91710a1c4581597476cbc64/data/chunk-000/file-000.parquet",
+          "bytes": 6663024,
+          "sha256": "6f1fca9b78b3b8f83ceb3d84420c19fa1467cb09a0b20e5aedad42088721d5b9"
+        }
+      ],
+      "compatibility": [
+        "demos-roboturk"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "roboturk"
+      ],
+      "summary": "1,995 episodes, 187,507 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,995 条轨迹，187,507 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "policy-smolvla-base",
+      "kind": "weights",
+      "version": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_base/tree/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+      "license_url": "https://huggingface.co/lerobot/smolvla_base/blob/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6/README.md",
+      "title": "SmolVLA Base · Policy",
+      "title_zh": "SmolVLA Base · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_base/resolve/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla"
+      ],
+      "summary": "Action [6]. Read the config and Safetensors header (500 tensors). Full weights untested.",
+      "summary_zh": "动作 [6]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-smolvla-libero",
+      "kind": "weights",
+      "version": "1611e7bf8e0769ca05e39c7604fdee32a96dd82d",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_libero/tree/1611e7bf8e0769ca05e39c7604fdee32a96dd82d",
+      "license_url": "https://huggingface.co/lerobot/smolvla_libero/blob/1611e7bf8e0769ca05e39c7604fdee32a96dd82d/README.md",
+      "title": "SmolVLA LIBERO · Policy",
+      "title_zh": "SmolVLA LIBERO · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_libero/resolve/1611e7bf8e0769ca05e39c7604fdee32a96dd82d/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla",
+        "demos-libero"
+      ],
+      "summary": "Action [7]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites lerobot/libero.",
+      "summary_zh": "动作 [7]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 lerobot/libero。"
+    },
+    {
+      "id": "policy-smolvla-libero-plus",
+      "kind": "weights",
+      "version": "bb424c8a430f483a7e9aafb24a1a47f5c951eae5",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_libero_plus/tree/bb424c8a430f483a7e9aafb24a1a47f5c951eae5",
+      "license_url": "https://huggingface.co/lerobot/smolvla_libero_plus/blob/bb424c8a430f483a7e9aafb24a1a47f5c951eae5/README.md",
+      "title": "SmolVLA LIBERO Plus · Policy",
+      "title_zh": "SmolVLA LIBERO Plus · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_libero_plus/resolve/bb424c8a430f483a7e9aafb24a1a47f5c951eae5/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "a67a056ab0761afa5f5efef8edd45065cef4494735231b7eeeb8328e71fcfb72"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla"
+      ],
+      "summary": "Action [7]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites pepijn223/libero_plus_lerobot.",
+      "summary_zh": "动作 [7]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 pepijn223/libero_plus_lerobot。"
+    },
+    {
+      "id": "policy-smolvla-metaworld",
+      "kind": "weights",
+      "version": "8d82bdf3487776404e5e863f585c9d5210b96d14",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_metaworld/tree/8d82bdf3487776404e5e863f585c9d5210b96d14",
+      "license_url": "https://huggingface.co/lerobot/smolvla_metaworld/blob/8d82bdf3487776404e5e863f585c9d5210b96d14/README.md",
+      "title": "SmolVLA Meta-World · Policy",
+      "title_zh": "SmolVLA Meta-World · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_metaworld/resolve/8d82bdf3487776404e5e863f585c9d5210b96d14/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "6d3ce9f40627a247fa1c289517ec67da495810a58305c9bb1ec8588dfda0a736"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla",
+        "demos-metaworld-mt50"
+      ],
+      "summary": "Action [4]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites lerobot/metaworld_mt50.",
+      "summary_zh": "动作 [4]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 lerobot/metaworld_mt50。"
+    },
+    {
+      "id": "policy-smolvla-robocasa",
+      "kind": "weights",
+      "version": "f7af588d11e30b0069f200792fb285904b74c80b",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_robocasa/tree/f7af588d11e30b0069f200792fb285904b74c80b",
+      "license_url": "https://huggingface.co/lerobot/smolvla_robocasa/blob/f7af588d11e30b0069f200792fb285904b74c80b/README.md",
+      "title": "SmolVLA Robocasa · Policy",
+      "title_zh": "SmolVLA Robocasa · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_robocasa/resolve/f7af588d11e30b0069f200792fb285904b74c80b/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "96ae6628166a7dc1b41f8a2d92176c48e394988294b0b44755409acbb3f9bc2b"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla",
+        "demos-robocasa-target-human-unified"
+      ],
+      "summary": "Action [12]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites lerobot/robocasa_target_human_unified.",
+      "summary_zh": "动作 [12]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 lerobot/robocasa_target_human_unified。"
+    },
+    {
+      "id": "policy-smolvla-robocerebra",
+      "kind": "weights",
+      "version": "b0538da48c480803662adf724471f7a585dbbd73",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_robocerebra/tree/b0538da48c480803662adf724471f7a585dbbd73",
+      "license_url": "https://huggingface.co/lerobot/smolvla_robocerebra/blob/b0538da48c480803662adf724471f7a585dbbd73/README.md",
+      "title": "SmolVLA Robocerebra · Policy",
+      "title_zh": "SmolVLA Robocerebra · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_robocerebra/resolve/b0538da48c480803662adf724471f7a585dbbd73/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "070e013945c0670e7a0882ce74211e2885f85d3f7e1f0b68965eb74bdd2452d6"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla"
+      ],
+      "summary": "Action [7]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites pepijn223/robocerebra_unified_v3.",
+      "summary_zh": "动作 [7]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 pepijn223/robocerebra_unified_v3。"
+    },
+    {
+      "id": "policy-smolvla-robomme",
+      "kind": "weights",
+      "version": "c5b271ec8c1b2f4c1c83bce16933bd7c315287cd",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_robomme/tree/c5b271ec8c1b2f4c1c83bce16933bd7c315287cd",
+      "license_url": "https://huggingface.co/lerobot/smolvla_robomme/blob/c5b271ec8c1b2f4c1c83bce16933bd7c315287cd/README.md",
+      "title": "SmolVLA Robomme · Policy",
+      "title_zh": "SmolVLA Robomme · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_robomme/resolve/c5b271ec8c1b2f4c1c83bce16933bd7c315287cd/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "7b6fd1652f410bef171b5b5c9145f66a14e11b00cb77473dd1b41f436bdc23bb"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla"
+      ],
+      "summary": "Action [8]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites pepijn223/robomme_data_lerobot_video.",
+      "summary_zh": "动作 [8]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 pepijn223/robomme_data_lerobot_video。"
+    },
+    {
+      "id": "policy-smolvla-robotwin",
+      "kind": "weights",
+      "version": "eb55d3a74f6cd26c6388aecd116b37b63fac144d",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_robotwin/tree/eb55d3a74f6cd26c6388aecd116b37b63fac144d",
+      "license_url": "https://huggingface.co/lerobot/smolvla_robotwin/blob/eb55d3a74f6cd26c6388aecd116b37b63fac144d/README.md",
+      "title": "SmolVLA Robotwin · Policy",
+      "title_zh": "SmolVLA Robotwin · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_robotwin/resolve/eb55d3a74f6cd26c6388aecd116b37b63fac144d/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "6fbaa809585cb10924351ce101ca2d576787a472cf8c34b5e2f10c84ef8a3134"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla"
+      ],
+      "summary": "Action [14]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites pepijn223/robotwin_unified_v3.",
+      "summary_zh": "动作 [14]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 pepijn223/robotwin_unified_v3。"
+    },
+    {
+      "id": "policy-smolvla-vlabench",
+      "kind": "weights",
+      "version": "7ef370813eb35823caa94088b50f5389a51e4c47",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/smolvla_vlabench/tree/7ef370813eb35823caa94088b50f5389a51e4c47",
+      "license_url": "https://huggingface.co/lerobot/smolvla_vlabench/blob/7ef370813eb35823caa94088b50f5389a51e4c47/README.md",
+      "title": "SmolVLA Vlabench · Policy",
+      "title_zh": "SmolVLA Vlabench · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_vlabench/resolve/7ef370813eb35823caa94088b50f5389a51e4c47/model.safetensors",
+          "bytes": 906712520,
+          "sha256": "94b2cc4047e38b20b9abb929e9600b00da12104161c749c7e505c8587fb23e24"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "smolvla"
+      ],
+      "compatibility": [
+        "lerobot-smolvla",
+        "demos-vlabench-unified"
+      ],
+      "summary": "Action [7]. Read the config and Safetensors header (500 tensors). Full weights untested. Model card cites lerobot/vlabench_unified.",
+      "summary_zh": "动作 [7]。已检查配置和 Safetensors 文件头（500 个张量），未加载完整权重。 模型卡列出 lerobot/vlabench_unified。"
+    },
+    {
+      "id": "demos-so101-sim-blue-cube",
+      "kind": "dataset",
+      "version": "13510780bd0bd55b45d10dc6a14f0fb22d9e243f",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/so101_sim_blue_cube/tree/13510780bd0bd55b45d10dc6a14f0fb22d9e243f",
+      "license_url": "https://huggingface.co/datasets/lerobot/so101_sim_blue_cube/blob/13510780bd0bd55b45d10dc6a14f0fb22d9e243f/README.md",
+      "title": "SO-101 Sim Blue Cube · Trajectories",
+      "title_zh": "SO-101 Sim Blue Cube · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/so101_sim_blue_cube/resolve/13510780bd0bd55b45d10dc6a14f0fb22d9e243f/data/chunk-000/file-000.parquet",
+          "bytes": 4725666,
+          "sha256": "eb2c8b01d897bdf98d4b358d347ed96acf621b19424b9d2a41572eda49abc4a5"
+        }
+      ],
+      "compatibility": [
+        "demos-so101-sim-blue-cube"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "so101",
+        "simulation"
+      ],
+      "summary": "200 episodes, 61,339 frames at 30 Hz. State [6], action [6]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "200 条轨迹，61,339 帧，30 Hz。状态 [6]，动作 [6]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-stanford-hydra-dataset",
+      "kind": "dataset",
+      "version": "ff06383708a1df7f38c21ec960a286ca6d0b7e7e",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/stanford_hydra_dataset/tree/ff06383708a1df7f38c21ec960a286ca6d0b7e7e",
+      "license_url": "https://huggingface.co/datasets/lerobot/stanford_hydra_dataset/blob/ff06383708a1df7f38c21ec960a286ca6d0b7e7e/README.md",
+      "title": "Stanford Hydra Dataset · Trajectories",
+      "title_zh": "Stanford Hydra Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/stanford_hydra_dataset/resolve/ff06383708a1df7f38c21ec960a286ca6d0b7e7e/data/chunk-000/file-000.parquet",
+          "bytes": 22148225,
+          "sha256": "3c22b0050d3b2cbc0dc147cc9c798c29289938a499119dabf40c37058919cad0"
+        }
+      ],
+      "compatibility": [
+        "demos-stanford-hydra-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "stanford"
+      ],
+      "summary": "570 episodes, 358,234 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "570 条轨迹，358,234 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-stanford-kuka-multimodal-dataset",
+      "kind": "dataset",
+      "version": "93927d10c07233ddbe3d6e3cec433af9430121c7",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/stanford_kuka_multimodal_dataset/tree/93927d10c07233ddbe3d6e3cec433af9430121c7",
+      "license_url": "https://huggingface.co/datasets/lerobot/stanford_kuka_multimodal_dataset/blob/93927d10c07233ddbe3d6e3cec433af9430121c7/README.md",
+      "title": "Stanford Kuka Multimodal Dataset · Trajectories",
+      "title_zh": "Stanford Kuka Multimodal Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/stanford_kuka_multimodal_dataset/resolve/93927d10c07233ddbe3d6e3cec433af9430121c7/data/chunk-000/file-000.parquet",
+          "bytes": 8849485,
+          "sha256": "81e384f1173d6ffe9842e338ef10af203efd0fc848aaf17d7dc138c3a5002cab"
+        }
+      ],
+      "compatibility": [
+        "demos-stanford-kuka-multimodal-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "stanford"
+      ],
+      "summary": "3,000 episodes, 149,985 frames at 20 Hz. State [7], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "3,000 条轨迹，149,985 帧，20 Hz。状态 [7]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-stanford-robocook",
+      "kind": "dataset",
+      "version": "49337d0171892cd88207d77c2c9409a474993e2b",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/stanford_robocook/tree/49337d0171892cd88207d77c2c9409a474993e2b",
+      "license_url": "https://huggingface.co/datasets/lerobot/stanford_robocook/blob/49337d0171892cd88207d77c2c9409a474993e2b/README.md",
+      "title": "Stanford Robocook · Trajectories",
+      "title_zh": "Stanford Robocook · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/stanford_robocook/resolve/49337d0171892cd88207d77c2c9409a474993e2b/data/chunk-000/file-000.parquet",
+          "bytes": 7793373,
+          "sha256": "37810115677c35380befbe759bb87d48f02695c7bf3c50af5c9c77563a90021d"
+        }
+      ],
+      "compatibility": [
+        "demos-stanford-robocook"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "stanford"
+      ],
+      "summary": "2,460 episodes, 112,980 frames at 5 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "2,460 条轨迹，112,980 帧，5 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-svla-so100-pickplace",
+      "kind": "dataset",
+      "version": "728583b5eaf9e739a7f119e2def466fa1d552402",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/svla_so100_pickplace/tree/728583b5eaf9e739a7f119e2def466fa1d552402",
+      "license_url": "https://huggingface.co/datasets/lerobot/svla_so100_pickplace/blob/728583b5eaf9e739a7f119e2def466fa1d552402/README.md",
+      "title": "SmolVLA SO-100 Pickplace · Trajectories",
+      "title_zh": "SmolVLA SO-100 Pickplace · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/svla_so100_pickplace/resolve/728583b5eaf9e739a7f119e2def466fa1d552402/data/chunk-000/file-000.parquet",
+          "bytes": 476455,
+          "sha256": "e74b2786f24bc5bb8d9e6b82f5f16cc4ae921fcaf42cabdcb9bf939ca78767e1"
+        }
+      ],
+      "compatibility": [
+        "demos-svla-so100-pickplace"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "svla"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-svla-so100-pickplace --sample"
+      ],
+      "summary": "50 episodes, 19,631 frames at 30 Hz. State [6], action [6]. Read 19,631 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，19,631 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 19,631 行。"
+    },
+    {
+      "id": "demos-svla-so100-sorting",
+      "kind": "dataset",
+      "version": "13870ca969084d8ce4d8a0391b06cead78e804ba",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/svla_so100_sorting/tree/13870ca969084d8ce4d8a0391b06cead78e804ba",
+      "license_url": "https://huggingface.co/datasets/lerobot/svla_so100_sorting/blob/13870ca969084d8ce4d8a0391b06cead78e804ba/README.md",
+      "title": "SmolVLA SO-100 Sorting · Trajectories",
+      "title_zh": "SmolVLA SO-100 Sorting · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/svla_so100_sorting/resolve/13870ca969084d8ce4d8a0391b06cead78e804ba/data/chunk-000/file-000.parquet",
+          "bytes": 933992,
+          "sha256": "86b29331d35164b6dc46e9e5197d165f0a5741aeadb00ed12c341b137d094d73"
+        }
+      ],
+      "compatibility": [
+        "demos-svla-so100-sorting"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "svla"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-svla-so100-sorting --sample"
+      ],
+      "summary": "52 episodes, 35,713 frames at 30 Hz. State [6], action [6]. Read 35,713 rows from the first of 1 control shards.",
+      "summary_zh": "52 条轨迹，35,713 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 35,713 行。"
+    },
+    {
+      "id": "demos-svla-so100-stacking",
+      "kind": "dataset",
+      "version": "933bcc61148b1b560d1a13753b47eac54a085561",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/svla_so100_stacking/tree/933bcc61148b1b560d1a13753b47eac54a085561",
+      "license_url": "https://huggingface.co/datasets/lerobot/svla_so100_stacking/blob/933bcc61148b1b560d1a13753b47eac54a085561/README.md",
+      "title": "SmolVLA SO-100 Stacking · Trajectories",
+      "title_zh": "SmolVLA SO-100 Stacking · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/svla_so100_stacking/resolve/933bcc61148b1b560d1a13753b47eac54a085561/data/chunk-000/file-000.parquet",
+          "bytes": 569157,
+          "sha256": "d0e5798df848e8b1eeaddf87054cff2e44a7afa7775a6d4d6dc9a41ba474ed6a"
+        }
+      ],
+      "compatibility": [
+        "demos-svla-so100-stacking"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "svla"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-svla-so100-stacking --sample"
+      ],
+      "summary": "56 episodes, 22,956 frames at 30 Hz. State [6], action [6]. Read 22,956 rows from the first of 1 control shards.",
+      "summary_zh": "56 条轨迹，22,956 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 22,956 行。"
+    },
+    {
+      "id": "demos-svla-so101-pickplace",
+      "kind": "dataset",
+      "version": "f641879e22172be7e8161d5e6c1503c2d2feb657",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/svla_so101_pickplace/tree/f641879e22172be7e8161d5e6c1503c2d2feb657",
+      "license_url": "https://huggingface.co/datasets/lerobot/svla_so101_pickplace/blob/f641879e22172be7e8161d5e6c1503c2d2feb657/README.md",
+      "title": "SmolVLA SO-101 Pickplace · Trajectories",
+      "title_zh": "SmolVLA SO-101 Pickplace · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/svla_so101_pickplace/resolve/f641879e22172be7e8161d5e6c1503c2d2feb657/data/chunk-000/file-000.parquet",
+          "bytes": 369943,
+          "sha256": "579ad57e2454359fa9f2c0e83525991bd2e0305b7b2914d0b1181da3c6ad9949"
+        }
+      ],
+      "compatibility": [
+        "demos-svla-so101-pickplace"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "svla"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-svla-so101-pickplace --sample"
+      ],
+      "summary": "50 episodes, 11,939 frames at 30 Hz. State [6], action [6]. Read 11,939 rows from the first of 1 control shards.",
+      "summary_zh": "50 条轨迹，11,939 帧，30 Hz。状态 [6]，动作 [6]。共 1 个控制分片，已读取首片 11,939 行。"
+    },
+    {
+      "id": "demos-taco-play",
+      "kind": "dataset",
+      "version": "15f69c9346a10fa5e9a93f0460febd86d3450206",
+      "license": "CC-BY-4.0",
+      "source": "https://huggingface.co/datasets/lerobot/taco_play/tree/15f69c9346a10fa5e9a93f0460febd86d3450206",
+      "license_url": "https://huggingface.co/datasets/lerobot/taco_play/blob/15f69c9346a10fa5e9a93f0460febd86d3450206/README.md",
+      "title": "TACO Play · Trajectories",
+      "title_zh": "TACO Play · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/taco_play/resolve/15f69c9346a10fa5e9a93f0460febd86d3450206/data/chunk-000/file-000.parquet",
+          "bytes": 14940337,
+          "sha256": "80c433eb39b678abda5ba38389d966a30ed1df5458bafd1c28c5c850dab434c2"
+        }
+      ],
+      "compatibility": [
+        "demos-taco-play"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "taco"
+      ],
+      "summary": "3,603 episodes, 237,798 frames at 15 Hz. State [7], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "3,603 条轨迹，237,798 帧，15 Hz。状态 [7]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-tokyo-u-lsmo",
+      "kind": "dataset",
+      "version": "729d997f2ecc7675d490f8de587fe20ed57fe549",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/tokyo_u_lsmo/tree/729d997f2ecc7675d490f8de587fe20ed57fe549",
+      "license_url": "https://huggingface.co/datasets/lerobot/tokyo_u_lsmo/blob/729d997f2ecc7675d490f8de587fe20ed57fe549/README.md",
+      "title": "Tokyo U Lsmo · Trajectories",
+      "title_zh": "Tokyo U Lsmo · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/tokyo_u_lsmo/resolve/729d997f2ecc7675d490f8de587fe20ed57fe549/data/chunk-000/file-000.parquet",
+          "bytes": 1464452,
+          "sha256": "e2a93d82fc5751b0b8ad106552dd19b3a0f1196c63796f2a9d6aac04c4143328"
+        }
+      ],
+      "compatibility": [
+        "demos-tokyo-u-lsmo"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "tokyo"
+      ],
+      "summary": "50 episodes, 11,925 frames at 5 Hz. State [13], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "50 条轨迹，11,925 帧，5 Hz。状态 [13]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-toto",
+      "kind": "dataset",
+      "version": "51f5a8dc59fe2888f53b938ecc7142980543129e",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/toto/tree/51f5a8dc59fe2888f53b938ecc7142980543129e",
+      "license_url": "https://huggingface.co/datasets/lerobot/toto/blob/51f5a8dc59fe2888f53b938ecc7142980543129e/README.md",
+      "title": "Toto · Trajectories",
+      "title_zh": "Toto · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/toto/resolve/51f5a8dc59fe2888f53b938ecc7142980543129e/data/chunk-000/file-000.parquet",
+          "bytes": 21006964,
+          "sha256": "50289ecd023376cf56b1727b2ce63bf71c0ec2c9920d27865842a20a4582facf"
+        }
+      ],
+      "compatibility": [
+        "demos-toto"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "toto"
+      ],
+      "summary": "1,003 episodes, 325,699 frames at 30 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,003 条轨迹，325,699 帧，30 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-ucsd-kitchen-dataset",
+      "kind": "dataset",
+      "version": "fd7751e366e56297317beae5db71aa1a193d1e7f",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/ucsd_kitchen_dataset/tree/fd7751e366e56297317beae5db71aa1a193d1e7f",
+      "license_url": "https://huggingface.co/datasets/lerobot/ucsd_kitchen_dataset/blob/fd7751e366e56297317beae5db71aa1a193d1e7f/README.md",
+      "title": "UCSD Kitchen Dataset · Trajectories",
+      "title_zh": "UCSD Kitchen Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/ucsd_kitchen_dataset/resolve/fd7751e366e56297317beae5db71aa1a193d1e7f/data/chunk-000/file-000.parquet",
+          "bytes": 538132,
+          "sha256": "d64a9a28f28249421d1370a9872ac8544d4dce70d0bd7e65336cd4becb225af7"
+        }
+      ],
+      "compatibility": [
+        "demos-ucsd-kitchen-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "ucsd"
+      ],
+      "summary": "150 episodes, 3,970 frames at 5 Hz. State [21], action [8]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "150 条轨迹，3,970 帧，5 Hz。状态 [21]，动作 [8]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-ucsd-pick-and-place-dataset",
+      "kind": "dataset",
+      "version": "5af7ee806291f5b95eafafe29eaf1d31012fcc03",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/ucsd_pick_and_place_dataset/tree/5af7ee806291f5b95eafafe29eaf1d31012fcc03",
+      "license_url": "https://huggingface.co/datasets/lerobot/ucsd_pick_and_place_dataset/blob/5af7ee806291f5b95eafafe29eaf1d31012fcc03/README.md",
+      "title": "UCSD Pick And Place Dataset · Trajectories",
+      "title_zh": "UCSD Pick And Place Dataset · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/ucsd_pick_and_place_dataset/resolve/5af7ee806291f5b95eafafe29eaf1d31012fcc03/data/chunk-000/file-000.parquet",
+          "bytes": 3703667,
+          "sha256": "08451964fe5b19abe402fe80047e4ce00d2dc6589a20ea954b92f837dcf30337"
+        }
+      ],
+      "compatibility": [
+        "demos-ucsd-pick-and-place-dataset"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "ucsd"
+      ],
+      "summary": "1,355 episodes, 67,750 frames at 5 Hz. State [7], action [4]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,355 条轨迹，67,750 帧，5 Hz。状态 [7]，动作 [4]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-uiuc-d3field",
+      "kind": "dataset",
+      "version": "6400996f91f7d436874c9007c42cc68ae59a2cc7",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/uiuc_d3field/tree/6400996f91f7d436874c9007c42cc68ae59a2cc7",
+      "license_url": "https://huggingface.co/datasets/lerobot/uiuc_d3field/blob/6400996f91f7d436874c9007c42cc68ae59a2cc7/README.md",
+      "title": "Uiuc D3field · Trajectories",
+      "title_zh": "Uiuc D3field · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/uiuc_d3field/resolve/6400996f91f7d436874c9007c42cc68ae59a2cc7/data/chunk-000/file-000.parquet",
+          "bytes": 235755,
+          "sha256": "4e6f0412e3b6d3c2eeb958e8f381d725d40bfbe320d503ef44772da17b034a3a"
+        }
+      ],
+      "compatibility": [
+        "demos-uiuc-d3field"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "uiuc"
+      ],
+      "summary": "192 episodes, 13,384 frames at 1 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "192 条轨迹，13,384 帧，1 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-unitreeh1-fold-clothes",
+      "kind": "dataset",
+      "version": "a0926b4dd672560fdc4e6c9d1e68cda17631d608",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/unitreeh1_fold_clothes/tree/a0926b4dd672560fdc4e6c9d1e68cda17631d608",
+      "license_url": "https://huggingface.co/datasets/lerobot/unitreeh1_fold_clothes/blob/a0926b4dd672560fdc4e6c9d1e68cda17631d608/README.md",
+      "title": "Unitree H1 Fold Clothes · Trajectories",
+      "title_zh": "Unitree H1 Fold Clothes · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/unitreeh1_fold_clothes/resolve/a0926b4dd672560fdc4e6c9d1e68cda17631d608/data/chunk-000/file-000.parquet",
+          "bytes": 4582139,
+          "sha256": "4ae431d22f97cb3861f69f407c4150711199ba46b68c13dda3cbbf20a16200d7"
+        }
+      ],
+      "compatibility": [
+        "demos-unitreeh1-fold-clothes"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "unitreeh1"
+      ],
+      "summary": "38 episodes, 19,000 frames at 50 Hz. State [19], action [40]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "38 条轨迹，19,000 帧，50 Hz。状态 [19]，动作 [40]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-unitreeh1-rearrange-objects",
+      "kind": "dataset",
+      "version": "e874d89b9024bad414deb45d7da82fa93601c260",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/unitreeh1_rearrange_objects/tree/e874d89b9024bad414deb45d7da82fa93601c260",
+      "license_url": "https://huggingface.co/datasets/lerobot/unitreeh1_rearrange_objects/blob/e874d89b9024bad414deb45d7da82fa93601c260/README.md",
+      "title": "Unitree H1 Rearrange Objects · Trajectories",
+      "title_zh": "Unitree H1 Rearrange Objects · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/unitreeh1_rearrange_objects/resolve/e874d89b9024bad414deb45d7da82fa93601c260/data/chunk-000/file-000.parquet",
+          "bytes": 1991826,
+          "sha256": "1a14971af9afe97c25e549f42f7f608e599de244f4868d66dfa5fb64157dce11"
+        }
+      ],
+      "compatibility": [
+        "demos-unitreeh1-rearrange-objects"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "unitreeh1"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-unitreeh1-rearrange-objects --sample"
+      ],
+      "summary": "30 episodes, 7,150 frames at 50 Hz. State [19], action [40]. Read 7,150 rows from the first of 1 control shards.",
+      "summary_zh": "30 条轨迹，7,150 帧，50 Hz。状态 [19]，动作 [40]。共 1 个控制分片，已读取首片 7,150 行。"
+    },
+    {
+      "id": "demos-unitreeh1-two-robot-greeting",
+      "kind": "dataset",
+      "version": "51d65cfa10380beff74570b599b49347abf5fbfa",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/unitreeh1_two_robot_greeting/tree/51d65cfa10380beff74570b599b49347abf5fbfa",
+      "license_url": "https://huggingface.co/datasets/lerobot/unitreeh1_two_robot_greeting/blob/51d65cfa10380beff74570b599b49347abf5fbfa/README.md",
+      "title": "Unitree H1 Two Robot Greeting · Trajectories",
+      "title_zh": "Unitree H1 Two Robot Greeting · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/unitreeh1_two_robot_greeting/resolve/51d65cfa10380beff74570b599b49347abf5fbfa/data/chunk-000/file-000.parquet",
+          "bytes": 863588,
+          "sha256": "70e6fdcde0be1b04a2ea9aed7378d1cb73cea07ad2ed86f1ee7d12cc3904abef"
+        }
+      ],
+      "compatibility": [
+        "demos-unitreeh1-two-robot-greeting"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "unitreeh1"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-unitreeh1-two-robot-greeting --sample"
+      ],
+      "summary": "30 episodes, 3,750 frames at 50 Hz. State [19], action [40]. Read 3,750 rows from the first of 1 control shards.",
+      "summary_zh": "30 条轨迹，3,750 帧，50 Hz。状态 [19]，动作 [40]。共 1 个控制分片，已读取首片 3,750 行。"
+    },
+    {
+      "id": "demos-unitreeh1-warehouse",
+      "kind": "dataset",
+      "version": "c5bbea3c3b3f787d14a135801dbee2be56e60ba8",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/unitreeh1_warehouse/tree/c5bbea3c3b3f787d14a135801dbee2be56e60ba8",
+      "license_url": "https://huggingface.co/datasets/lerobot/unitreeh1_warehouse/blob/c5bbea3c3b3f787d14a135801dbee2be56e60ba8/README.md",
+      "title": "Unitree H1 Warehouse · Trajectories",
+      "title_zh": "Unitree H1 Warehouse · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/unitreeh1_warehouse/resolve/c5bbea3c3b3f787d14a135801dbee2be56e60ba8/data/chunk-000/file-000.parquet",
+          "bytes": 3177770,
+          "sha256": "413a7c7ec06f052fbaec5f87245df60b78a5cc31cd9b27fbd91228d3e95cdfda"
+        }
+      ],
+      "compatibility": [
+        "demos-unitreeh1-warehouse"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "unitreeh1"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-unitreeh1-warehouse --sample"
+      ],
+      "summary": "24 episodes, 11,275 frames at 50 Hz. State [19], action [40]. Read 11,275 rows from the first of 1 control shards.",
+      "summary_zh": "24 条轨迹，11,275 帧，50 Hz。状态 [19]，动作 [40]。共 1 个控制分片，已读取首片 11,275 行。"
+    },
+    {
+      "id": "demos-usc-cloth-sim",
+      "kind": "dataset",
+      "version": "6c4fb6acf8a6db8c4d0692b318023272c4967b5f",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/usc_cloth_sim/tree/6c4fb6acf8a6db8c4d0692b318023272c4967b5f",
+      "license_url": "https://huggingface.co/datasets/lerobot/usc_cloth_sim/blob/6c4fb6acf8a6db8c4d0692b318023272c4967b5f/README.md",
+      "title": "Usc Cloth Sim · Trajectories",
+      "title_zh": "Usc Cloth Sim · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/usc_cloth_sim/resolve/6c4fb6acf8a6db8c4d0692b318023272c4967b5f/data/chunk-000/file-000.parquet",
+          "bytes": 648377,
+          "sha256": "ab11a06b57c06ea24e39fca110047d3217148f263dab0e56cb981a3e5053923d"
+        }
+      ],
+      "compatibility": [
+        "demos-usc-cloth-sim"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "usc",
+        "simulation"
+      ],
+      "summary": "1,000 episodes, 100,000 frames at 10 Hz. State [1], action [4]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,000 条轨迹，100,000 帧，10 Hz。状态 [1]，动作 [4]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-utaustin-mutex",
+      "kind": "dataset",
+      "version": "a880eaeec88c6fcb6cd75e24ecf78f56fa96e559",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/utaustin_mutex/tree/a880eaeec88c6fcb6cd75e24ecf78f56fa96e559",
+      "license_url": "https://huggingface.co/datasets/lerobot/utaustin_mutex/blob/a880eaeec88c6fcb6cd75e24ecf78f56fa96e559/README.md",
+      "title": "UT Austin Mutex · Trajectories",
+      "title_zh": "UT Austin Mutex · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/utaustin_mutex/resolve/a880eaeec88c6fcb6cd75e24ecf78f56fa96e559/data/chunk-000/file-000.parquet",
+          "bytes": 16949196,
+          "sha256": "5274ad4e7700d9471f0765ef14af7a36a0ba3d2aeb4a0d08e138054ae30abdfc"
+        }
+      ],
+      "compatibility": [
+        "demos-utaustin-mutex"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "utaustin"
+      ],
+      "summary": "1,500 episodes, 361,883 frames at 20 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,500 条轨迹，361,883 帧，20 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-utokyo-pr2-opening-fridge",
+      "kind": "dataset",
+      "version": "47504c67033d34b1b7f3ae522f35d0e0e5e1eead",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/utokyo_pr2_opening_fridge/tree/47504c67033d34b1b7f3ae522f35d0e0e5e1eead",
+      "license_url": "https://huggingface.co/datasets/lerobot/utokyo_pr2_opening_fridge/blob/47504c67033d34b1b7f3ae522f35d0e0e5e1eead/README.md",
+      "title": "UTokyo PR2 Opening Fridge · Trajectories",
+      "title_zh": "UTokyo PR2 Opening Fridge · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/utokyo_pr2_opening_fridge/resolve/47504c67033d34b1b7f3ae522f35d0e0e5e1eead/data/chunk-000/file-000.parquet",
+          "bytes": 983188,
+          "sha256": "fa8056ba3919bcdd28fc1d42ae462c491bc3a3ce7a67e80e3edde8796937a8fb"
+        }
+      ],
+      "compatibility": [
+        "demos-utokyo-pr2-opening-fridge"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "utokyo"
+      ],
+      "summary": "80 episodes, 11,522 frames at 5 Hz. State [7], action [8]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "80 条轨迹，11,522 帧，5 Hz。状态 [7]，动作 [8]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-utokyo-pr2-tabletop-manipulation",
+      "kind": "dataset",
+      "version": "a0b6918864b3fd0f58ca29acc7e06e572f7c985c",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/utokyo_pr2_tabletop_manipulation/tree/a0b6918864b3fd0f58ca29acc7e06e572f7c985c",
+      "license_url": "https://huggingface.co/datasets/lerobot/utokyo_pr2_tabletop_manipulation/blob/a0b6918864b3fd0f58ca29acc7e06e572f7c985c/README.md",
+      "title": "UTokyo PR2 Tabletop Manipulation · Trajectories",
+      "title_zh": "UTokyo PR2 Tabletop Manipulation · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/utokyo_pr2_tabletop_manipulation/resolve/a0b6918864b3fd0f58ca29acc7e06e572f7c985c/data/chunk-000/file-000.parquet",
+          "bytes": 1646669,
+          "sha256": "d95093597e225a6bcd2a9742d6564c7353a653d78d5e80a00d6cca09b9ae4364"
+        }
+      ],
+      "compatibility": [
+        "demos-utokyo-pr2-tabletop-manipulation"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "utokyo"
+      ],
+      "summary": "240 episodes, 32,708 frames at 5 Hz. State [7], action [8]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "240 条轨迹，32,708 帧，5 Hz。状态 [7]，动作 [8]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-utokyo-saytap",
+      "kind": "dataset",
+      "version": "2792c13d3f049e8642d03f7597001a44ac392107",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/utokyo_saytap/tree/2792c13d3f049e8642d03f7597001a44ac392107",
+      "license_url": "https://huggingface.co/datasets/lerobot/utokyo_saytap/blob/2792c13d3f049e8642d03f7597001a44ac392107/README.md",
+      "title": "UTokyo Saytap · Trajectories",
+      "title_zh": "UTokyo Saytap · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/utokyo_saytap/resolve/2792c13d3f049e8642d03f7597001a44ac392107/data/chunk-000/file-000.parquet",
+          "bytes": 4762222,
+          "sha256": "026be41a6475312d96a163d7b88f1cb312ffc989637f457a01a628a9c2571c70"
+        }
+      ],
+      "compatibility": [
+        "demos-utokyo-saytap"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "utokyo"
+      ],
+      "summary": "20 episodes, 22,937 frames at 5 Hz. State [30], action [12]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "20 条轨迹，22,937 帧，5 Hz。状态 [30]，动作 [12]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-utokyo-xarm-bimanual",
+      "kind": "dataset",
+      "version": "13533b961150faf398ae9b82cf6d6323b56f9070",
+      "license": "CC-BY-4.0",
+      "source": "https://huggingface.co/datasets/lerobot/utokyo_xarm_bimanual/tree/13533b961150faf398ae9b82cf6d6323b56f9070",
+      "license_url": "https://huggingface.co/datasets/lerobot/utokyo_xarm_bimanual/blob/13533b961150faf398ae9b82cf6d6323b56f9070/README.md",
+      "title": "UTokyo xArm Bimanual · Trajectories",
+      "title_zh": "UTokyo xArm Bimanual · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/utokyo_xarm_bimanual/resolve/13533b961150faf398ae9b82cf6d6323b56f9070/data/chunk-000/file-000.parquet",
+          "bytes": 127136,
+          "sha256": "06bb5877bf50c4c321ce96d89c70df6814d8a118ebc96519eaa1e38d99343c68"
+        }
+      ],
+      "compatibility": [
+        "demos-utokyo-xarm-bimanual"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "utokyo"
+      ],
+      "summary": "70 episodes, 1,514 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "70 条轨迹，1,514 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-utokyo-xarm-pick-and-place",
+      "kind": "dataset",
+      "version": "da56c23e1b6d32c101c300b85dc54288b53ea63c",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/utokyo_xarm_pick_and_place/tree/da56c23e1b6d32c101c300b85dc54288b53ea63c",
+      "license_url": "https://huggingface.co/datasets/lerobot/utokyo_xarm_pick_and_place/blob/da56c23e1b6d32c101c300b85dc54288b53ea63c/README.md",
+      "title": "UTokyo xArm Pick And Place · Trajectories",
+      "title_zh": "UTokyo xArm Pick And Place · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/utokyo_xarm_pick_and_place/resolve/da56c23e1b6d32c101c300b85dc54288b53ea63c/data/chunk-000/file-000.parquet",
+          "bytes": 490843,
+          "sha256": "ed10e1502943630fe05da0732c0d8e11f356af746222ca1a8bb047281a0e2a23"
+        }
+      ],
+      "compatibility": [
+        "demos-utokyo-xarm-pick-and-place"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "utokyo"
+      ],
+      "summary": "102 episodes, 7,490 frames at 10 Hz. State [8], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "102 条轨迹，7,490 帧，10 Hz。状态 [8]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "demos-vlabench-unified",
+      "kind": "dataset",
+      "version": "f61ad898199e746c20af3112f278cc86eb3ca3c4",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/vlabench_unified/tree/f61ad898199e746c20af3112f278cc86eb3ca3c4",
+      "license_url": "https://huggingface.co/datasets/lerobot/vlabench_unified/blob/f61ad898199e746c20af3112f278cc86eb3ca3c4/README.md",
+      "title": "Vlabench Unified · Trajectories",
+      "title_zh": "Vlabench Unified · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/vlabench_unified/resolve/f61ad898199e746c20af3112f278cc86eb3ca3c4/data/chunk-000/file-000.parquet",
+          "bytes": 56572918,
+          "sha256": "e0a12bfd49e46356131bc1ec5320d1198df6d97763ba8e9dc466e967d48c885c"
+        }
+      ],
+      "compatibility": [
+        "demos-vlabench-unified"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "vlabench",
+        "simulation"
+      ],
+      "summary": "10,977 episodes, 3,114,872 frames at 10 Hz. State [7], action [7]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "10,977 条轨迹，3,114,872 帧，10 Hz。状态 [7]，动作 [7]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "policy-vqbet-pusht",
+      "kind": "weights",
+      "version": "7ce0176df21f24097fec4f1d3ffbb95573eaffc3",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/vqbet_pusht/tree/7ce0176df21f24097fec4f1d3ffbb95573eaffc3",
+      "license_url": "https://huggingface.co/lerobot/vqbet_pusht/blob/7ce0176df21f24097fec4f1d3ffbb95573eaffc3/README.md",
+      "title": "VQ-BeT PushT · Policy",
+      "title_zh": "VQ-BeT PushT · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/vqbet_pusht/resolve/7ce0176df21f24097fec4f1d3ffbb95573eaffc3/model.safetensors",
+          "bytes": 158151458,
+          "sha256": "2b1f2e478621f91a00c36cfa0dc06bf8f5ab1cc7d1bc1d86f58e53fec33b866b"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "vqbet"
+      ],
+      "compatibility": [
+        "lerobot-vqbet",
+        "demos-pusht"
+      ],
+      "summary": "Action [2]. Read the config and Safetensors header (207 tensors). Full weights untested. Model card cites lerobot/pusht.",
+      "summary_zh": "动作 [2]。已检查配置和 Safetensors 文件头（207 个张量），未加载完整权重。 模型卡列出 lerobot/pusht。"
+    },
+    {
+      "id": "demos-xarm-lift-medium",
+      "kind": "dataset",
+      "version": "79efb0e3cef0e530ddec4b8569b190966ab45808",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/xarm_lift_medium/tree/79efb0e3cef0e530ddec4b8569b190966ab45808",
+      "license_url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium/blob/79efb0e3cef0e530ddec4b8569b190966ab45808/README.md",
+      "title": "xArm Lift Medium · Trajectories",
+      "title_zh": "xArm Lift Medium · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium/resolve/79efb0e3cef0e530ddec4b8569b190966ab45808/data/chunk-000/file-000.parquet",
+          "bytes": 1135814,
+          "sha256": "3648546141a69b011cff8702419ba4842e56aec24b13fca88bd9579c43782814"
+        }
+      ],
+      "compatibility": [
+        "demos-xarm-lift-medium"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "xarm",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-xarm-lift-medium --sample"
+      ],
+      "summary": "800 episodes, 20,000 frames at 15 Hz. State [4], action [4]. Read 20,000 rows from the first of 1 control shards.",
+      "summary_zh": "800 条轨迹，20,000 帧，15 Hz。状态 [4]，动作 [4]。共 1 个控制分片，已读取首片 20,000 行。"
+    },
+    {
+      "id": "demos-xarm-lift-medium-replay",
+      "kind": "dataset",
+      "version": "1da06eafab3a2e6ad52e36edfba6583bd6378d19",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay/tree/1da06eafab3a2e6ad52e36edfba6583bd6378d19",
+      "license_url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay/blob/1da06eafab3a2e6ad52e36edfba6583bd6378d19/README.md",
+      "title": "xArm Lift Medium Replay · Trajectories",
+      "title_zh": "xArm Lift Medium Replay · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay/resolve/1da06eafab3a2e6ad52e36edfba6583bd6378d19/data/chunk-000/file-000.parquet",
+          "bytes": 1194119,
+          "sha256": "9d85c96b5f1df39f1ab5f22cb39688919845c1724b0b978001e6dd4298dca5be"
+        }
+      ],
+      "compatibility": [
+        "demos-xarm-lift-medium-replay"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "xarm",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-xarm-lift-medium-replay --sample"
+      ],
+      "summary": "800 episodes, 20,000 frames at 15 Hz. State [4], action [4]. Read 20,000 rows from the first of 1 control shards.",
+      "summary_zh": "800 条轨迹，20,000 帧，15 Hz。状态 [4]，动作 [4]。共 1 个控制分片，已读取首片 20,000 行。"
+    },
+    {
+      "id": "demos-xarm-push-medium",
+      "kind": "dataset",
+      "version": "50352b1fd09fd7cb440a3f09c0c0f0b362e45876",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/xarm_push_medium/tree/50352b1fd09fd7cb440a3f09c0c0f0b362e45876",
+      "license_url": "https://huggingface.co/datasets/lerobot/xarm_push_medium/blob/50352b1fd09fd7cb440a3f09c0c0f0b362e45876/README.md",
+      "title": "xArm Push Medium · Trajectories",
+      "title_zh": "xArm Push Medium · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium/resolve/50352b1fd09fd7cb440a3f09c0c0f0b362e45876/data/chunk-000/file-000.parquet",
+          "bytes": 1061228,
+          "sha256": "f8f7e49b97704a808e553053884271239220fbfe366b59a6e418decb1a8a287c"
+        }
+      ],
+      "compatibility": [
+        "demos-xarm-push-medium"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "xarm",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-xarm-push-medium --sample"
+      ],
+      "summary": "800 episodes, 20,000 frames at 15 Hz. State [4], action [3]. Read 20,000 rows from the first of 1 control shards.",
+      "summary_zh": "800 条轨迹，20,000 帧，15 Hz。状态 [4]，动作 [3]。共 1 个控制分片，已读取首片 20,000 行。"
+    },
+    {
+      "id": "demos-xarm-push-medium-replay",
+      "kind": "dataset",
+      "version": "c58f218a4946c34c59ed27737d084f2592ce98e3",
+      "license": "MIT",
+      "source": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay/tree/c58f218a4946c34c59ed27737d084f2592ce98e3",
+      "license_url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay/blob/c58f218a4946c34c59ed27737d084f2592ce98e3/README.md",
+      "title": "xArm Push Medium Replay · Trajectories",
+      "title_zh": "xArm Push Medium Replay · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay/resolve/c58f218a4946c34c59ed27737d084f2592ce98e3/data/chunk-000/file-000.parquet",
+          "bytes": 1075872,
+          "sha256": "985f962b0b9dd5b3744bb42aecd0857abb7043cb98a4dc9805ec5851e27f3cb4"
+        }
+      ],
+      "compatibility": [
+        "demos-xarm-push-medium-replay"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "xarm",
+        "simulation"
+      ],
+      "status": "tested",
+      "verification": "loaded",
+      "commands": [
+        "python -m examples.learning demos-xarm-push-medium-replay --sample"
+      ],
+      "summary": "800 episodes, 20,000 frames at 15 Hz. State [4], action [3]. Read 20,000 rows from the first of 1 control shards.",
+      "summary_zh": "800 条轨迹，20,000 帧，15 Hz。状态 [4]，动作 [3]。共 1 个控制分片，已读取首片 20,000 行。"
+    },
+    {
+      "id": "policy-xvla-agibot-world",
+      "kind": "weights",
+      "version": "857643482035f32f7f864dd64e538e7acdff088f",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/xvla-agibot-world/tree/857643482035f32f7f864dd64e538e7acdff088f",
+      "license_url": "https://huggingface.co/lerobot/xvla-agibot-world/blob/857643482035f32f7f864dd64e538e7acdff088f/README.md",
+      "title": "X-VLA Agibot World · Policy",
+      "title_zh": "X-VLA Agibot World · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/xvla-agibot-world/resolve/857643482035f32f7f864dd64e538e7acdff088f/model.safetensors",
+          "bytes": 3519073692,
+          "sha256": "98db7c3b130dd9851db3fe81b32ccd0ad8d28e2f597dd175f612249f76ceb2ed"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "xvla"
+      ],
+      "compatibility": [
+        "lerobot-xvla"
+      ],
+      "summary": "Action [20]. Read the config and Safetensors header (903 tensors). Full weights untested.",
+      "summary_zh": "动作 [20]。已检查配置和 Safetensors 文件头（903 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-xvla-base",
+      "kind": "weights",
+      "version": "cdb7964e4fe842935d671bfab5a5ebe00a96648c",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/xvla-base/tree/cdb7964e4fe842935d671bfab5a5ebe00a96648c",
+      "license_url": "https://huggingface.co/lerobot/xvla-base/blob/cdb7964e4fe842935d671bfab5a5ebe00a96648c/README.md",
+      "title": "X-VLA Base · Policy",
+      "title_zh": "X-VLA Base · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/xvla-base/resolve/cdb7964e4fe842935d671bfab5a5ebe00a96648c/model.safetensors",
+          "bytes": 3519073692,
+          "sha256": "f05bc0fab1c9523d7f5d6b41a651313641ca2227a88822249845da8e20e036c9"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "xvla"
+      ],
+      "compatibility": [
+        "lerobot-xvla"
+      ],
+      "summary": "Action [20]. Read the config and Safetensors header (903 tensors). Full weights untested.",
+      "summary_zh": "动作 [20]。已检查配置和 Safetensors 文件头（903 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-xvla-folding",
+      "kind": "weights",
+      "version": "c87d6e8fcf47fb19d6aac8b67d35dd20d74bbc8d",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/xvla-folding/tree/c87d6e8fcf47fb19d6aac8b67d35dd20d74bbc8d",
+      "license_url": "https://huggingface.co/lerobot/xvla-folding/blob/c87d6e8fcf47fb19d6aac8b67d35dd20d74bbc8d/README.md",
+      "title": "X-VLA Folding · Policy",
+      "title_zh": "X-VLA Folding · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/xvla-folding/resolve/c87d6e8fcf47fb19d6aac8b67d35dd20d74bbc8d/model.safetensors",
+          "bytes": 3519073692,
+          "sha256": "5d9abbcffd042e75347c11b569b8f4f8993062a3c5995b364ac4094d378c1a91"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "xvla"
+      ],
+      "compatibility": [
+        "lerobot-xvla"
+      ],
+      "summary": "Action [20]. Read the config and Safetensors header (903 tensors). Full weights untested.",
+      "summary_zh": "动作 [20]。已检查配置和 Safetensors 文件头（903 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-xvla-google-robot",
+      "kind": "weights",
+      "version": "f60504c935ba42dad4144985f48eb3ec4a2801e0",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/xvla-google-robot/tree/f60504c935ba42dad4144985f48eb3ec4a2801e0",
+      "license_url": "https://huggingface.co/lerobot/xvla-google-robot/blob/f60504c935ba42dad4144985f48eb3ec4a2801e0/README.md",
+      "title": "X-VLA Google Robot · Policy",
+      "title_zh": "X-VLA Google Robot · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/xvla-google-robot/resolve/f60504c935ba42dad4144985f48eb3ec4a2801e0/model.safetensors",
+          "bytes": 3519073692,
+          "sha256": "3b1606fc5db7706910fa139fade848417999cc4ab6d85268df93b177989ea041"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "xvla"
+      ],
+      "compatibility": [
+        "lerobot-xvla"
+      ],
+      "summary": "Action [20]. Read the config and Safetensors header (903 tensors). Full weights untested.",
+      "summary_zh": "动作 [20]。已检查配置和 Safetensors 文件头（903 个张量），未加载完整权重。"
+    },
+    {
+      "id": "policy-xvla-libero",
+      "kind": "weights",
+      "version": "8e6aeef01f634f5d3b5be4340328f19cc2c25a65",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/xvla-libero/tree/8e6aeef01f634f5d3b5be4340328f19cc2c25a65",
+      "license_url": "https://huggingface.co/lerobot/xvla-libero/blob/8e6aeef01f634f5d3b5be4340328f19cc2c25a65/README.md",
+      "title": "X-VLA LIBERO · Policy",
+      "title_zh": "X-VLA LIBERO · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/xvla-libero/resolve/8e6aeef01f634f5d3b5be4340328f19cc2c25a65/model.safetensors",
+          "bytes": 3519073692,
+          "sha256": "2a0e29448111df56b9485cb1f964db799205794c49baeda48ef960589ce649ab"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "xvla"
+      ],
+      "compatibility": [
+        "lerobot-xvla"
+      ],
+      "summary": "Action [20]. Read the config and Safetensors header (903 tensors). Full weights untested. Model card cites HuggingFaceVLA/libero.",
+      "summary_zh": "动作 [20]。已检查配置和 Safetensors 文件头（903 个张量），未加载完整权重。 模型卡列出 HuggingFaceVLA/libero。"
+    },
+    {
+      "id": "demos-xvla-soft-fold",
+      "kind": "dataset",
+      "version": "d4d219929b2d417c5dcbc723148fd6b7aaca7261",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/datasets/lerobot/xvla-soft-fold/tree/d4d219929b2d417c5dcbc723148fd6b7aaca7261",
+      "license_url": "https://huggingface.co/datasets/lerobot/xvla-soft-fold/blob/d4d219929b2d417c5dcbc723148fd6b7aaca7261/README.md",
+      "title": "X-VLA Soft Fold · Trajectories",
+      "title_zh": "X-VLA Soft Fold · 轨迹",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/datasets/lerobot/xvla-soft-fold/resolve/d4d219929b2d417c5dcbc723148fd6b7aaca7261/data/chunk-000/file-000.parquet",
+          "bytes": 65512812,
+          "sha256": "c22a9abe371cb480a861a3d6836f8b053e266aa4636ac37eab53cc60e752a1d5"
+        }
+      ],
+      "compatibility": [
+        "demos-xvla-soft-fold"
+      ],
+      "tags": [
+        "lerobot",
+        "parquet",
+        "xvla"
+      ],
+      "summary": "1,542 episodes, 2,852,512 frames at 20 Hz. State [96], action [14]. Upstream metadata only. The file reference covers the first control shard.",
+      "summary_zh": "1,542 条轨迹，2,852,512 帧，20 Hz。状态 [96]，动作 [14]。仅核上游说明和数据结构，文件链接指向首个控制分片。"
+    },
+    {
+      "id": "policy-xvla-widowx",
+      "kind": "weights",
+      "version": "529ecd54f86a6f0db074cfe000e6ad6fb4ede192",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/lerobot/xvla-widowx/tree/529ecd54f86a6f0db074cfe000e6ad6fb4ede192",
+      "license_url": "https://huggingface.co/lerobot/xvla-widowx/blob/529ecd54f86a6f0db074cfe000e6ad6fb4ede192/README.md",
+      "title": "X-VLA Widowx · Policy",
+      "title_zh": "X-VLA Widowx · 策略权重",
+      "external_artifacts": [
+        {
+          "url": "https://huggingface.co/lerobot/xvla-widowx/resolve/529ecd54f86a6f0db074cfe000e6ad6fb4ede192/model.safetensors",
+          "bytes": 3519073692,
+          "sha256": "2b78f26411d0d4c6e688230d6c2df80b9d93a043f9bbaffbed4e99549cc4c5ab"
+        }
+      ],
+      "tags": [
+        "lerobot",
+        "safetensors",
+        "xvla"
+      ],
+      "compatibility": [
+        "lerobot-xvla"
+      ],
+      "summary": "Action [20]. Read the config and Safetensors header (903 tensors). Full weights untested.",
+      "summary_zh": "动作 [20]。已检查配置和 Safetensors 文件头（903 个张量），未加载完整权重。"
+    },
+    {
+      "id": "playground-apollo-policy",
+      "kind": "weights",
+      "maker": "Google DeepMind",
+      "title": "Apollo · Locomotion",
+      "title_zh": "Apollo · 行走策略",
+      "summary": "ONNX 112 inputs to 32 outputs. Ran two synthetic inputs on CPU. No robot rollout.",
+      "summary_zh": "ONNX 输入 112 维，输出 32 维。已用两组构造输入在 CPU 实测推理，未做机器人仿真。",
+      "version": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/README.md#license-and-disclaimer",
+      "source": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/apollo_policy.onnx",
+      "verification": "loaded",
+      "status": "tested",
+      "tags": [
+        "onnx",
+        "playground",
+        "locomotion"
+      ],
+      "compatibility": [
+        "playground-apollo"
+      ],
+      "artifacts": [
+        {
+          "path": "apollo_policy.onnx",
+          "sha256": "52747670cfe9139ff2b15e0f2c774851a2e6a03e2b20bb244764c550f0777669",
+          "bytes": 925143,
+          "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/apollo_policy.onnx"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch playground-apollo-policy --remote --out runs/learning",
+        "python -m examples.learning playground-apollo-policy --file runs/learning/apollo_policy.onnx"
+      ]
+    },
+    {
+      "id": "playground-bh-policy",
+      "kind": "weights",
+      "maker": "Google DeepMind",
+      "title": "Berkeley Humanoid · Locomotion",
+      "title_zh": "Berkeley Humanoid · 行走策略",
+      "summary": "ONNX 52 inputs to 12 outputs. Ran two synthetic inputs on CPU. No robot rollout.",
+      "summary_zh": "ONNX 输入 52 维，输出 12 维。已用两组构造输入在 CPU 实测推理，未做机器人仿真。",
+      "version": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/README.md#license-and-disclaimer",
+      "source": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/bh_policy.onnx",
+      "verification": "loaded",
+      "status": "tested",
+      "tags": [
+        "onnx",
+        "playground",
+        "locomotion"
+      ],
+      "compatibility": [
+        "playground-bh"
+      ],
+      "artifacts": [
+        {
+          "path": "bh_policy.onnx",
+          "sha256": "ab83d4a2853c581a0d761e45e61b586f529f9bc1504d190037369f47e4e69892",
+          "bytes": 781140,
+          "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/bh_policy.onnx"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch playground-bh-policy --remote --out runs/learning",
+        "python -m examples.learning playground-bh-policy --file runs/learning/bh_policy.onnx"
+      ]
+    },
+    {
+      "id": "playground-go1-policy",
+      "kind": "weights",
+      "maker": "Google DeepMind",
+      "title": "Unitree Go1 · Locomotion",
+      "title_zh": "Unitree Go1 · 行走策略",
+      "summary": "ONNX 48 inputs to 12 outputs. Ran two synthetic inputs on CPU. No robot rollout.",
+      "summary_zh": "ONNX 输入 48 维，输出 12 维。已用两组构造输入在 CPU 实测推理，未做机器人仿真。",
+      "version": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/README.md#license-and-disclaimer",
+      "source": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/go1_policy.onnx",
+      "verification": "loaded",
+      "status": "tested",
+      "tags": [
+        "onnx",
+        "playground",
+        "locomotion"
+      ],
+      "compatibility": [
+        "playground-go1"
+      ],
+      "artifacts": [
+        {
+          "path": "go1_policy.onnx",
+          "sha256": "386cde6a1eac679e2f2a313ade2b395d9f26905b151ee3b019c2c4163d49b6f2",
+          "bytes": 772916,
+          "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/go1_policy.onnx"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch playground-go1-policy --remote --out runs/learning",
+        "python -m examples.learning playground-go1-policy --file runs/learning/go1_policy.onnx"
+      ]
+    },
+    {
+      "id": "playground-leap-policy",
+      "kind": "weights",
+      "maker": "Google DeepMind",
+      "title": "LEAP Hand · Reorientation",
+      "title_zh": "LEAP Hand · 手内转动物体",
+      "summary": "ONNX 57 inputs to 16 outputs. Ran two synthetic inputs on CPU. No robot rollout.",
+      "summary_zh": "ONNX 输入 57 维，输出 16 维。已用两组构造输入在 CPU 实测推理，未做机器人仿真。",
+      "version": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/README.md#license-and-disclaimer",
+      "source": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/leap_reorient_policy.onnx",
+      "verification": "loaded",
+      "status": "tested",
+      "tags": [
+        "onnx",
+        "playground",
+        "manipulation"
+      ],
+      "compatibility": [
+        "playground-leap"
+      ],
+      "artifacts": [
+        {
+          "path": "leap_reorient_policy.onnx",
+          "sha256": "1893e4a0f3b95f1657ce5e11745db0ac8749c8780d83013859082c414cb5f97f",
+          "bytes": 795551,
+          "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/leap_reorient_policy.onnx"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch playground-leap-policy --remote --out runs/learning",
+        "python -m examples.learning playground-leap-policy --file runs/learning/leap_reorient_policy.onnx"
+      ]
+    },
+    {
+      "id": "playground-t1-policy",
+      "kind": "weights",
+      "maker": "Google DeepMind",
+      "title": "Booster T1 · Locomotion",
+      "title_zh": "Booster T1 · 行走策略",
+      "summary": "ONNX 85 inputs to 23 outputs. Ran two synthetic inputs on CPU. No robot rollout.",
+      "summary_zh": "ONNX 输入 85 维，输出 23 维。已用两组构造输入在 CPU 实测推理，未做机器人仿真。",
+      "version": "f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/README.md#license-and-disclaimer",
+      "source": "https://github.com/google-deepmind/mujoco_playground/blob/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/t1_policy.onnx",
+      "verification": "loaded",
+      "status": "tested",
+      "tags": [
+        "onnx",
+        "playground",
+        "locomotion"
+      ],
+      "compatibility": [
+        "playground-t1"
+      ],
+      "artifacts": [
+        {
+          "path": "t1_policy.onnx",
+          "sha256": "3f25f2b9c3dd49bab915577f7d5caba4e753a6cb29df2d7488ef7da14d1966b4",
+          "bytes": 860343,
+          "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/f295d3dd9d63c4f32fa79abc0a7e11e0da05c0a4/rss2025/mujoco_playground/experimental/sim2sim/onnx/t1_policy.onnx"
+        }
+      ],
+      "commands": [
+        "python -m catalog fetch playground-t1-policy --remote --out runs/learning",
+        "python -m examples.learning playground-t1-policy --file runs/learning/t1_policy.onnx"
+      ]
+    }
+  ]
+}

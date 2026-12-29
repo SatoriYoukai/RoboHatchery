@@ -1,0 +1,43 @@
+{
+  "id": "drivetrain-contact",
+  "kind": "recipe",
+  "title": "Can a seated gear drive a load?",
+  "summary": "A 40-tooth idler drops along an ideal guide. Only tooth contacts carry torque to the passive output load. Compare both directions, two time steps, a missing gear, an offset phase, disabled contacts and zero motor torque. Fetch the NIST archive on demand.",
+  "title_zh": "中间齿轮落座后能否带动负载？",
+  "summary_zh": "40 齿中间轮沿理想导轨下落，仅靠齿面接触带动负载。正反转各测两档步长，另测缺轮、错相、关闭接触和零扭矩。仿真采用 NIST 齿形近似，按需下载源文件。未模拟机械臂抓装。",
+  "version": "0.1.0",
+  "license": "MIT",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/tree/main/examples/drivetrain",
+  "status": "tested",
+  "maker": "RoboHatchery",
+  "tags": [
+    "cpu",
+    "assembly",
+    "contact",
+    "gears"
+  ],
+  "compatibility": [
+    "drivetrain-v1"
+  ],
+  "requires": [
+    "mujoco"
+  ],
+  "pins": {
+    "mujoco": "3.3.7"
+  },
+  "artifacts": [],
+  "external_artifacts": [
+    {
+      "url": "https://www.nist.gov/system/files/documents/2018/02/20/taskboard_1_stl.zip",
+      "bytes": 12748884,
+      "sha256": "09f24f40e8f8f30b06e1d96df101a0a6c0852e03697a3ca5a28ed2a00af26e15"
+    }
+  ],
+  "commands": [
+    "python -m examples.drivetrain.gears --download --out runs/drivetrain"
+  ],
+  "evidence": "examples/drivetrain/README.md",
+  "verification": "evaluated",
+  "video": "docs/media/drivetrain.mp4",
+  "preview": "docs/media/drivetrain.png"
+}

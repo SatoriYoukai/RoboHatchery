@@ -4,14 +4,33 @@ const $ = s => document.querySelector(s);
 const repo = "https://github.com/SatoriYoukai/RoboHatchery";
 const source = p => `${repo}/blob/main/${p.split("/").map(encodeURIComponent).join("/")}`;
 const labels = {
-  all:["All","全部"], robot:["Robots","机器人"], architecture:["Architectures","控制架构"],
+  all:["All","全部"], recipe:["Recipes","配方"], robot:["Robots","机器人"], architecture:["Architectures","控制架构"],
   weights:["Weights","权重"], dataset:["Datasets","数据集"], task:["Tasks","任务"],
-  benchmark:["Benchmarks","评测"], recipe:["Recipes","配方"], simulator:["Simulators","仿真器"]
+  benchmark:["Benchmarks","评测"], simulator:["Simulators","仿真器"]
 };
-const statuses = {any:["All statuses","全部状态"],tested:["Tested","已实测"],bundled:["Bundled","已收录"],upstream:["Upstream","上游链接"]};
+const statuses = {any:["Status","收录状态"],tested:["Tested","已实测"],bundled:["Bundled","随仓提供"],upstream:["Upstream","上游链接"]};
+const levels = {
+  any:["Verification","验证深度"], source:["Source only","仅来源"], integrity:["Integrity only","仅校验"],
+  loaded:["Loaded","已加载"], stepped:["Stepped","已步进"], evaluated:["Evaluated","已评测"], unknown:["Unspecified","未注明"]
+};
+const scope = {
+  source:["Check the source for setup and terms. No local run is documented.","安装和使用条款见来源。此卡未记录本地运行。"],
+  integrity:["File integrity was checked. Loading remains unverified.","已校验文件完整性，能否加载仍需另验。"],
+  loaded:["The stated file or sample was loaded. Check the evidence for the exact coverage.","已加载指定文件或样本，覆盖范围见验证记录。"],
+  stepped:["The simulation advanced. Task performance still needs evaluation.","仿真已实际步进，任务表现仍需评测。"],
+  evaluated:["An evaluation was run. Check the evidence for outcomes, including failures.","已运行评测，具体结果和失败案例请查看验证记录。"],
+  unknown:["The manifest does not specify a verification level.","此清单未注明验证深度。"]
+};
+const collectionNames = {
+  airground:["Air & ground","空地协作"], probes:["Per-item checks","逐项复测"],
+  any:["Source","来源"], independent:["Standalone","单独投稿"], menagerie:["Menagerie","Menagerie"],
+  gymnasium:["Gymnasium","Gymnasium"], learning:["Learning","学习资源"], experience:["Experience","经验迁移"],
+  "ecosystem-lerobot":["LeRobot code","LeRobot 代码"], "ecosystem-maniskill":["ManiSkill tasks","ManiSkill 任务"],
+  "ecosystem-robosuite":["robosuite","robosuite"], "ecosystem-dmc":["DM Control","DM Control"]
+};
 const images = {"gantry-l2":"poster.jpg","g1-bridge":"walk.jpg",allegro:"allegro.png",g1:"g1.png",gantry:"poster.jpg"};
 const videos = {"gantry-l2":"assembly.mp4","g1-bridge":"walk.mp4"};
-const featured = ["gantry-l2","g1-bridge","allegro","g1","gantry","commission-bench","phase-bc","gantry-ab","pick-demos"];
+const featured = ["gantry-l2","g1-bridge","feedback-replay","allegro","g1","mj-boston-dynamics-spot","gantry","commission-bench","phase-bc","gantry-ab","pick-demos"];
 
 
 const paths = {
@@ -50,13 +69,26 @@ function icon(name) {
 document.querySelectorAll("[data-icon]").forEach(i=>i.replaceWith(icon(i.dataset.icon)));
 
 
-let zh = new URL(location.href).searchParams.get("lang")==="zh";
-let resources = [], currentKind="all", limit=6, currentRun=0, skill=2, loaded=false;
-const query = $("#query"), status = $("#status"), dialog=$("dialog");
+const initial = new URL(location.href).searchParams;
+const recipeModes = {all:["All recipes","全部配方"],combined:["Combinations","组合配方"],cases:["Per-item checks","逐项复测"]};
+const modeFrom = params=>params.get("kind")==="recipe" && Object.hasOwn(recipeModes,params.get("mode")) ? params.get("mode") : "all";
+let recipeMode=modeFrom(initial);
+let activeSearch=location.search;
+const firstBatch = 6, pageSize = 12;
+let zh = initial.get("lang")==="zh";
+let resources = [], matches = [], limit=firstBatch, currentRun=0, skill=2, loaded=false;
+let currentKind = Object.hasOwn(labels,initial.get("kind")) ? initial.get("kind") : "all";
+const query = $("#query"), dialog=$("dialog");
+query.value=initial.get("q") || "";
+const inputs = {collection:$("#collection"), verification:$("#verification"), status:$("#status")};
+const searchIndex = new Map(), byID = new Map(), recipesByItem = new Map();
 const t = (english,chinese) => zh ? chinese : english;
 const nameOf = r => zh && (r.title_zh || translations[r.id]?.[0]) || r.title;
 const summary = r => zh && (r.summary_zh || translations[r.id]?.[1]) || r.summary;
-const find = id => resources.find(r=>r.id===id);
+const find = id => byID.get(id);
+const collectionOf = r=>r.collection || "independent";
+const collectionName = id=>Object.hasOwn(collectionNames,id) ? collectionNames[id] : [id,id];
+const levelOf = r=>Object.hasOwn(scope,r.verification) ? r.verification : "unknown";
 // Extra cards need only a manifest. Do not fetch off-site images or embed contributor markup.
 function media(r,key){
   const hint=r[key];
@@ -70,9 +102,10 @@ function media(r,key){
 }
 function rank(r) {
   const slot=featured.indexOf(r.id);
-  if(slot===0 || slot===1) return slot;
-  if(r.preview) return r.video ? 2 : 3;
-  return slot===-1 ? 100 : 4+slot;
+  if(slot>=0) return slot;
+  if(r.video) return 20;
+  if(r.status==="bundled") return 45;
+  return {evaluated:40,stepped:50,loaded:60,integrity:70,source:80}[levelOf(r)] ?? 90;
 }
 const tag = (what,cls="",...children) => {
   const el=document.createElement(what);
@@ -116,47 +149,209 @@ function terminal(text) {
   return tag("div","terminal",tag("pre","",text),b);
 }
 const statusMark = r=>tag("span",`status ${r.status}`,t(...statuses[r.status]));
-const category = r=>tag("span","kind",icon(r.kind),t(...labels[r.kind]));
+function levelMark(r) {
+  const level = levelOf(r);
+  const mark=tag("span","level "+level,t(...levels[level]));
+  mark.title=t(...scope[level]);
+  return mark;
+}
+const recipeType = r=>r.cases?"cases":"combined";
+const recipeLabel = r=>r.cases?["Per-item checks","逐项复测配方"]:["Combined recipe","组合配方"];
+const category = r=>tag("span","kind",icon(r.kind),t(...(r.kind==="recipe"?recipeLabel(r):labels[r.kind])));
 const resourceURL = id=>"#r/"+encodeURIComponent(id);
+const caseURL = (recipe,id)=>resourceURL(recipe.id)+"?case="+encodeURIComponent(id);
 function card(r) {
   const a=link("",resourceURL(r.id),"card");
   const pic=media(r,"preview");
   if(pic) {
     const img=tag("img");
     img.alt="";
-    img.src="media/"+pic;
+    img.loading="lazy";
+    img.decoding="async";
     const style=r.preview?"contribution":pic==="poster.jpg"?"gantry":pic.split(".")[0];
     const preview=tag("div","preview "+style,img);
-    preview.style.setProperty("--asset",`url("${img.src}")`);
+    if(r.collection==="menagerie") preview.classList.add("model");
+    // Only start the blurred background once the lazy image has actually loaded.
+    img.onload=()=>preview.style.setProperty("--asset",`url("${img.src}")`);
+    img.onerror=()=>preview.remove();
+    img.src="media/"+pic;
     a.append(preview);
   }
   const kind=category(r);
   kind.style.width="100%";
+  if(r.cases) {
+    const n=Object.keys(r.cases).length;
+    kind.append(tag("span","case-count",t(`${n} cases`,`${n} 项`)));
+  }
   kind.append(tag("span","corner",icon(media(r,"video")?"play":"right")));
+  const mark=levelOf(r)==="unknown" ? statusMark(r) : levelMark(r);
   a.append(tag("div","inner",kind,tag("h3","",nameOf(r)),tag("p","desc",summary(r)),
-    tag("div","meta",tag("span","",r.maker),statusMark(r))));
+    tag("div","meta",tag("span","",r.maker),mark)));
   return a;
 }
+function indexCard(r) {
+  byID.set(r.id,r);
+  searchIndex.set(r,[
+    r.id,r.title,r.summary,r.title_zh,r.summary_zh,r.maker,r.license,r.kind,labels[r.kind],
+    translations[r.id],r.tags,r.compatibility,r.collection,collectionName(collectionOf(r)),r.verification,
+    r.kind==="recipe"?recipeLabel(r):""
+  ].join(" ").toLowerCase());
+}
+
+function dependencies(r) {
+  const found=new Set();
+  function visit(id) {
+    const item=find(id);
+    if(!item || found.has(item)) return;
+    found.add(item);
+    item.requires.forEach(visit);
+  }
+  r.requires.forEach(visit);
+  return found;
+}
+
+// Mirror catalog recipes: a case includes its own prerequisites and the recipe's
+// shared dependencies. Other cases in the same recipe are independent runs.
+function indexRecipe(recipe) {
+  if(recipe.kind!=="recipe" || recipe.status!=="tested" || !recipe.evidence) return;
+  const shared=dependencies(recipe);
+  const record=(item,target)=>{
+    if(!recipesByItem.has(item)) recipesByItem.set(item,new Map());
+    const links=recipesByItem.get(item);
+    if(!links.has(recipe)) links.set(recipe,[]);
+    if(target) links.get(recipe).push(target);
+  };
+  if(!recipe.cases) {
+    for(const item of shared) record(item);
+    return;
+  }
+  for(const id of Object.keys(recipe.cases)) {
+    const target=find(id);
+    if(!target || target.version!==recipe.cases[id]) continue;
+    for(const item of new Set([target,...dependencies(target),...shared])) record(item,target);
+  }
+}
+
+function selectors() {
+  const groups=[...new Set(resources.map(collectionOf))].sort();
+  const makers=[...new Set(resources.map(r=>r.maker))].sort();
+  const available=new Set(resources.map(levelOf));
+  const options={
+    verification:Object.entries(levels).filter(([id])=>id==="any" || available.has(id)),
+    status:Object.entries(statuses)
+  };
+  const previousSource=inputs.collection.value || initial.get("collection");
+  const groupOptions=(label,entries)=>{
+    const bucket=tag("optgroup");
+    bucket.label=label;
+    for(const [id,name] of entries) bucket.append(new Option(name,id,false,id===previousSource));
+    return bucket;
+  };
+  inputs.collection.replaceChildren(
+    new Option(t(...collectionNames.any),"any"),
+    groupOptions(t("Collections","来源组"),groups.map(id=>[id,t(...collectionName(id))])),
+    groupOptions(t("Creators","提供者"),makers.map(maker=>["maker:"+maker,maker]))
+  );
+  for(const key of Object.keys(options)) {
+    const input=inputs[key];
+    const previous=input.value || initial.get(key);
+    input.replaceChildren(...options[key].map(([id,label])=>new Option(t(...label),id,false,id===previous)));
+  }
+}
+
+function saveFilters() {
+  const url=new URL(location.href);
+  const values={q:query.value.trim(),kind:currentKind==="all"?"":currentKind};
+  values.mode=recipeMode==="all"?"":recipeMode;
+  for(const [key,input] of Object.entries(inputs)) values[key]=input.value==="any"?"":input.value;
+  for(const [key,value] of Object.entries(values)) {
+    if(value) url.searchParams.set(key,value);
+    else url.searchParams.delete(key);
+  }
+  url.hash="library";
+  history.replaceState(null,"",url);
+  activeSearch=location.search;
+}
+
+function addCards(start) {
+  const cards=matches.slice(start,limit).map(card);
+  $("#cards").append(...cards);
+  const shown=start+cards.length;
+  const next=Math.min(pageSize,matches.length-shown);
+  $(".paging").hidden=matches.length<=firstBatch;
+  $("#progress").textContent=t(`Showing ${shown} of ${matches.length}`,`已显示 ${shown} / ${matches.length} 项`);
+  $("#more").hidden=!next;
+  $("#more").replaceChildren(t(`Show ${next} more`,`再看 ${next} 项`),icon("down"));
+  if(start) cards[0]?.focus({preventScroll:true});
+}
+
 function list() {
   if(!loaded) return;
-  const words=query.value.trim().toLowerCase().split(/\s+/);
-  const matches=resources.filter(r=>{
-    if(currentKind!=="all" && currentKind!==r.kind || status.value!=="any" && status.value!==r.status) return false;
-    const haystack=[r.id,r.title,r.summary,r.title_zh,r.summary_zh,r.maker,r.license,r.kind,labels[r.kind],translations[r.id],r.tags,r.compatibility].join(" ").toLowerCase();
-    return words.every(w=>haystack.includes(w));
+  const {collection,verification,status}=inputs;
+  const term=query.value.trim().toLowerCase();
+  const words=term.split(/\s+/);
+  const counts=new Map();
+  matches=resources.filter(r=>{
+    if(collection.value!=="any" && collection.value!==collectionOf(r) && collection.value!=="maker:"+r.maker) return false;
+    if(verification.value!=="any" && verification.value!==levelOf(r)) return false;
+    if(status.value!=="any" && status.value!==r.status) return false;
+    if(!words.every(w=>searchIndex.get(r).includes(w))) return false;
+    counts.set(r.kind,(counts.get(r.kind)||0)+1);
+    counts.set("all",(counts.get("all")||0)+1);
+    if(r.kind==="recipe") counts.set(recipeType(r),(counts.get(recipeType(r))||0)+1);
+    if(currentKind==="recipe" && recipeMode!=="all" && recipeType(r)!==recipeMode) return false;
+    return currentKind==="all" || currentKind===r.kind;
   });
-  $("#count").textContent=matches.length;
-  $("#cards").replaceChildren(...matches.slice(0,limit).map(card));
+  if(byID.has(term)) matches.sort((a,b)=>Number(b.id===term)-Number(a.id===term));
+  const filtered=!!term || currentKind!=="all" || Object.values(inputs).some(i=>i.value!=="any");
+  $("#reset").hidden=!filtered;
+  const modes=$("#recipe-modes");
+  modes.hidden=currentKind!=="recipe";
+  for(const button of modes.children) {
+    const mode=button.dataset.mode;
+    button.querySelector("small").textContent=counts.get(mode==="all"?"recipe":mode)||0;
+    button.setAttribute("aria-pressed",mode===recipeMode);
+  }
+  $("#count").textContent=filtered ? `${matches.length} / ${resources.length}` : resources.length;
+  for(const button of $("#filters").children) {
+    const count=counts.get(button.dataset.kind)||0;
+    button.querySelector("small").textContent=count;
+    button.setAttribute("aria-pressed",button.dataset.kind===currentKind);
+  }
+  for(const input of Object.values(inputs)){
+    input.classList.toggle("active",input.value!=="any");
+    input.title=input.selectedOptions[0]?.textContent || "";
+  }
+  $("#cards").replaceChildren();
+  addCards(0);
   if(!matches.length){
     const clear=tag("button","",t("Reset filters","重置筛选"));
-    clear.onclick=()=>{currentKind="all";query.value="";status.value="any";render();query.focus();};
+    clear.onclick=reset;
     $("#cards").append(tag("p","notice",t("No results. ","未找到匹配的资源。"),clear));
   }
-  $("#more").hidden=matches.length<=limit;
-  $("#more").replaceChildren(t(`Show all ${matches.length} resources`,`展示全部 ${matches.length} 项`),icon("down"));
 }
-query.oninput=status.onchange=()=>{limit=6;list();};
-$("#more").onclick=()=>{limit=Infinity;list();};
+function filter() {
+  if(!loaded) return;
+  if(currentKind!=="recipe") recipeMode="all";
+  limit=firstBatch;
+  saveFilters();
+  list();
+}
+function reset() {
+  currentKind="all";
+  query.value="";
+  for(const input of Object.values(inputs)) input.value="any";
+  filter();
+  query.focus();
+}
+$("#reset").onclick=reset;
+query.oninput=filter;
+for(const input of Object.values(inputs)) input.onchange=filter;
+$("#more").onclick=()=>{
+  const start=limit;
+  limit+=pageSize;
+  addCards(start);
+};
 document.addEventListener("keydown",e=>{
   if(e.key==="/" && !e.altKey && !e.ctrlKey && !e.metaKey && !dialog.open && e.target!==query){
     e.preventDefault(); $("#library").scrollIntoView();query.focus();
@@ -164,17 +359,78 @@ document.addEventListener("keydown",e=>{
 });
 
 
-function detail(r,box) {
+function casePicker(recipe,requested) {
+  const ids=Object.keys(recipe.cases);
+  const picker=tag("select");
+  picker.id="case-picker";
+  picker.setAttribute("aria-label",t("Resource to recheck","复测对象"));
+  for(const id of ids) {
+    const item=find(id);
+    picker.append(new Option(item ? nameOf(item)+" · "+id : id,id));
+  }
+  if(requested!==null) picker.value=requested;
+  const result=tag("div","selected-case");
+  function show() {
+    const item=find(picker.value);
+    if(!item || item.version!==recipe.cases[item.id]) {
+      result.replaceChildren(tag("p","",t("This case or version is unavailable. Choose another item.",
+        "当前对象或版本不在此配方中，请重新选择。")));
+      return;
+    }
+    const evidence=tag("div","src",link(nameOf(item),resourceURL(item.id),"resource-link"),levelMark(item));
+    if(item.evidence) evidence.append(link(t("Case evidence","单项记录"),source(item.evidence)));
+    result.replaceChildren(evidence,tag("code","digest",item.id+"@"+item.version),tag("p","",summary(item)),
+      tag("h4","",t("Inspect this plan without running it","查看单项计划（不执行）")),
+      terminal(`python -m catalog plan ${recipe.id} --case ${item.id}`),
+      tag("h4","",t("Rerun this item","复测这一项")),
+      tag("p","",t("Check the prerequisites, licenses and output paths before running these commands.",
+        "请先核对环境要求、许可与输出目录，再执行下列命令。")),terminal(item.commands.join("\n")));
+  }
+  picker.onchange=()=>{
+    history.replaceState(null,"",caseURL(recipe,picker.value));
+    show();
+  };
+  show();
+  return tag("section","case-picker",
+    tag("h3","",t(`Choose one of ${ids.length} cases`,`选择复测对象（共 ${ids.length} 项）`)),
+    tag("p","",t("Each item was checked separately. Compatibility between items remains untested.",
+      "每个对象分别复测，项与项之间的兼容性需要另验。")),picker,result);
+}
+
+function recipeLinks(item) {
+  const panel=tag("section","recipe-links",tag("h3","",t("Tested recipes","实测配方")));
+  for(const [recipe,targets] of recipesByItem.get(item)) {
+    const selected=targets.includes(item)?item:targets[0];
+    const href=selected ? caseURL(recipe,selected.id) : resourceURL(recipe.id);
+    const row=link("",href,"recipe-link");
+    const mode=selected?t("Per-item","逐项复测"):t("Combined","组合配方");
+    row.append(tag("span","",mode),tag("strong","",nameOf(recipe)),icon("right"));
+    if(selected && selected!==item) {
+      row.append(tag("small","",t(`Dependency of ${targets.length} cases. Open ${nameOf(selected)}.`,
+        `本资源是 ${targets.length} 项的依赖。查看「${nameOf(selected)}」。`)));
+    }
+    panel.append(row);
+  }
+  panel.append(tag("details","",tag("summary","",t("Find recipes from the CLI","在本地查找配方")),
+    terminal(`python -m catalog recipes ${item.id}`)));
+  return panel;
+}
+
+function detail(r,box,requested) {
   const heading=tag("h2","",nameOf(r));
   heading.id="heading";
   const version=tag("code","",r.version.length>20 ? r.version.slice(0,10)+"…" : r.version);
   version.title=r.version;
   const info=tag("div","badges",statusMark(r),tag("span","",r.maker),version,
     r.license_url ? link(r.license,r.license_url) : tag("span","",r.license));
+  const manifest=r.collection ? `catalog/collections/${r.collection}.json` : `catalog/resources/${r.id}.json`;
   const src=tag("div","src",link(t("Source","来源"),r.source),
-    link(t("Manifest","资源清单"),source(`catalog/resources/${r.id}.json`)));
-  if(r.evidence) src.append(link(t("Evidence","实测依据"),source(r.evidence)));
-  box.append(category(r),heading,info,tag("p","",summary(r)),src);
+    link(t("Manifest","资源清单"),source(manifest)));
+  if(r.evidence) src.append(link(t("Evidence","验证记录"),source(r.evidence)));
+  const identity=tag("div","identity",category(r),tag("code","",r.id));
+  if(r.collection) identity.append(tag("span","",t(...collectionName(r.collection))));
+  box.append(identity,heading,info,tag("p","",summary(r)),
+    tag("div","scope",levelMark(r),tag("span","",t(...scope[levelOf(r)]))),src);
   const movie=media(r,"video"),poster=media(r,"preview");
   if(movie){
     const video=tag("video");
@@ -207,34 +463,70 @@ function detail(r,box) {
       tag("p","",t("Review the manifest and prerequisites first. Run from the project directory after setup.",
         "请先检查资源清单和前置条件。安装后在项目根目录运行。")),terminal(r.commands.join("\n")));
   };
-  if(r.kind==="recipe") commands();
+  if(r.cases) {
+    box.append(casePicker(r,requested));
+    const defaults=tag("details","default-plan",
+      tag("summary","",t("Default recipe plan","查看配方的默认计划")),
+      tag("p","",t("The default commands can run a whole group or a representative example. Use the selector above for a specific item.",
+        "默认命令可能运行整组，也可能只运行一个代表样例。复测指定对象时请使用上方的单项命令。")),
+      terminal(`python -m catalog plan ${r.id}`));
+    if(r.commands.length) defaults.append(tag("h4","",t("Default commands","默认运行命令")),terminal(r.commands.join("\n")));
+    box.append(defaults);
+  }
+  else if(r.kind==="recipe") commands();
+  if(recipesByItem.has(r)) box.append(recipeLinks(r));
   const group=(title,items)=>{
-    if(items.length) section(title,tag("div","resource-links",...items.map(x=>link(nameOf(x),resourceURL(x.id),"resource-link"))));
+    if(!items.length) return;
+    const links=tag("div","resource-links");
+    const more=tag("button","resource-link expand");
+    let offset=0;
+    function reveal() {
+      const next=items.slice(offset,offset+pageSize).map(x=>link(nameOf(x),resourceURL(x.id),"resource-link"));
+      more.remove();
+      links.append(...next);
+      if(offset) next[0].focus({preventScroll:true});
+      offset+=next.length;
+      if(offset<items.length) {
+        more.textContent=t(`Show more (${items.length-offset} left)`,`查看更多（还剩 ${items.length-offset} 项）`);
+        links.append(more);
+      }
+    }
+    more.onclick=reveal;
+    reveal();
+    section(title,links);
   };
   const deps=r.requires.map(find).filter(Boolean);
-  const seen=new Set();
-  function walk(x) {
-    if(!x || seen.has(x)) return;
-    seen.add(x);
-    x.requires.forEach(id=>walk(find(id)));
-  }
-  deps.forEach(walk);
-  group(t("Direct dependencies","直接依赖"),deps);
-  group(t("Further dependencies","间接依赖"),[...seen].filter(x=>!deps.includes(x)));
-  group(t("Used by","被以下资源引用"),resources.filter(x=>x.requires.includes(r.id)));
-  section(t("Compatibility tags","兼容标签"),tag("div","resource-links",...r.compatibility.map(label=>tag("span","tag",label))));
-  const related=resources.filter(x=>x!==r && x.compatibility.some(k=>r.compatibility.includes(k)));
-  group(t("Same tags · check interfaces before reuse","相同标签 · 复用前请核对接口"),related);
+  group(r.cases?t("Shared dependencies","共同依赖"):t("Direct dependencies","直接依赖"),deps);
+  group(t("Further dependencies","间接依赖"),[...dependencies(r)].filter(x=>!deps.includes(x)));
+  group(t("Used by","被以下资源引用"),resources.filter(x=>x.requires.includes(r.id) && !recipesByItem.get(r)?.has(x)));
   if (r.interface) {
     const terms=Object.entries(r.interface).flatMap(([key,value])=>[tag("dt","",key),tag("dd","",value)]);
     section(t("Control interface","控制接口"),tag("dl","",...terms));
   }
   if(r.kind==="recipe"){
-    section(t("Plan locally","本地检查配方"),terminal(`python -m catalog plan ${r.id}`));
+    if(!r.cases) section(t("Plan locally","本地检查配方"),terminal(`python -m catalog plan ${r.id}`));
   } else {
     section(t("Inspect locally","本地查看"),terminal(`python -m catalog show ${r.id}`));
     commands();
   }
+  const tagFilter=label=>{
+    const button=tag("button","tag",icon("search"),label);
+    button.title=t("Find resources","查找资源");
+    button.onclick=()=>{
+      dismiss();
+      currentKind="all";
+      for(const input of Object.values(inputs)) input.value="any";
+      query.value=label;
+      filter();
+      $("#library").scrollIntoView();
+      query.focus({preventScroll:true});
+    };
+    return button;
+  };
+  section(t("Compatibility tags","兼容标签"),tag("div","resource-links",...r.compatibility.map(tagFilter)));
+  const related=resources.filter(x=>x!==r && x.compatibility.some(k=>r.compatibility.includes(k)));
+  group(t("Same tags · check interfaces before reuse","相同标签 · 复用前请核对接口"),related);
+  if(r.tags.length) section(t("Explore topics","相关主题"),tag("div","resource-links",...r.tags.map(tagFilter)));
   if(r.artifacts.length){
     section(t("Files · SHA-256","文件及 SHA-256"));
     for(const file of r.artifacts){
@@ -242,6 +534,21 @@ function detail(r,box) {
         tag("code","digest",file.sha256));
     }
   }
+  if(r.external_artifacts?.length) {
+    section(t("External files · manual download","外部文件 · 手动下载"),
+      tag("p","",t("Review upstream terms first. These files are outside catalog fetch.",
+        "请先查阅上游许可。catalog fetch 不会下载这些外部文件。")));
+    for(const file of r.external_artifacts){
+      box.append(tag("div","hash",link(file.url,file.url,"file"),`${file.bytes.toLocaleString()} B`),
+        tag("code","digest",file.sha256));
+    }
+  }
+  const report=new URL(repo+"/issues/new");
+  report.searchParams.set("template","reproduction.md");
+  report.searchParams.set("title","[Rollout] "+r.id);
+  box.append(tag("div","links contribute",
+    link(t("Report a run","反馈复测结果"),report.href),
+    link(t("Contribute a resource","贡献资源"),source("CONTRIBUTING.md")+"#share-a-resource")));
 }
 function route() {
   if(!location.hash.startsWith("#r/")){
@@ -250,9 +557,10 @@ function route() {
     return;
   }
   if(!loaded) return;
-  const box=$("#detail"),r=find(location.hash.slice(3));
+  const [id,options]=location.hash.slice(3).split("?");
+  const box=$("#detail"),r=find(id);
   box.replaceChildren();
-  if(r) detail(r,box);
+  if(r) detail(r,box,new URLSearchParams(options).get("case"));
   else box.append(tag("p","",t("Resource not found","未找到该资源")));
   $("#movie").pause();
   if(!dialog.open) dialog.showModal();
@@ -264,10 +572,30 @@ function dismiss() {
   route();
 }
 window.addEventListener("hashchange",route);
+// A tag search and the list it came from can both have the same #library hash.
+window.addEventListener("popstate",()=>{
+  if(!loaded || activeSearch===location.search) return;
+  activeSearch=location.search;
+  const params=new URLSearchParams(activeSearch);
+  zh=params.get("lang")==="zh";
+  query.value=params.get("q") || "";
+  currentKind=Object.hasOwn(labels,params.get("kind")) ? params.get("kind") : "all";
+  recipeMode=modeFrom(params);
+  for(const [key,input] of Object.entries(inputs)) {
+    input.value=params.get(key) || "any";
+    if(!input.value) input.value="any";
+  }
+  limit=firstBatch;
+  render();
+});
 dialog.oncancel=e=>{e.preventDefault();dismiss();};
 dialog.onclick=e=>{if(e.target===dialog)dismiss();};
 $("#close").onclick=dismiss;
-$("#permalink").onclick=e=>copy(e.currentTarget,location.href);
+$("#permalink").onclick=e=>{
+  const url=new URL(location.href);
+  url.search=zh ? "?lang=zh" : "";
+  copy(e.currentTarget,url.href);
+};
 $("#watch").onclick=()=>{
   location.hash="challenge";
   $("#challenge").scrollIntoView();
@@ -332,24 +660,45 @@ function render() {
   $(".drawing img").alt=t("Exploded view of a rover","小车装配分解图");
   $("#movie").ariaLabel=t("MuJoCo rover assembly","MuJoCo 小车装配回放");
   query.placeholder=query.ariaLabel=t("Search resources","搜索资源");
-  status.ariaLabel=t("Filter by status","按状态筛选");
-  const prev=status.value || "any";
-  status.replaceChildren(...Object.entries(statuses).map(([key,strings])=>new Option(t(...strings),key,false,key===prev)));
-  controls($("#filters"),Object.entries(labels).map(([key,strings])=>[key,icon(key),t(...strings)]),currentKind,id=>{
-    currentKind=id;limit=6;list();
+  inputs.status.ariaLabel=t("Filter by status","按收录状态筛选");
+  inputs.verification.ariaLabel=t("Filter by verification level","按验证深度筛选");
+  inputs.collection.ariaLabel=t("Filter by collection or creator","按来源组或提供者筛选");
+  if(loaded) selectors();
+  controls($("#filters"),Object.entries(labels).map(([key,strings])=>{
+    const total=tag("small");
+    total.setAttribute("aria-hidden","true");
+    return [key,icon(key),t(...strings),total];
+  }),currentKind,id=>{
+    currentKind=id;
+    filter();
   });
+  Object.keys(labels).forEach((key,i)=>$("#filters").children[i].dataset.kind=key);
+  const modes=$("#recipe-modes");
+  controls(modes,Object.entries(recipeModes).map(([mode,label])=>[mode,t(...label),tag("small")]),
+    recipeMode,mode=>{recipeMode=mode;filter();});
+  Object.keys(recipeModes).forEach((key,i)=>modes.children[i].dataset.mode=key);
   tree();
   quickstart();
   list();
   route();
 }
 $("#language").onclick=$("#translate").onclick=()=>{
+  // Keep the same section or card in view as translated text reflows.
+  const top=$("header").offsetHeight+48;
+  const anchor=[...document.querySelectorAll("#library,.card,#challenge,#run,#community")]
+    .findLast(el=>el.getBoundingClientRect().top<=top);
+  const y=anchor?.getBoundingClientRect().top;
   const url=new URL(location.href);
   zh=!zh;
   if(zh) url.searchParams.set("lang","zh");
   else url.searchParams.delete("lang");
   history.replaceState(null,"",url);
+  activeSearch=location.search;
   render();
+  if(anchor) {
+    const replacement=anchor.id ? anchor : [...document.querySelectorAll(".card")].find(a=>a.hash===anchor.hash);
+    if(replacement) window.scrollBy(0,replacement.getBoundingClientRect().top-y);
+  }
 };
 render();
 try {
@@ -357,10 +706,13 @@ try {
   const data=await response.json();
   if(!response.ok || data.schema!==1 || !Array.isArray(data.resources)) throw new Error("Unsupported catalog");
   resources=data.resources.sort((a,b)=>rank(a)-rank(b));
+  resources.forEach(indexCard);
+  resources.forEach(indexRecipe);
   loaded=true;
+  selectors();
   list();
   route();
-  if(["#challenge","#run","#community"].includes(location.hash)) $(location.hash).scrollIntoView();
+  if(["#library","#challenge","#run","#community"].includes(location.hash)) $(location.hash).scrollIntoView();
 } catch (error) {
   console.error(error);
   $("#cards").replaceChildren(tag("p","notice",t("Unable to load the catalog. ","未能读取目录。"),

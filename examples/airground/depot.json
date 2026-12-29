@@ -1,0 +1,28 @@
+{
+  "revision": "7d8a187fe539ee978d87b5462b31fd50cca1b879",
+  "hashes": {
+    "depot.pgm": "71bbac79cfc2f5db89095182bfa86b29d96b07d4ed3b7726e513ed57afffc851",
+    "depot.yaml": "9749da3322f0166cd9ae97484de6fc671e3ff4705ea02e98934582afdfb89ef9"
+  },
+  "width": 604,
+  "height": 307,
+  "resolution_m": 0.05,
+  "origin_m": [
+    -7.14,
+    -7.83
+  ],
+  "start_xy_px": [
+    245,
+    194
+  ],
+  "end_xy_px": [
+    570,
+    194
+  ],
+  "straight_line_m": 16.25,
+  "planned_one_way_m": 18.05,
+  "scan_poses": 73,
+  "free_cells": 27541,
+  "occupied_cells": 558,
+  "known_map_cells": 176534
+}

@@ -41,5 +41,6 @@
     "phase": "0 approach, 1 descend, 2 grasp, 3 lift, 4 transfer, 5 insert, 6 release, 7 retreat",
     "timing": "50 Hz, phase and progress supplied by simulator"
   },
-  "evidence": "catalog/results/gantry-l2.json"
+  "evidence": "catalog/results/gantry-l2.json",
+  "verification": "evaluated"
 }

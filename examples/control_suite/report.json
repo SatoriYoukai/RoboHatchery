@@ -1,0 +1,2138 @@
+{
+  "versions": {
+    "dm-control": "1.0.34",
+    "mujoco": "3.3.7",
+    "numpy": "2.2.6"
+  },
+  "controller": "seeded uniform random actions within each action spec",
+  "requested_steps": 32,
+  "records": [
+    {
+      "domain": "acrobot",
+      "task": "swingup",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 0.055686353957555654,
+      "shapes": {
+        "obs_orientations": [
+          33,
+          4
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "269e3b61d9aabc4a6c46d10746a867631c7d991e8ab86a6ece4270a91d4014d3"
+    },
+    {
+      "domain": "acrobot",
+      "task": "swingup_sparse",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 0.0,
+      "shapes": {
+        "obs_orientations": [
+          33,
+          4
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "85add7fe9f2dc15f6a48c1ae9b8f50469a774a0e00a2a4f1a25e74286a0ff48e"
+    },
+    {
+      "domain": "ball_in_cup",
+      "task": "catch",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          4
+        ],
+        "obs_velocity": [
+          33,
+          4
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "7c4146f34430913b1da8a87751263ef713855bce2a5031ef4947a646687feacf"
+    },
+    {
+      "domain": "cartpole",
+      "task": "balance",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 29.406761434195825,
+      "shapes": {
+        "obs_position": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "8765d20cac708d59f2227683bc04bc9d4ead8ab8f6393ba1989d915218279650"
+    },
+    {
+      "domain": "cartpole",
+      "task": "balance_sparse",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 32.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "e3893ae3a9df0fadac37125f745ac586c23412688f29439edce11c09307f3568"
+    },
+    {
+      "domain": "cartpole",
+      "task": "swingup",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 0.02519008566092366,
+      "shapes": {
+        "obs_position": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "9e7ebb34b1f287d1f1c154a58aaaeb9768f20237c69e3dd486c6650cf3bb60e5"
+    },
+    {
+      "domain": "cartpole",
+      "task": "swingup_sparse",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 0.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "8870ad225cd1484e1b5000525c5cfdced8b72586f48504da488bf96af7a18c3d"
+    },
+    {
+      "domain": "cartpole",
+      "task": "three_poles",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 0.08234768569885688,
+      "shapes": {
+        "obs_position": [
+          33,
+          7
+        ],
+        "obs_velocity": [
+          33,
+          4
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "d436142726964aa625a9da15e245153c944e75114e86f4e0e3636758a141349b"
+    },
+    {
+      "domain": "cartpole",
+      "task": "two_poles",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 0.016686929684339345,
+      "shapes": {
+        "obs_position": [
+          33,
+          5
+        ],
+        "obs_velocity": [
+          33,
+          3
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "a45fbff8bd5dbb63ca6e8f914ed325f276567ead823a098ab441242d6a5142bf"
+    },
+    {
+      "domain": "cheetah",
+      "task": "run",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 0.052361278423025515,
+      "shapes": {
+        "obs_position": [
+          33,
+          8
+        ],
+        "obs_velocity": [
+          33,
+          9
+        ],
+        "action": [
+          32,
+          6
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "159c8c0274a015a2cd70198ebd8c0ba41d8c056e10f99ec9f6ce5aab3aa4ef0c"
+    },
+    {
+      "domain": "dog",
+      "task": "fetch",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.015,
+      "return": 1.1908726531459588,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          73
+        ],
+        "obs_joint_velocites": [
+          33,
+          73
+        ],
+        "obs_torso_pelvis_height": [
+          33,
+          2
+        ],
+        "obs_z_projection": [
+          33,
+          9
+        ],
+        "obs_torso_com_velocity": [
+          33,
+          3
+        ],
+        "obs_inertial_sensors": [
+          33,
+          9
+        ],
+        "obs_foot_forces": [
+          33,
+          12
+        ],
+        "obs_touch_sensors": [
+          33,
+          4
+        ],
+        "obs_actuator_state": [
+          33,
+          38
+        ],
+        "obs_ball_state": [
+          33,
+          6
+        ],
+        "obs_target_position": [
+          33,
+          3
+        ],
+        "action": [
+          32,
+          38
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "2096e7ad9457e781b934ff7689c87bf97739c8642a228ebafd0461527eebd93b"
+    },
+    {
+      "domain": "dog",
+      "task": "run",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.015,
+      "return": 4.392383617417667,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          73
+        ],
+        "obs_joint_velocites": [
+          33,
+          73
+        ],
+        "obs_torso_pelvis_height": [
+          33,
+          2
+        ],
+        "obs_z_projection": [
+          33,
+          9
+        ],
+        "obs_torso_com_velocity": [
+          33,
+          3
+        ],
+        "obs_inertial_sensors": [
+          33,
+          9
+        ],
+        "obs_foot_forces": [
+          33,
+          12
+        ],
+        "obs_touch_sensors": [
+          33,
+          4
+        ],
+        "obs_actuator_state": [
+          33,
+          38
+        ],
+        "action": [
+          32,
+          38
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "ab3b98b06e05f475972041b7ee5ea16debb3021fe8fef1f43b4918c3e6eeeb3f"
+    },
+    {
+      "domain": "dog",
+      "task": "stand",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.015,
+      "return": 12.58774143340532,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          73
+        ],
+        "obs_joint_velocites": [
+          33,
+          73
+        ],
+        "obs_torso_pelvis_height": [
+          33,
+          2
+        ],
+        "obs_z_projection": [
+          33,
+          9
+        ],
+        "obs_torso_com_velocity": [
+          33,
+          3
+        ],
+        "obs_inertial_sensors": [
+          33,
+          9
+        ],
+        "obs_foot_forces": [
+          33,
+          12
+        ],
+        "obs_touch_sensors": [
+          33,
+          4
+        ],
+        "obs_actuator_state": [
+          33,
+          38
+        ],
+        "action": [
+          32,
+          38
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "448e3597541b0f67bf0cc06148705706494f29014d5540f98b69e1579a95514b"
+    },
+    {
+      "domain": "dog",
+      "task": "trot",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.015,
+      "return": 8.142054278890871,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          73
+        ],
+        "obs_joint_velocites": [
+          33,
+          73
+        ],
+        "obs_torso_pelvis_height": [
+          33,
+          2
+        ],
+        "obs_z_projection": [
+          33,
+          9
+        ],
+        "obs_torso_com_velocity": [
+          33,
+          3
+        ],
+        "obs_inertial_sensors": [
+          33,
+          9
+        ],
+        "obs_foot_forces": [
+          33,
+          12
+        ],
+        "obs_touch_sensors": [
+          33,
+          4
+        ],
+        "obs_actuator_state": [
+          33,
+          38
+        ],
+        "action": [
+          32,
+          38
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "63b83214d7df318955198d39a57488f2b181943a82c18dce4a990f2522a4bb2a"
+    },
+    {
+      "domain": "dog",
+      "task": "walk",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.015,
+      "return": 12.179314080096951,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          73
+        ],
+        "obs_joint_velocites": [
+          33,
+          73
+        ],
+        "obs_torso_pelvis_height": [
+          33,
+          2
+        ],
+        "obs_z_projection": [
+          33,
+          9
+        ],
+        "obs_torso_com_velocity": [
+          33,
+          3
+        ],
+        "obs_inertial_sensors": [
+          33,
+          9
+        ],
+        "obs_foot_forces": [
+          33,
+          12
+        ],
+        "obs_touch_sensors": [
+          33,
+          4
+        ],
+        "obs_actuator_state": [
+          33,
+          38
+        ],
+        "action": [
+          32,
+          38
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "7191c6a3b931d0c366883b544781dc42c56db6829faafa8d96fab9d5d7356eac"
+    },
+    {
+      "domain": "finger",
+      "task": "spin",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          4
+        ],
+        "obs_velocity": [
+          33,
+          3
+        ],
+        "obs_touch": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "1f5b1969cc970bf723046aa6f5a07b93e2a0d80c8ee2371e63735eb68a2f3fba"
+    },
+    {
+      "domain": "finger",
+      "task": "turn_easy",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 32.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          4
+        ],
+        "obs_velocity": [
+          33,
+          3
+        ],
+        "obs_touch": [
+          33,
+          2
+        ],
+        "obs_target_position": [
+          33,
+          2
+        ],
+        "obs_dist_to_target": [
+          33
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "f91b0872b69f2e53bbf1b22b0090ce8f5233edfe5de8aa2acbd5a82ec6ad8c33"
+    },
+    {
+      "domain": "finger",
+      "task": "turn_hard",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 32.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          4
+        ],
+        "obs_velocity": [
+          33,
+          3
+        ],
+        "obs_touch": [
+          33,
+          2
+        ],
+        "obs_target_position": [
+          33,
+          2
+        ],
+        "obs_dist_to_target": [
+          33
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "93467e218bc4fd0fa9924894e4d7bebbc4b0705de963e3df4d7f7b5010a1740c"
+    },
+    {
+      "domain": "fish",
+      "task": "swim",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.04,
+      "return": 3.3870346934783537,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          7
+        ],
+        "obs_upright": [
+          33
+        ],
+        "obs_target": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          13
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "69635429f882025e11d06c13e5e36dfafaec16be4dee34608ef608e8026bf4d4"
+    },
+    {
+      "domain": "fish",
+      "task": "upright",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.04,
+      "return": 25.773832809317412,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          7
+        ],
+        "obs_upright": [
+          33
+        ],
+        "obs_velocity": [
+          33,
+          13
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "9a7549218679cf7e1614bd15c373e7f38d8eefc121c4baa4f69c8b1a2eafca2b"
+    },
+    {
+      "domain": "hopper",
+      "task": "hop",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.0020141985856285682,
+      "shapes": {
+        "obs_position": [
+          33,
+          6
+        ],
+        "obs_velocity": [
+          33,
+          7
+        ],
+        "obs_touch": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          4
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "535ec1afb54947df97bd305708ea06704e9f341f47df35d1f55d3b88ebdb23f2"
+    },
+    {
+      "domain": "hopper",
+      "task": "stand",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 8.386591022995228,
+      "shapes": {
+        "obs_position": [
+          33,
+          6
+        ],
+        "obs_velocity": [
+          33,
+          7
+        ],
+        "obs_touch": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          4
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "e3c13492facf5055932af707670abfa3601f12c789012e7da45f73cc79cf4fc8"
+    },
+    {
+      "domain": "humanoid",
+      "task": "run",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.025,
+      "return": 1.6654437336374466,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          21
+        ],
+        "obs_head_height": [
+          33
+        ],
+        "obs_extremities": [
+          33,
+          12
+        ],
+        "obs_torso_vertical": [
+          33,
+          3
+        ],
+        "obs_com_velocity": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          27
+        ],
+        "action": [
+          32,
+          21
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "f616e95c6734217515410316d82c723c0b9ab2911898a9adb26a13d1f86a31fb"
+    },
+    {
+      "domain": "humanoid",
+      "task": "run_pure_state",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.025,
+      "return": 1.6654437336374466,
+      "shapes": {
+        "obs_position": [
+          33,
+          28
+        ],
+        "obs_velocity": [
+          33,
+          27
+        ],
+        "action": [
+          32,
+          21
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "39f25d9c5d1bb74fc13f08ab4fc1ca4b0cdea2ab47c882b5712ddb9141d2a835"
+    },
+    {
+      "domain": "humanoid",
+      "task": "stand",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.025,
+      "return": 9.414264034547097,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          21
+        ],
+        "obs_head_height": [
+          33
+        ],
+        "obs_extremities": [
+          33,
+          12
+        ],
+        "obs_torso_vertical": [
+          33,
+          3
+        ],
+        "obs_com_velocity": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          27
+        ],
+        "action": [
+          32,
+          21
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "dd2ae72f1d52d8926dfa98b67fa1276f7e2f0374674b89ae6060eea1efeab294"
+    },
+    {
+      "domain": "humanoid",
+      "task": "walk",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.025,
+      "return": 2.3989315158431705,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          21
+        ],
+        "obs_head_height": [
+          33
+        ],
+        "obs_extremities": [
+          33,
+          12
+        ],
+        "obs_torso_vertical": [
+          33,
+          3
+        ],
+        "obs_com_velocity": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          27
+        ],
+        "action": [
+          32,
+          21
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "c30c17bee78ac4f049ebf433b7297659575d3f17c5a908cabea832eac1ecc8c7"
+    },
+    {
+      "domain": "humanoid_CMU",
+      "task": "run",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.6812763499923984,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          56
+        ],
+        "obs_head_height": [
+          33
+        ],
+        "obs_extremities": [
+          33,
+          12
+        ],
+        "obs_torso_vertical": [
+          33,
+          3
+        ],
+        "obs_com_velocity": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          62
+        ],
+        "action": [
+          32,
+          56
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "47bcf062226e268fc3f6a1aceffc47f9a4e9a951b2c181c9fc95d207102b82bc"
+    },
+    {
+      "domain": "humanoid_CMU",
+      "task": "stand",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 3.7007221876973517,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          56
+        ],
+        "obs_head_height": [
+          33
+        ],
+        "obs_extremities": [
+          33,
+          12
+        ],
+        "obs_torso_vertical": [
+          33,
+          3
+        ],
+        "obs_com_velocity": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          62
+        ],
+        "action": [
+          32,
+          56
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "1d56fd41b06a32eab9f5eb8b98c953408d20909493b763735ae59444527857e3"
+    },
+    {
+      "domain": "humanoid_CMU",
+      "task": "walk",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 1.2008549999579425,
+      "shapes": {
+        "obs_joint_angles": [
+          33,
+          56
+        ],
+        "obs_head_height": [
+          33
+        ],
+        "obs_extremities": [
+          33,
+          12
+        ],
+        "obs_torso_vertical": [
+          33,
+          3
+        ],
+        "obs_com_velocity": [
+          33,
+          3
+        ],
+        "obs_velocity": [
+          33,
+          62
+        ],
+        "action": [
+          32,
+          56
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "2f049b872fb8e2b57ff0423df12fcef9df15c3c7b00e2c548255f3338a7cb2af"
+    },
+    {
+      "domain": "lqr",
+      "task": "lqr_2_1",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.03,
+      "return": -5.851643403061688e+19,
+      "shapes": {
+        "obs_position": [
+          33,
+          2
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "6950e5b880925395de8fd5151b2af9f2853ce320fb7331c03c13c392325f7794"
+    },
+    {
+      "domain": "lqr",
+      "task": "lqr_6_2",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.03,
+      "return": -9.75095968072206e+19,
+      "shapes": {
+        "obs_position": [
+          33,
+          6
+        ],
+        "obs_velocity": [
+          33,
+          6
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "40776610323858c1ff4d8d1485eab7dd77fbcc24daf1740a4547ee54fe470ac1"
+    },
+    {
+      "domain": "manipulator",
+      "task": "bring_ball",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 3.892250864298114e-224,
+      "shapes": {
+        "obs_arm_pos": [
+          33,
+          8,
+          2
+        ],
+        "obs_arm_vel": [
+          33,
+          8
+        ],
+        "obs_touch": [
+          33,
+          5
+        ],
+        "obs_hand_pos": [
+          33,
+          4
+        ],
+        "obs_object_pos": [
+          33,
+          4
+        ],
+        "obs_object_vel": [
+          33,
+          3
+        ],
+        "obs_target_pos": [
+          33,
+          4
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "72d2731f7f031dad8a1658ad8f4f4d37acbea106a62e4ff11e0234e91a62874d"
+    },
+    {
+      "domain": "manipulator",
+      "task": "bring_peg",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 5.235468502863213e-149,
+      "shapes": {
+        "obs_arm_pos": [
+          33,
+          8,
+          2
+        ],
+        "obs_arm_vel": [
+          33,
+          8
+        ],
+        "obs_touch": [
+          33,
+          5
+        ],
+        "obs_hand_pos": [
+          33,
+          4
+        ],
+        "obs_object_pos": [
+          33,
+          4
+        ],
+        "obs_object_vel": [
+          33,
+          3
+        ],
+        "obs_target_pos": [
+          33,
+          4
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "16c9eee32ae8de3e0428007a830ad9bcfbd405ee783effe6504d98f30be8b013"
+    },
+    {
+      "domain": "manipulator",
+      "task": "insert_ball",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 3.892250864298114e-224,
+      "shapes": {
+        "obs_arm_pos": [
+          33,
+          8,
+          2
+        ],
+        "obs_arm_vel": [
+          33,
+          8
+        ],
+        "obs_touch": [
+          33,
+          5
+        ],
+        "obs_hand_pos": [
+          33,
+          4
+        ],
+        "obs_object_pos": [
+          33,
+          4
+        ],
+        "obs_object_vel": [
+          33,
+          3
+        ],
+        "obs_target_pos": [
+          33,
+          4
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "d3c117c1fd000f1f87e252ab5af0e60978d11d6042992196192a38f986f6f3c1"
+    },
+    {
+      "domain": "manipulator",
+      "task": "insert_peg",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 8.104644353863412e-38,
+      "shapes": {
+        "obs_arm_pos": [
+          33,
+          8,
+          2
+        ],
+        "obs_arm_vel": [
+          33,
+          8
+        ],
+        "obs_touch": [
+          33,
+          5
+        ],
+        "obs_hand_pos": [
+          33,
+          4
+        ],
+        "obs_object_pos": [
+          33,
+          4
+        ],
+        "obs_object_vel": [
+          33,
+          3
+        ],
+        "obs_target_pos": [
+          33,
+          4
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "5094d5d4bcd2643875774dd40f3d2a2e827d71f6d2595b9a47b3e0eceeb25137"
+    },
+    {
+      "domain": "pendulum",
+      "task": "swingup",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.0,
+      "shapes": {
+        "obs_orientation": [
+          33,
+          2
+        ],
+        "obs_velocity": [
+          33,
+          1
+        ],
+        "action": [
+          32,
+          1
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "9f73e2812e49426eb9dc023030dee9638bafe5656440aee90048ec2fc9866366"
+    },
+    {
+      "domain": "point_mass",
+      "task": "easy",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 2.6596318911632794e-292,
+      "shapes": {
+        "obs_position": [
+          33,
+          2
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "2da33d13f17b55d7484474d170b2210aec9e8106c0a1abc12617cd031196426e"
+    },
+    {
+      "domain": "point_mass",
+      "task": "hard",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 1.614941917695231e-292,
+      "shapes": {
+        "obs_position": [
+          33,
+          2
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "e589c2dea2f67f7a004d15c277c4f65786d2c9afd2a09bfd2ca4648a3925cdc7"
+    },
+    {
+      "domain": "quadruped",
+      "task": "escape",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.014169599435255994,
+      "shapes": {
+        "obs_egocentric_state": [
+          33,
+          44
+        ],
+        "obs_torso_velocity": [
+          33,
+          3
+        ],
+        "obs_torso_upright": [
+          33
+        ],
+        "obs_imu": [
+          33,
+          6
+        ],
+        "obs_force_torque": [
+          33,
+          24
+        ],
+        "obs_origin": [
+          33,
+          3
+        ],
+        "obs_rangefinder": [
+          33,
+          20
+        ],
+        "action": [
+          32,
+          12
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "9a1dfb7a58e54af589477b331a8a3c31e31ee9c4ab8f2a9be76f83984f17e40d"
+    },
+    {
+      "domain": "quadruped",
+      "task": "fetch",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 5.968500299081716,
+      "shapes": {
+        "obs_egocentric_state": [
+          33,
+          44
+        ],
+        "obs_torso_velocity": [
+          33,
+          3
+        ],
+        "obs_torso_upright": [
+          33
+        ],
+        "obs_imu": [
+          33,
+          6
+        ],
+        "obs_force_torque": [
+          33,
+          24
+        ],
+        "obs_ball_state": [
+          33,
+          9
+        ],
+        "obs_target_position": [
+          33,
+          3
+        ],
+        "action": [
+          32,
+          12
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "8fa761c86d0c84ba0d10225ca0a06edff146058951df35bcc5c2c65bfb80eed7"
+    },
+    {
+      "domain": "quadruped",
+      "task": "run",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 12.53471909935583,
+      "shapes": {
+        "obs_egocentric_state": [
+          33,
+          44
+        ],
+        "obs_torso_velocity": [
+          33,
+          3
+        ],
+        "obs_torso_upright": [
+          33
+        ],
+        "obs_imu": [
+          33,
+          6
+        ],
+        "obs_force_torque": [
+          33,
+          24
+        ],
+        "action": [
+          32,
+          12
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "9de25ef936ace4879d4d86ef376eee58cbd7aad8a061555fb24211a6a848da4b"
+    },
+    {
+      "domain": "quadruped",
+      "task": "walk",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 6.184457790041007,
+      "shapes": {
+        "obs_egocentric_state": [
+          33,
+          44
+        ],
+        "obs_torso_velocity": [
+          33,
+          3
+        ],
+        "obs_torso_upright": [
+          33
+        ],
+        "obs_imu": [
+          33,
+          6
+        ],
+        "obs_force_torque": [
+          33,
+          24
+        ],
+        "action": [
+          32,
+          12
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "e15fece01703ec95b0d6d643b8ce9183b14f1dbfb9af72bf717235cc518db0aa"
+    },
+    {
+      "domain": "reacher",
+      "task": "easy",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          2
+        ],
+        "obs_to_target": [
+          33,
+          2
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "ba5c72aead8eb208b875f4b9458e0788233a923551c97e34c8b2c45a9f5ae026"
+    },
+    {
+      "domain": "reacher",
+      "task": "hard",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.02,
+      "return": 0.0,
+      "shapes": {
+        "obs_position": [
+          33,
+          2
+        ],
+        "obs_to_target": [
+          33,
+          2
+        ],
+        "obs_velocity": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          2
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "ba5c72aead8eb208b875f4b9458e0788233a923551c97e34c8b2c45a9f5ae026"
+    },
+    {
+      "domain": "stacker",
+      "task": "stack_2",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 5.105739190268518e-29,
+      "shapes": {
+        "obs_arm_pos": [
+          33,
+          8,
+          2
+        ],
+        "obs_arm_vel": [
+          33,
+          8
+        ],
+        "obs_touch": [
+          33,
+          5
+        ],
+        "obs_hand_pos": [
+          33,
+          4
+        ],
+        "obs_box_pos": [
+          33,
+          2,
+          4
+        ],
+        "obs_box_vel": [
+          33,
+          6
+        ],
+        "obs_target_pos": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "e180e17f1d1e0bddd548d268cfbfa7acf0478abdd12a2ea9d62d6ecc2396bca7"
+    },
+    {
+      "domain": "stacker",
+      "task": "stack_4",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.01,
+      "return": 11.088539047015162,
+      "shapes": {
+        "obs_arm_pos": [
+          33,
+          8,
+          2
+        ],
+        "obs_arm_vel": [
+          33,
+          8
+        ],
+        "obs_touch": [
+          33,
+          5
+        ],
+        "obs_hand_pos": [
+          33,
+          4
+        ],
+        "obs_box_pos": [
+          33,
+          4,
+          4
+        ],
+        "obs_box_vel": [
+          33,
+          12
+        ],
+        "obs_target_pos": [
+          33,
+          2
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "bddf3e395c284479a8cc2b190930e1cf37d86c95651f58ab05944c4cd1af113e"
+    },
+    {
+      "domain": "swimmer",
+      "task": "swimmer15",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.03,
+      "return": 28.56621330667529,
+      "shapes": {
+        "obs_joints": [
+          33,
+          14
+        ],
+        "obs_to_target": [
+          33,
+          2
+        ],
+        "obs_body_velocities": [
+          33,
+          45
+        ],
+        "action": [
+          32,
+          14
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "a26fc1fca95a9e5f67b23b8ea1dc7c15cf37b565ffe1fcb175a10296cc5801c4"
+    },
+    {
+      "domain": "swimmer",
+      "task": "swimmer6",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.03,
+      "return": 17.066564962615903,
+      "shapes": {
+        "obs_joints": [
+          33,
+          5
+        ],
+        "obs_to_target": [
+          33,
+          2
+        ],
+        "obs_body_velocities": [
+          33,
+          18
+        ],
+        "action": [
+          32,
+          5
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "2035d109fbf3d62e0e442230d10ce97274763599f8a5838b6780f2cc70734cfe"
+    },
+    {
+      "domain": "walker",
+      "task": "run",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.025,
+      "return": 2.332317056669711,
+      "shapes": {
+        "obs_orientations": [
+          33,
+          14
+        ],
+        "obs_height": [
+          33
+        ],
+        "obs_velocity": [
+          33,
+          9
+        ],
+        "action": [
+          32,
+          6
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "d45dde1b5c4419289e55c9e92ec01d9954c136d4685b109c3bc030211a3ef78d"
+    },
+    {
+      "domain": "walker",
+      "task": "stand",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.025,
+      "return": 13.992444185031616,
+      "shapes": {
+        "obs_orientations": [
+          33,
+          14
+        ],
+        "obs_height": [
+          33
+        ],
+        "obs_velocity": [
+          33,
+          9
+        ],
+        "action": [
+          32,
+          6
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "2b36febaf3b678ce8ae4917fe0f5878db531105f5c580c67719dbc5ae4b74371"
+    },
+    {
+      "domain": "walker",
+      "task": "walk",
+      "seed": 42,
+      "steps": 32,
+      "control_dt": 0.025,
+      "return": 2.3340182374874736,
+      "shapes": {
+        "obs_orientations": [
+          33,
+          14
+        ],
+        "obs_height": [
+          33
+        ],
+        "obs_velocity": [
+          33,
+          9
+        ],
+        "action": [
+          32,
+          6
+        ],
+        "reward": [
+          32
+        ],
+        "discount": [
+          32
+        ],
+        "last": [
+          32
+        ]
+      },
+      "arrays_sha256": "05b662753f0414af0be16b35a3edf757711b8af34e3b153d4ad1dd4cb676e776"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mission2-crossing",
+  "title": "One delivery, three surprises",
+  "title_zh": "一趟送货，三次意外",
+  "summary": "A crosswind hits the drone on its way to recheck a blocked aisle. Compare how six loose bearings travel at three speed settings on raised plates and flat ground.",
+  "summary_zh": "通道受阻，无人机赶去复查时遭遇侧风。比较三档过坎限速下，六个轴承在过线板路面和平地上的运动与到站情况。",
+  "source": "https://github.com/SatoriYoukai/RoboHatchery/tree/main/examples/mission2",
+  "commands": [
+    "python -m examples.mission2.run --fetch --out runs/mission2 --mode all",
+    "python -m examples.mission2.report --runs runs/mission2",
+    "python -m examples.mission2.audit runs/mission2/main.json --out runs/mission2/audit.json",
+    "python -m examples.mission2.landing --runs runs/mission2"
+  ],
+  "tags": [
+    "mujoco",
+    "transport",
+    "contact",
+    "drone",
+    "cart",
+    "warehouse"
+  ],
+  "preview": "docs/media/mission2-cover.jpg",
+  "video": "docs/media/mission2-zh.mp4",
+  "evidence": "examples/mission2/results.json",
+  "kind": "recipe",
+  "version": "0.1.0",
+  "status": "tested",
+  "verification": "evaluated",
+  "license": "MIT",
+  "maker": "RoboHatchery",
+  "requires": [
+    "aisle-cart",
+    "mj-bitcraze-crazyflie-2"
+  ],
+  "pins": {
+    "aisle-cart": "0.1.0",
+    "mj-bitcraze-crazyflie-2": "0b8773ab17a2472e819ac366cd9f73d4df352435"
+  },
+  "compatibility": [
+    "menagerie-bitcraze-crazyflie-2"
+  ],
+  "artifacts": []
+}

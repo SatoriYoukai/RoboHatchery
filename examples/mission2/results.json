@@ -1,0 +1,942 @@
+{
+  "mujoco": "3.3.7",
+  "numpy": "2.2.6",
+  "observations": [
+    {
+      "t": 4.2,
+      "event": "first_scan",
+      "blocked": [],
+      "beams": [
+        {
+          "side": 1,
+          "origin": [
+            0.0005858827772336576,
+            -1.9343662064387183e-09,
+            1.478833826975059
+          ],
+          "target": [
+            0,
+            0.7,
+            0
+          ],
+          "range_m": 1.6361386963740085,
+          "hit": "floor"
+        },
+        {
+          "side": -1,
+          "origin": [
+            0.0005858827772336576,
+            -1.9343662064387183e-09,
+            1.478833826975059
+          ],
+          "target": [
+            0,
+            -0.7,
+            0
+          ],
+          "range_m": 1.6361386947188232,
+          "hit": "floor"
+        }
+      ]
+    },
+    {
+      "t": 5.91,
+      "event": "alert",
+      "origin": [
+        -0.7277608611856703,
+        0.7063945267092681,
+        0.1
+      ],
+      "target": [
+        0.2722336498553567,
+        0.7097078162857162,
+        0.1
+      ],
+      "range_m": 0.3977630444907025,
+      "hit": "intruder_bumper",
+      "speed_m_s": 0.3990788576327731
+    },
+    {
+      "t": 10.11,
+      "event": "recheck",
+      "blocked": [
+        1
+      ],
+      "beams": [
+        {
+          "side": 1,
+          "origin": [
+            0.27997592033794916,
+            0.34998020627335286,
+            1.3800552068151943
+          ],
+          "target": [
+            0,
+            0.7,
+            0
+          ],
+          "range_m": 1.0384028407964152,
+          "hit": "intruder_rim"
+        },
+        {
+          "side": -1,
+          "origin": [
+            0.27997592033794916,
+            0.34998020627335286,
+            1.3800552068151943
+          ],
+          "target": [
+            0,
+            -0.7,
+            0
+          ],
+          "range_m": 1.7565299096208533,
+          "hit": "floor"
+        }
+      ]
+    }
+  ],
+  "state_sha256_through_19_11_s": {
+    "main": "0baa2e0eee76b8f78b30cfcbd5ca8346036ec8bc759d9aecdb1a3a73a14757f2",
+    "fast": "0baa2e0eee76b8f78b30cfcbd5ca8346036ec8bc759d9aecdb1a3a73a14757f2",
+    "flat": "0baa2e0eee76b8f78b30cfcbd5ca8346036ec8bc759d9aecdb1a3a73a14757f2",
+    "flat_fast": "0baa2e0eee76b8f78b30cfcbd5ca8346036ec8bc759d9aecdb1a3a73a14757f2",
+    "stress": "0baa2e0eee76b8f78b30cfcbd5ca8346036ec8bc759d9aecdb1a3a73a14757f2",
+    "flat_stress": "0baa2e0eee76b8f78b30cfcbd5ca8346036ec8bc759d9aecdb1a3a73a14757f2"
+  },
+  "trials": {
+    "main": {
+      "end_s": 30.43,
+      "phase": "settle",
+      "accepted": true,
+      "checks": {
+        "at_station": true,
+        "stopped": true,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": true
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 0.024207,
+      "max_tote_offset_m": 0.024393,
+      "max_cart_speed_last_half_s_m_s": 0.000182,
+      "min_tote_height_m": 0.150825,
+      "first_contacts": {},
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "choose_south": 10.11,
+        "transfer": 12.09,
+        "cross": 16.75,
+        "dock": 26.05,
+        "settle": 29.43
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 6.81,
+          "value": 4.5
+        },
+        "roll_deg": {
+          "t": 7.07,
+          "value": 13.114674
+        },
+        "pos_error_m": {
+          "t": 7.164,
+          "value": 0.151707
+        },
+        "cross_track_y_m": {
+          "t": 7.164,
+          "value": 0.151478
+        },
+        "max_rpm": {
+          "t": 7.776,
+          "value": 14854.092948
+        },
+        "error_at_scan_m": 5.97e-05
+      },
+      "zone": {
+        "setpoint_m_s": 0.35,
+        "first_s": 19.954,
+        "last_s": 23.79,
+        "max_speed_m_s": {
+          "t": 22.222,
+          "value": 0.452706
+        },
+        "roll_deg": {
+          "t": 20.966,
+          "value": 4.909137
+        },
+        "cart_tilt_deg": {
+          "t": 20.906,
+          "value": 7.403087
+        },
+        "tote_tilt_deg": {
+          "t": 20.906,
+          "value": 7.411631
+        },
+        "pitch_deg": {
+          "t": 20.872,
+          "value": -6.324555
+        },
+        "az_m_s2": {
+          "t": 20.698,
+          "value": 18.581374
+        },
+        "tote_xy_motion_mm": {
+          "t": 23.202,
+          "value": 0.231848
+        },
+        "tote_z_motion_mm": {
+          "t": 22.17,
+          "value": 0.015507
+        },
+        "first_plate_contact_s": 20.592,
+        "total_plate_normal_N": {
+          "t": 20.698,
+          "value": 51.783523
+        },
+        "first_turn_only_s": null
+      }
+    },
+    "fast": {
+      "end_s": 27.98,
+      "phase": "settle",
+      "accepted": true,
+      "checks": {
+        "at_station": true,
+        "stopped": true,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": true
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 0.024132,
+      "max_tote_offset_m": 0.03293,
+      "max_cart_speed_last_half_s_m_s": 9.9e-05,
+      "min_tote_height_m": 0.150823,
+      "first_contacts": {},
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "choose_south": 10.11,
+        "transfer": 12.09,
+        "cross": 16.75,
+        "dock": 23.44,
+        "settle": 26.98
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 6.81,
+          "value": 4.5
+        },
+        "roll_deg": {
+          "t": 7.07,
+          "value": 13.114674
+        },
+        "pos_error_m": {
+          "t": 7.164,
+          "value": 0.151707
+        },
+        "cross_track_y_m": {
+          "t": 7.164,
+          "value": 0.151478
+        },
+        "max_rpm": {
+          "t": 7.776,
+          "value": 14854.092948
+        },
+        "error_at_scan_m": 5.97e-05
+      },
+      "zone": {
+        "setpoint_m_s": 1.5,
+        "first_s": 19.434,
+        "last_s": 20.724,
+        "max_speed_m_s": {
+          "t": 19.52,
+          "value": 1.50592
+        },
+        "roll_deg": {
+          "t": 19.702,
+          "value": 10.008765
+        },
+        "cart_tilt_deg": {
+          "t": 19.704,
+          "value": 10.417002
+        },
+        "tote_tilt_deg": {
+          "t": 19.712,
+          "value": 10.59221
+        },
+        "pitch_deg": {
+          "t": 20.522,
+          "value": -6.929189
+        },
+        "az_m_s2": {
+          "t": 20.404,
+          "value": 79.023013
+        },
+        "tote_xy_motion_mm": {
+          "t": 20.712,
+          "value": 17.238416
+        },
+        "tote_z_motion_mm": {
+          "t": 19.812,
+          "value": 5.523311
+        },
+        "first_plate_contact_s": 19.586,
+        "total_plate_normal_N": {
+          "t": 20.404,
+          "value": 167.799044
+        },
+        "first_turn_only_s": 19.77
+      }
+    },
+    "no_wind": {
+      "end_s": 30.47,
+      "phase": "settle",
+      "accepted": true,
+      "checks": {
+        "at_station": true,
+        "stopped": true,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": true
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 0.024187,
+      "max_tote_offset_m": 0.024375,
+      "max_cart_speed_last_half_s_m_s": 0.000409,
+      "min_tote_height_m": 0.150825,
+      "first_contacts": {},
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "choose_south": 10.11,
+        "transfer": 12.09,
+        "cross": 16.76,
+        "dock": 26.07,
+        "settle": 29.47
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 5.91,
+          "value": 0.0
+        },
+        "roll_deg": {
+          "t": 6.762,
+          "value": -1.52713
+        },
+        "pos_error_m": {
+          "t": 8.332,
+          "value": 0.001449
+        },
+        "cross_track_y_m": {
+          "t": 8.536,
+          "value": -0.001035
+        },
+        "max_rpm": {
+          "t": 8.224,
+          "value": 14829.121562
+        },
+        "error_at_scan_m": 6.37e-05
+      },
+      "zone": {
+        "setpoint_m_s": 0.35,
+        "first_s": 19.986,
+        "last_s": 23.818,
+        "max_speed_m_s": {
+          "t": 22.252,
+          "value": 0.454378
+        },
+        "roll_deg": {
+          "t": 22.084,
+          "value": -4.912088
+        },
+        "cart_tilt_deg": {
+          "t": 20.934,
+          "value": 7.395504
+        },
+        "tote_tilt_deg": {
+          "t": 20.934,
+          "value": 7.404821
+        },
+        "pitch_deg": {
+          "t": 20.91,
+          "value": -6.310087
+        },
+        "az_m_s2": {
+          "t": 20.728,
+          "value": 17.552738
+        },
+        "tote_xy_motion_mm": {
+          "t": 23.23,
+          "value": 0.231489
+        },
+        "tote_z_motion_mm": {
+          "t": 22.2,
+          "value": 0.015813
+        },
+        "first_plate_contact_s": 20.622,
+        "total_plate_normal_N": {
+          "t": 20.728,
+          "value": 49.665619
+        },
+        "first_turn_only_s": null
+      }
+    },
+    "blind": {
+      "end_s": 7.06,
+      "phase": "north",
+      "accepted": false,
+      "checks": {
+        "at_station": false,
+        "stopped": false,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": false
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 2.195972,
+      "max_tote_offset_m": 2.196086,
+      "max_cart_speed_last_half_s_m_s": 0.399388,
+      "min_tote_height_m": 0.150867,
+      "first_contacts": {
+        "cart": {
+          "t": 6.96,
+          "geom_ids": [
+            1018,
+            1176
+          ],
+          "hit": "intruder_bumper"
+        }
+      },
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "request": 5.91
+      }
+    },
+    "lost": {
+      "end_s": 11.12,
+      "phase": "hold",
+      "accepted": false,
+      "checks": {
+        "at_station": false,
+        "stopped": true,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": true
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 2.418164,
+      "max_tote_offset_m": 2.418184,
+      "max_cart_speed_last_half_s_m_s": 0.000429,
+      "min_tote_height_m": 0.150824,
+      "first_contacts": {},
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "hold": 10.11
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 6.81,
+          "value": 4.5
+        },
+        "roll_deg": {
+          "t": 7.07,
+          "value": 13.114674
+        },
+        "pos_error_m": {
+          "t": 7.164,
+          "value": 0.151707
+        },
+        "cross_track_y_m": {
+          "t": 7.164,
+          "value": 0.151478
+        },
+        "max_rpm": {
+          "t": 7.776,
+          "value": 14854.092948
+        },
+        "error_at_scan_m": 5.97e-05
+      }
+    },
+    "flat": {
+      "end_s": 30.31,
+      "phase": "settle",
+      "accepted": true,
+      "checks": {
+        "at_station": true,
+        "stopped": true,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": true
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 0.024326,
+      "max_tote_offset_m": 0.024333,
+      "max_cart_speed_last_half_s_m_s": 0.000427,
+      "min_tote_height_m": 0.150825,
+      "first_contacts": {},
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "choose_south": 10.11,
+        "transfer": 12.09,
+        "cross": 16.75,
+        "dock": 25.93,
+        "settle": 29.31
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 6.81,
+          "value": 4.5
+        },
+        "roll_deg": {
+          "t": 7.07,
+          "value": 13.114674
+        },
+        "pos_error_m": {
+          "t": 7.164,
+          "value": 0.151707
+        },
+        "cross_track_y_m": {
+          "t": 7.164,
+          "value": 0.151478
+        },
+        "max_rpm": {
+          "t": 7.776,
+          "value": 14854.092948
+        },
+        "error_at_scan_m": 5.97e-05
+      },
+      "zone": {
+        "setpoint_m_s": 0.35,
+        "first_s": 19.954,
+        "last_s": 23.676,
+        "max_speed_m_s": {
+          "t": 23.474,
+          "value": 0.349605
+        },
+        "roll_deg": {
+          "t": 22.98,
+          "value": -0.00035
+        },
+        "cart_tilt_deg": {
+          "t": 22.98,
+          "value": 0.000358
+        },
+        "tote_tilt_deg": {
+          "t": 22.212,
+          "value": 0.00223
+        },
+        "pitch_deg": {
+          "t": 21.382,
+          "value": -0.000159
+        },
+        "az_m_s2": {
+          "t": 22.402,
+          "value": -0.0023
+        },
+        "tote_xy_motion_mm": {
+          "t": 23.662,
+          "value": 0.003049
+        },
+        "tote_z_motion_mm": {
+          "t": 21.9,
+          "value": -5.3e-05
+        },
+        "first_plate_contact_s": null,
+        "total_plate_normal_N": null,
+        "first_turn_only_s": null
+      }
+    },
+    "flat_fast": {
+      "end_s": 26.18,
+      "phase": "settle",
+      "accepted": true,
+      "checks": {
+        "at_station": true,
+        "stopped": true,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": true
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 0.024259,
+      "max_tote_offset_m": 0.024277,
+      "max_cart_speed_last_half_s_m_s": 0.000258,
+      "min_tote_height_m": 0.150824,
+      "first_contacts": {},
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "choose_south": 10.11,
+        "transfer": 12.09,
+        "cross": 16.75,
+        "dock": 21.8,
+        "settle": 25.18
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 6.81,
+          "value": 4.5
+        },
+        "roll_deg": {
+          "t": 7.07,
+          "value": 13.114674
+        },
+        "pos_error_m": {
+          "t": 7.164,
+          "value": 0.151707
+        },
+        "cross_track_y_m": {
+          "t": 7.164,
+          "value": 0.151478
+        },
+        "max_rpm": {
+          "t": 7.776,
+          "value": 14854.092948
+        },
+        "error_at_scan_m": 5.97e-05
+      },
+      "zone": {
+        "setpoint_m_s": 1.5,
+        "first_s": 19.434,
+        "last_s": 20.304,
+        "max_speed_m_s": {
+          "t": 19.52,
+          "value": 1.50592
+        },
+        "roll_deg": {
+          "t": 19.944,
+          "value": -0.037238
+        },
+        "cart_tilt_deg": {
+          "t": 19.944,
+          "value": 0.044955
+        },
+        "tote_tilt_deg": {
+          "t": 19.944,
+          "value": 0.04654
+        },
+        "pitch_deg": {
+          "t": 20.058,
+          "value": -0.028286
+        },
+        "az_m_s2": {
+          "t": 20.292,
+          "value": -5.374372
+        },
+        "tote_xy_motion_mm": {
+          "t": 20.286,
+          "value": 0.040892
+        },
+        "tote_z_motion_mm": {
+          "t": 20.296,
+          "value": 0.001536
+        },
+        "first_plate_contact_s": null,
+        "total_plate_normal_N": null,
+        "first_turn_only_s": null
+      }
+    },
+    "stress": {
+      "end_s": 34.0,
+      "phase": "cross",
+      "accepted": false,
+      "checks": {
+        "at_station": false,
+        "stopped": false,
+        "supported": false,
+        "contained": false,
+        "no_recorded_incident": false
+      },
+      "final_count": 0,
+      "max_cart_offset_m": 1.359198,
+      "max_tote_offset_m": 1.160586,
+      "max_cart_speed_last_half_s_m_s": 0.043587,
+      "min_tote_height_m": 0.042064,
+      "first_contacts": {
+        "bin": {
+          "t": 19.994,
+          "geom_ids": [
+            0,
+            1366
+          ],
+          "hit": "floor"
+        },
+        "bearing_5": {
+          "t": 20.116,
+          "geom_ids": [
+            0,
+            1401
+          ],
+          "hit": "floor"
+        },
+        "bearing_4": {
+          "t": 20.12,
+          "geom_ids": [
+            0,
+            1395
+          ],
+          "hit": "floor"
+        },
+        "bearing_0": {
+          "t": 20.194,
+          "geom_ids": [
+            0,
+            1371
+          ],
+          "hit": "floor"
+        },
+        "bearing_3": {
+          "t": 20.2,
+          "geom_ids": [
+            0,
+            1389
+          ],
+          "hit": "floor"
+        },
+        "bearing_1": {
+          "t": 21.11,
+          "geom_ids": [
+            0,
+            1377
+          ],
+          "hit": "floor"
+        },
+        "bearing_2": {
+          "t": 21.136,
+          "geom_ids": [
+            0,
+            1383
+          ],
+          "hit": "floor"
+        }
+      },
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "choose_south": 10.11,
+        "transfer": 12.09,
+        "cross": 16.75
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 6.81,
+          "value": 4.5
+        },
+        "roll_deg": {
+          "t": 7.07,
+          "value": 13.114674
+        },
+        "pos_error_m": {
+          "t": 7.164,
+          "value": 0.151707
+        },
+        "cross_track_y_m": {
+          "t": 7.164,
+          "value": 0.151478
+        },
+        "max_rpm": {
+          "t": 7.776,
+          "value": 14854.092948
+        },
+        "error_at_scan_m": 5.97e-05
+      },
+      "zone": {
+        "setpoint_m_s": 1.8,
+        "first_s": 19.434,
+        "last_s": 34.0,
+        "max_speed_m_s": {
+          "t": 19.578,
+          "value": 1.759478
+        },
+        "roll_deg": {
+          "t": 20.104,
+          "value": 36.227031
+        },
+        "cart_tilt_deg": {
+          "t": 20.102,
+          "value": 47.246155
+        },
+        "tote_tilt_deg": {
+          "t": 21.1,
+          "value": 175.395694
+        },
+        "pitch_deg": {
+          "t": 19.984,
+          "value": 35.880622
+        },
+        "az_m_s2": {
+          "t": 19.798,
+          "value": 116.391288
+        },
+        "tote_xy_motion_mm": {
+          "t": 20.528,
+          "value": 502.013266
+        },
+        "tote_z_motion_mm": {
+          "t": 20.884,
+          "value": -153.95468
+        },
+        "first_plate_contact_s": 19.578,
+        "total_plate_normal_N": {
+          "t": 19.598,
+          "value": 220.673744
+        },
+        "first_turn_only_s": 19.71
+      }
+    },
+    "flat_stress": {
+      "end_s": 25.82,
+      "phase": "settle",
+      "accepted": true,
+      "checks": {
+        "at_station": true,
+        "stopped": true,
+        "supported": true,
+        "contained": true,
+        "no_recorded_incident": true
+      },
+      "final_count": 6,
+      "max_cart_offset_m": 0.024369,
+      "max_tote_offset_m": 0.024389,
+      "max_cart_speed_last_half_s_m_s": 0.000468,
+      "min_tote_height_m": 0.150824,
+      "first_contacts": {},
+      "event_s": {
+        "staged": 3.24,
+        "first_scan": 4.2,
+        "choose_north": 4.2,
+        "alert": 5.91,
+        "brake": 5.91,
+        "request": 5.91,
+        "stopped": 6.05,
+        "recheck": 10.11,
+        "packet": 10.11,
+        "choose_south": 10.11,
+        "transfer": 12.09,
+        "cross": 16.75,
+        "dock": 21.45,
+        "settle": 24.82
+      },
+      "rescan": {
+        "wind_m_s": {
+          "t": 6.81,
+          "value": 4.5
+        },
+        "roll_deg": {
+          "t": 7.07,
+          "value": 13.114674
+        },
+        "pos_error_m": {
+          "t": 7.164,
+          "value": 0.151707
+        },
+        "cross_track_y_m": {
+          "t": 7.164,
+          "value": 0.151478
+        },
+        "max_rpm": {
+          "t": 7.776,
+          "value": 14854.092948
+        },
+        "error_at_scan_m": 5.97e-05
+      },
+      "zone": {
+        "setpoint_m_s": 1.8,
+        "first_s": 19.434,
+        "last_s": 20.176,
+        "max_speed_m_s": {
+          "t": 20.02,
+          "value": 1.797036
+        },
+        "roll_deg": {
+          "t": 20.06,
+          "value": -0.061143
+        },
+        "cart_tilt_deg": {
+          "t": 20.06,
+          "value": 0.06133
+        },
+        "tote_tilt_deg": {
+          "t": 20.06,
+          "value": 0.062781
+        },
+        "pitch_deg": {
+          "t": 19.638,
+          "value": -0.026877
+        },
+        "az_m_s2": {
+          "t": 19.668,
+          "value": -5.39599
+        },
+        "tote_xy_motion_mm": {
+          "t": 20.176,
+          "value": 0.128896
+        },
+        "tote_z_motion_mm": {
+          "t": 20.026,
+          "value": 0.001971
+        },
+        "first_plate_contact_s": null,
+        "total_plate_normal_N": null,
+        "first_turn_only_s": null
+      }
+    }
+  }
+}

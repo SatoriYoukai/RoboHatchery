@@ -4,6 +4,12 @@
 
 **Find a robot and a controller, see which combinations people have tried, and rerun the experiment.** RoboHatchery is an open catalog of robotics simulations. Each recipe links the resources, instructions and checks for one experiment. Share your own through a [pull request](CONTRIBUTING.md).
 
+## [One delivery, three surprises](https://satoriyoukai.github.io/RoboHatchery/mission2/?lang=en)
+
+A trolley blocks the aisle. A crosswind hits the drone on its way to recheck the route, and the cart takes six loose bearings over three pairs of staggered cable protectors. All six arrive. What happens with a higher speed limit? This film shows the delivery and separate trials rendered from MuJoCo logs. [Reproduce the experiment](examples/mission2/README.md) · [Inspect the recipe](catalog/resources/mission2-crossing.json)
+
+## Warehouse routing comparison
+
 **[Watch the drone and cart in a 3D warehouse](https://satoriyoukai.github.io/RoboHatchery/warehouse/?lang=en)** · [Interactive replay](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=en) · [Reproduce the experiments](examples/warehouse/README.md)
 
 [![A drone and a loaded cart in the warehouse. Play the demonstration.](docs/media/warehouse-cycles-cover.jpg)](https://satoriyoukai.github.io/RoboHatchery/warehouse/?lang=en)

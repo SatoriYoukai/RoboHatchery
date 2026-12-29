@@ -4,6 +4,12 @@
 
 **找一台机器人，选一个控制器，看看哪些组合已经有人试过，再亲手复现。** RoboHatchery 是一个开放的机器人仿真实验目录。每份配方都列出实验需要的资源、运行步骤和检验方法。你也可以[提交自己的配方](CONTRIBUTING.md)。
 
+## [一趟送货，三次意外](https://satoriyoukai.github.io/RoboHatchery/mission2/)
+
+推车闯入通道，无人机赶去复查时遭遇侧风，小车改道穿过三组错位的过线板。主线六件轴承全部送达。把过坎限速调高，货箱会怎样？短片用 MuJoCo 仿真记录重现主线与独立对照。[复现实验](examples/mission2/README.md) · [查看配方](catalog/resources/mission2-crossing.json)
+
+## 仓库巡检对照实验
+
 **[看三维仓库里的无人机和无人车](https://satoriyoukai.github.io/RoboHatchery/warehouse/)** · [交互回放](https://satoriyoukai.github.io/RoboHatchery/flight/?lang=zh) · [复现实验](examples/warehouse/README.md)
 
 [![三维仓库中的无人机和载货小车，点击播放演示](docs/media/warehouse-cycles-cover.jpg)](https://satoriyoukai.github.io/RoboHatchery/warehouse/)

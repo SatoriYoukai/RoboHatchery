@@ -1,0 +1,449 @@
+{
+  "mujoco": "3.3.7",
+  "interval_ms": [
+    19420,
+    21400
+  ],
+  "cases": [
+    {
+      "source": "recorded",
+      "dt_ms": 2,
+      "keep_speed": false,
+      "first": {
+        "wheel_plate_s": 19.578,
+        "zero_forward_command_s": 19.71,
+        "bin_past_90_s": 20.03
+      },
+      "first_part_floor_s": {
+        "bearing_5": 20.116,
+        "bearing_4": 20.12,
+        "bearing_0": 20.194,
+        "bearing_3": 20.2,
+        "bearing_1": 21.11,
+        "bearing_2": 21.136
+      },
+      "first_center_outside": {
+        "bearing_0": {
+          "t_s": 20.114,
+          "bottom_above_lip_mm": 0.2957
+        }
+      },
+      "peaks": {
+        "cart_tilt_deg": {
+          "value": 47.24616,
+          "t_s": 20.102
+        },
+        "bin_tilt_deg": {
+          "value": 175.39569,
+          "t_s": 21.1
+        },
+        "cart_floor_mm": {
+          "value": 7.6199,
+          "t_s": 20.426
+        },
+        "part_base_mm": {
+          "value": 2.6515,
+          "t_s": 21.112
+        },
+        "part_wall_mm": {
+          "value": 2.69647,
+          "t_s": 19.998
+        },
+        "part_part_mm": {
+          "value": 3.70159,
+          "t_s": 20.008
+        },
+        "wheel_plate_mm": {
+          "value": 1.86964,
+          "t_s": 19.6
+        },
+        "bin_floor_mm": {
+          "value": 2.62834,
+          "t_s": 19.996
+        },
+        "part_floor_mm": {
+          "value": 1.31906,
+          "t_s": 20.194
+        }
+      }
+    },
+    {
+      "source": "branch",
+      "dt_ms": 2,
+      "keep_speed": false,
+      "first": {
+        "wheel_plate_s": 19.578,
+        "zero_forward_command_s": 19.71,
+        "bin_past_90_s": 20.056
+      },
+      "first_part_floor_s": {
+        "bearing_5": 20.128,
+        "bearing_4": 20.148,
+        "bearing_3": 20.17,
+        "bearing_2": 20.176,
+        "bearing_0": 20.232,
+        "bearing_1": 20.266
+      },
+      "first_center_outside": {
+        "bearing_1": {
+          "t_s": 20.164,
+          "bottom_above_lip_mm": 23.4988
+        },
+        "bearing_0": {
+          "t_s": 20.168,
+          "bottom_above_lip_mm": 14.8922
+        }
+      },
+      "peaks": {
+        "cart_tilt_deg": {
+          "value": 46.18089,
+          "t_s": 20.086
+        },
+        "bin_tilt_deg": {
+          "value": 177.30832,
+          "t_s": 20.222
+        },
+        "cart_floor_mm": {
+          "value": 7.85898,
+          "t_s": 20.414
+        },
+        "part_base_mm": {
+          "value": 1.63003,
+          "t_s": 20.004
+        },
+        "part_wall_mm": {
+          "value": 2.42601,
+          "t_s": 19.996
+        },
+        "part_part_mm": {
+          "value": 3.30633,
+          "t_s": 20.002
+        },
+        "wheel_plate_mm": {
+          "value": 1.86963,
+          "t_s": 19.6
+        },
+        "bin_floor_mm": {
+          "value": 2.70073,
+          "t_s": 19.99
+        },
+        "part_floor_mm": {
+          "value": 1.54232,
+          "t_s": 20.178
+        }
+      }
+    },
+    {
+      "source": "branch",
+      "dt_ms": 1,
+      "keep_speed": false,
+      "first": {
+        "wheel_plate_s": 19.577,
+        "zero_forward_command_s": 19.71,
+        "bin_past_90_s": 20.089
+      },
+      "first_part_floor_s": {
+        "bearing_0": 20.222,
+        "bearing_2": 20.247,
+        "bearing_4": 20.252,
+        "bearing_1": 20.268
+      },
+      "first_center_outside": {},
+      "peaks": {
+        "cart_tilt_deg": {
+          "value": 30.59959,
+          "t_s": 19.901
+        },
+        "bin_tilt_deg": {
+          "value": 172.6081,
+          "t_s": 20.284
+        },
+        "cart_floor_mm": {
+          "value": 4.04187,
+          "t_s": 20.146
+        },
+        "part_base_mm": {
+          "value": 1.23162,
+          "t_s": 20.028
+        },
+        "part_wall_mm": {
+          "value": 1.78209,
+          "t_s": 20.03
+        },
+        "part_part_mm": {
+          "value": 2.50813,
+          "t_s": 20.032
+        },
+        "wheel_plate_mm": {
+          "value": 1.94468,
+          "t_s": 19.6
+        },
+        "bin_floor_mm": {
+          "value": 2.55543,
+          "t_s": 20.024
+        },
+        "part_floor_mm": {
+          "value": 2.81133,
+          "t_s": 20.225
+        }
+      }
+    },
+    {
+      "source": "branch",
+      "dt_ms": 0.5,
+      "keep_speed": false,
+      "first": {
+        "wheel_plate_s": 19.5755,
+        "zero_forward_command_s": 19.71,
+        "bin_past_90_s": 20.0565
+      },
+      "first_part_floor_s": {
+        "bearing_5": 20.1535,
+        "bearing_4": 20.1545,
+        "bearing_2": 20.1675,
+        "bearing_3": 20.18
+      },
+      "first_center_outside": {},
+      "peaks": {
+        "cart_tilt_deg": {
+          "value": 31.30344,
+          "t_s": 19.945
+        },
+        "bin_tilt_deg": {
+          "value": 173.99519,
+          "t_s": 20.186
+        },
+        "cart_floor_mm": {
+          "value": 6.81605,
+          "t_s": 20.1775
+        },
+        "part_base_mm": {
+          "value": 2.41904,
+          "t_s": 20.188
+        },
+        "part_wall_mm": {
+          "value": 1.64931,
+          "t_s": 19.745
+        },
+        "part_part_mm": {
+          "value": 3.26219,
+          "t_s": 20.0195
+        },
+        "wheel_plate_mm": {
+          "value": 1.86845,
+          "t_s": 20.1655
+        },
+        "bin_floor_mm": {
+          "value": 2.54856,
+          "t_s": 20.01
+        },
+        "part_floor_mm": {
+          "value": 2.86997,
+          "t_s": 20.1895
+        }
+      }
+    },
+    {
+      "source": "branch",
+      "dt_ms": 2,
+      "keep_speed": true,
+      "first": {
+        "wheel_plate_s": 19.578,
+        "bin_past_90_s": 20.682
+      },
+      "first_part_floor_s": {
+        "bearing_1": 20.74,
+        "bearing_4": 20.8,
+        "bearing_0": 20.81,
+        "bearing_2": 20.812,
+        "bearing_5": 20.812,
+        "bearing_3": 20.814
+      },
+      "first_center_outside": {
+        "bearing_4": {
+          "t_s": 20.758,
+          "bottom_above_lip_mm": 7.6408
+        },
+        "bearing_5": {
+          "t_s": 20.792,
+          "bottom_above_lip_mm": 12.6384
+        },
+        "bearing_2": {
+          "t_s": 20.81,
+          "bottom_above_lip_mm": -1.5921
+        },
+        "bearing_1": {
+          "t_s": 20.83,
+          "bottom_above_lip_mm": 19.452
+        },
+        "bearing_3": {
+          "t_s": 20.85,
+          "bottom_above_lip_mm": 15.3074
+        },
+        "bearing_0": {
+          "t_s": 21.082,
+          "bottom_above_lip_mm": 2.2038
+        }
+      },
+      "peaks": {
+        "cart_tilt_deg": {
+          "value": 15.48795,
+          "t_s": 19.732
+        },
+        "bin_tilt_deg": {
+          "value": 166.27843,
+          "t_s": 20.794
+        },
+        "cart_floor_mm": {
+          "value": 5.65272,
+          "t_s": 20.028
+        },
+        "part_base_mm": {
+          "value": 1.8394,
+          "t_s": 19.834
+        },
+        "part_wall_mm": {
+          "value": 1.68834,
+          "t_s": 20.652
+        },
+        "part_part_mm": {
+          "value": 1.89268,
+          "t_s": 20.658
+        },
+        "wheel_plate_mm": {
+          "value": 2.22245,
+          "t_s": 19.878
+        },
+        "bin_floor_mm": {
+          "value": 1.69547,
+          "t_s": 21.152
+        },
+        "part_floor_mm": {
+          "value": 2.1383,
+          "t_s": 20.804
+        }
+      }
+    },
+    {
+      "source": "branch",
+      "dt_ms": 1,
+      "keep_speed": true,
+      "first": {
+        "wheel_plate_s": 19.577
+      },
+      "first_part_floor_s": {},
+      "first_center_outside": {},
+      "peaks": {
+        "cart_tilt_deg": {
+          "value": 15.24704,
+          "t_s": 19.728
+        },
+        "bin_tilt_deg": {
+          "value": 21.61527,
+          "t_s": 19.874
+        },
+        "cart_floor_mm": {
+          "value": 5.49195,
+          "t_s": 20.029
+        },
+        "part_base_mm": {
+          "value": 2.57417,
+          "t_s": 20.032
+        },
+        "part_wall_mm": {
+          "value": 1.42244,
+          "t_s": 19.742
+        },
+        "part_part_mm": {
+          "value": 2.04751,
+          "t_s": 19.842
+        },
+        "wheel_plate_mm": {
+          "value": 2.03402,
+          "t_s": 19.876
+        }
+      }
+    },
+    {
+      "source": "branch",
+      "dt_ms": 0.5,
+      "keep_speed": true,
+      "first": {
+        "wheel_plate_s": 19.5755,
+        "bin_past_90_s": 20.4935
+      },
+      "first_part_floor_s": {
+        "bearing_5": 20.5715,
+        "bearing_1": 20.624,
+        "bearing_4": 20.631,
+        "bearing_3": 20.6495,
+        "bearing_2": 20.687,
+        "bearing_0": 20.727
+      },
+      "first_center_outside": {
+        "bearing_1": {
+          "t_s": 20.5785,
+          "bottom_above_lip_mm": 29.919
+        },
+        "bearing_0": {
+          "t_s": 20.6495,
+          "bottom_above_lip_mm": 18.9155
+        },
+        "bearing_3": {
+          "t_s": 20.6555,
+          "bottom_above_lip_mm": 50.1892
+        },
+        "bearing_5": {
+          "t_s": 20.7185,
+          "bottom_above_lip_mm": 9.0727
+        },
+        "bearing_4": {
+          "t_s": 20.77,
+          "bottom_above_lip_mm": 13.9431
+        },
+        "bearing_2": {
+          "t_s": 20.987,
+          "bottom_above_lip_mm": 141.4824
+        }
+      },
+      "peaks": {
+        "cart_tilt_deg": {
+          "value": 16.67007,
+          "t_s": 20.2275
+        },
+        "bin_tilt_deg": {
+          "value": 105.65609,
+          "t_s": 20.617
+        },
+        "cart_floor_mm": {
+          "value": 5.30059,
+          "t_s": 20.382
+        },
+        "part_base_mm": {
+          "value": 3.23483,
+          "t_s": 20.0135
+        },
+        "part_wall_mm": {
+          "value": 1.66183,
+          "t_s": 20.0165
+        },
+        "part_part_mm": {
+          "value": 2.77262,
+          "t_s": 20.5315
+        },
+        "wheel_plate_mm": {
+          "value": 2.00603,
+          "t_s": 19.8685
+        },
+        "bin_floor_mm": {
+          "value": 2.21111,
+          "t_s": 20.519
+        },
+        "part_floor_mm": {
+          "value": 2.0205,
+          "t_s": 20.628
+        }
+      }
+    }
+  ]
+}

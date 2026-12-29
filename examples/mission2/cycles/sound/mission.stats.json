@@ -1,0 +1,11 @@
+{
+  "samples_per_channel": 3890000,
+  "seconds": 81.04166666666667,
+  "integrated_lufs": -18.7,
+  "sample_peak_dbfs": -2.76,
+  "true_peak_4x_dbtp": -2.76,
+  "lr_correlation": 0.706,
+  "sample_rate": 48000,
+  "picture_frames": 1945,
+  "cues": 105
+}
